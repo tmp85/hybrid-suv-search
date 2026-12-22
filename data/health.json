@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T16:06:48.213Z",
+  "generatedAt": "2026-12-22T16:12:51.310Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T16:06:48.213Z",
+      "lastAttemptAt": "2026-12-22T16:12:51.310Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T16:06:48.213Z",
+      "lastSuccessAt": "2026-12-22T16:12:51.310Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1072,
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T16:06:48.213Z",
+      "lastSuccessAt": "2026-12-22T16:12:51.310Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T16:06:48.213Z",
+      "lastAttemptAt": "2026-12-22T16:12:51.310Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "9ceb521e7097644051638a9d1956e3d990eb645b65a2152f6937aa112cc497e6",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "b2b82031966b3c2b023e048f6d36658d62f01198"
+        "triggerRevision": "125625648691b802584ca0793b2e0bfd1c5f42c8"
       },
       "lastExportAt": "2026-12-22T14:05:40Z",
       "imported": 20,
@@ -189,36 +189,36 @@
   },
   "counts": {
     "imported": 1741,
-    "active": 1015,
-    "stale": 676,
+    "active": 1018,
+    "stale": 673,
     "archived": 50,
-    "verified": 46,
+    "verified": 49,
     "awaitingVerification": 969,
     "outsideCriteria": 260,
-    "qualifyingActive": 1004
+    "qualifyingActive": 1007
   },
   "photos": {
-    "checkedAt": "2026-12-22T16:06:48.213Z",
+    "checkedAt": "2026-12-22T16:12:51.310Z",
     "attempted": 45,
-    "collected": 0,
+    "collected": 1,
     "retained": 1691,
     "archivedSkipped": 50,
     "skippedExistingPhotos": 892,
-    "skippedRecentAttempt": 697,
-    "eligible": 102,
-    "deferred": 57,
+    "skippedRecentAttempt": 742,
+    "eligible": 57,
+    "deferred": 12,
     "withPhotos": 909,
     "withoutPhotos": 782,
     "outcomes": {
-      "collected": 0,
-      "no_source": 32,
-      "no_photos": 2,
-      "inaccessible": 11
+      "collected": 1,
+      "no_source": 25,
+      "no_photos": 3,
+      "inaccessible": 16
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 321
+    "elapsedMs": 1381
   },
   "alerts": []
 }
