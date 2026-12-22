@@ -7,7 +7,7 @@ export async function checkSeller(v,fetcher=fetch,checkedAt=new Date().toISOStri
  try{
   const r=await fetcher(url,{signal:AbortSignal.timeout(12000),headers:{'User-Agent':'HybridSearchAvailability/1.0 (+https://github.com/tmp85/hybrid-suv-search)'}});
   if([401,403,429].includes(r.status))return {result:'inaccessible',checkedAt,url,httpStatus:r.status,reason:'Access restricted; availability unknown.'};
-  if(!r.ok)return {result:r.status===404?'not_found':'inaccessible',checkedAt,url,httpStatus:r.status,reason:'Request failed; availability unknown.'};
+  if(!r.ok)return {result:[404,410].includes(r.status)?'not_found':'inaccessible',checkedAt,url,httpStatus:r.status,reason:'Request failed; availability unknown.'};
   const body=await r.text();
   if(body.length>3000000)return {result:'inaccessible',checkedAt,url,reason:'Response too large; availability unknown.'};
   const title=body.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||'';

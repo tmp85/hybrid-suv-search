@@ -24,12 +24,15 @@ test('source failures preserve vehicles and last successful update',()=>{
  assert.equal(failed.vehicles[0].price,first.vehicles[0].price);assert.equal(failed.sources.muse.lastSuccessAt,first.sources.muse.lastSuccessAt);
  assert.equal(failed.sources.muse.status,'error');assert.deepEqual(failed.reconciliation,first.reconciliation);assert(failed.alerts.includes('HTTP 503'));
 });
-test('newer positive source evidence supersedes old failed check, never the reverse',()=>{
- const first=dataset();first.vehicles[0].verification={result:'inaccessible',checkedAt:'2026-10-31T19:00:00Z',url:row.url};
+test('a blocked automated check is not evidence: only a missing page demotes, and newer source evidence supersedes it',()=>{
+ // Dealer sites routinely refuse the merge's server (HTTP 403). That says nothing about the car an agent opened in a browser.
+ const blockedFirst=dataset();blockedFirst.vehicles[0].verification={result:'inaccessible',checkedAt:'2026-10-31T19:00:00Z',url:row.url,httpStatus:403};
+ assert.equal(listingState(buildInventory({previous:blockedFirst,muse:feed(),now:'2026-10-31T20:00:00Z'}).vehicles[0],'2026-10-31T20:00:00Z'),'verified_active');
+ const first=dataset();first.vehicles[0].verification={result:'not_found',checkedAt:'2026-10-31T19:00:00Z',url:row.url};
  const sameDay=buildInventory({previous:first,muse:feed(),now:'2026-10-31T20:00:00Z'});assert.equal(sameDay.vehicles[0].listingState,'stale');
  const next={...row,verification_date:'2026-11-01'};
  const newer=buildInventory({previous:first,muse:feed([next],'2026-11-01'),now:'2026-11-01T18:00:00Z'});
- assert.equal(newer.vehicles[0].listingState,'verified_active');assert.equal(newer.vehicles[0].verification,undefined);assert.equal(newer.vehicles[0].verificationHistory[0].result,'inaccessible');
+ assert.equal(newer.vehicles[0].listingState,'verified_active');assert.equal(newer.vehicles[0].verification,undefined);assert.equal(newer.vehicles[0].verificationHistory[0].result,'not_found');
 });
 test('buyer criteria: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids, 2022-2026, strictly under 40k miles and $40k',()=>{
  const q=o=>rankVehicles([{...dataset().vehicles[0],type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',trim:'',...o}],now)[0];
@@ -112,7 +115,8 @@ test('missing, stale, blocked and false-only records are never assumed unavailab
  const missing=buildInventory({previous:first,muse:feed([other]),now});
  const old=missing.vehicles.find(v=>v.vin===row.vin);assert.equal(listingState(old,now),'stale');assert(!isArchived(old,now));
  const falseFlag=normalizeMuse(feed([{...row,verified_active:false}]))[0];assert(!isArchived(falseFlag,now));
- const blocked={...first.vehicles[0],verification:{result:'inaccessible'}};assert.equal(listingState(blocked,now),'stale');assert(!isArchived(blocked,now));
+ const blocked={...first.vehicles[0],verification:{result:'inaccessible'}};assert.equal(listingState(blocked,now),'verified_active');assert(!isArchived(blocked,now));
+ const gone={...first.vehicles[0],verification:{result:'not_found'}};assert.equal(listingState(gone,now),'stale');assert(!isArchived(gone,now));
  assert.equal(listingState(first.vehicles[0],'2026-11-09T00:00:00Z'),'stale');
 });
 test('explicit sold/removed evidence and disqualifying buybacks archive but preserve history',()=>{

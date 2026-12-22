@@ -25,7 +25,7 @@ function originalUrl(value){
 export function adaptMuseFeed(feed){
  const result=structuredClone(feed);
  if(result?.schema_version!=='2.0')return result;
- if(!Array.isArray(result.listings)||result.listings.length>2000)throw Error('Invalid Muse v2 listing array');
+ if(!Array.isArray(result.listings)||result.listings.length>20000)throw Error('Invalid Muse v2 listing array');
  const ids=new Set();
  result.listings=result.listings.map(row=>{
   if(!row||typeof row!=='object'||Array.isArray(row))throw Error('Invalid Muse v2 listing');

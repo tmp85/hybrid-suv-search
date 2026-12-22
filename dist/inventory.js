@@ -67,7 +67,7 @@ export function matchTier(v,now=new Date().toISOString()){
 }
 export function listingState(v,now=new Date().toISOString()){
  if(['excluded','confirmed_unavailable'].includes(v.listingState)&&v.evidence?.reason)return v.listingState;
- if(v.listingState==='stale'||v.missingFromFeed||v.verification?.result==='inaccessible'||v.verification?.result==='not_found'||v.verification?.result==='redirected'||age(v.lastVerified||v.checked,now)>7)return 'stale';
+ if(v.listingState==='stale'||v.missingFromFeed||v.verification?.result==='not_found'||v.verification?.result==='redirected'||age(v.lastVerified||v.checked,now)>7)return 'stale';
  if(v.listingState==='awaiting_verification'||!direct(v)||!v.lastVerified)return 'awaiting_verification';
  return v.listingState==='verified_active'?'verified_active':'awaiting_verification';
 }
@@ -132,7 +132,7 @@ function explicitState(row){
 }
 export function normalizeMuse(feed){
  feed=adaptMuseFeed(feed);
- if(!feed||!Array.isArray(feed.listings)||feed.listings.length>2000)throw Error('Invalid Muse listing array');
+ if(!feed||!Array.isArray(feed.listings)||feed.listings.length>20000)throw Error('Invalid Muse listing array');
  for(const row of feed.listings){
   if(!row||!['Full hybrid','Plug-in hybrid'].includes(row.hybrid_type)||!Number.isInteger(row.year)||row.year<1990||row.year>2100||!Number.isFinite(row.price)||row.price<=0||!Number.isFinite(row.mileage)||row.mileage<0||typeof row.model!=='string'||!row.model.trim())throw Error('Invalid Muse vehicle fields');
   const d=row.verification_date||feed.search_date;
@@ -182,7 +182,7 @@ export function normalizeMuse(feed){
 }
 // One incomplete row must not discard a whole day's feed. Skipped rows are counted, never guessed at.
 export function usableMuse(feed){
- if(!feed||!Array.isArray(feed.listings)||feed.listings.length>2000)throw Error('Invalid Muse listing array');
+ if(!feed||!Array.isArray(feed.listings)||feed.listings.length>20000)throw Error('Invalid Muse listing array');
  const seen=new Set(),skipped=[],listings=[];
  for(const row of feed.listings){
   try{
