@@ -31,9 +31,17 @@ test('newer positive source evidence supersedes old failed check, never the reve
  const newer=buildInventory({previous:first,muse:feed([next],'2026-11-01'),now:'2026-11-01T18:00:00Z'});
  assert.equal(newer.vehicles[0].listingState,'verified_active');assert.equal(newer.vehicles[0].verification,undefined);assert.equal(newer.vehicles[0].verificationHistory[0].result,'inaccessible');
 });
-test('compact crossovers and nonhybrids are flagged outside eligibility',()=>{
- const compact=rankVehicles([{...dataset().vehicles[0],name:'Honda CR-V Hybrid'}],now)[0];assert.equal(compact.eligibility.qualifies,false);assert.equal(compact.status,'watchlist');
- const gas=rankVehicles([{...dataset().vehicles[0],type:'Gasoline'}],now)[0];assert.equal(gas.eligibility.qualifies,false);
+test('buyer criteria: compact hybrid SUVs, Civics and Corollas from 2022, under 40k miles and $40k',()=>{
+ const q=o=>rankVehicles([{...dataset().vehicles[0],type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',...o}],now)[0].eligibility.qualifies;
+ for(const name of ['Honda CR-V Hybrid','Toyota RAV4 Hybrid','Honda Civic Hybrid','Toyota Corolla Hybrid','Toyota Corolla Cross Hybrid','Hyundai Tucson Hybrid','Lexus NX 350h'])assert.equal(q({name}),true,name);
+ for(const name of ['Kia Sorento Hybrid','Toyota Highlander Hybrid','Lexus RX 350h'])assert.equal(q({name}),false,name);
+ const name='Honda CR-V Hybrid';
+ for(const o of [{year:2021},{mileage:40000},{price:40000},{state:'TX'},{type:'Gasoline'},{mileage:null}])assert.equal(q({name,...o}),false,JSON.stringify(o));
+});
+test('an incomplete Muse row is skipped and counted without losing the feed',()=>{
+ const rows=[1,2,3,4,5].map(i=>({...row,vin:'KNDRH4LG7P519380'+i,url:'https://www.cargurus.com/details/46085186'+i}));
+ const out=buildInventory({muse:feed([...rows,{...row,vin:null,listing_id:'bad',mileage:null}]),now});
+ assert.equal(out.sources.muse.error,null);assert.equal(out.sources.muse.imported,5);assert.equal(out.sources.muse.skippedRows.length,1);
 });
 test('missing, stale, blocked and false-only records are never assumed unavailable',()=>{
  const first=dataset(),other={...row,vin:'KNDRH4LG7P5193809',url:'https://www.cargurus.com/details/460851868'};

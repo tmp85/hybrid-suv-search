@@ -88,7 +88,7 @@ function render(){
  $('#metricAll').textContent=state.vehicles.length;
  $('#metricHermes').textContent=state.vehicles.filter(v=>latestHermes(v)&&!v.imported).length||'—';
  $('#metricGap').textContent=STATES.reduce((a,b)=>state.vehicles.filter(v=>v.state===a).length<=state.vehicles.filter(v=>v.state===b).length?a:b);
- $('#heroBudget').textContent=money(state.criteria.minPrice)+'–'+money(state.criteria.maxPrice)+' budget';
+ $('#heroBudget').textContent=(state.criteria.minPrice?money(state.criteria.minPrice)+'–'+money(state.criteria.maxPrice):'Under '+money(state.criteria.maxPrice));
  $('#heroStates').textContent=state.criteria.states.length+' western states';
  $('#stateFilters').innerHTML=STATES.map(s=>'<button class="state-button '+(state.criteria.states.includes(s)?'selected':'')+'" data-state="'+s+'" aria-pressed="'+state.criteria.states.includes(s)+'">'+s+'</button>').join('');
  const sources=[...new Set(state.vehicles.flatMap(marketplaces))].sort();$('#sourceFilter').innerHTML='<option value="all">All sources</option>'+sources.map(s=>'<option value="'+e(s)+'">'+e(s)+'</option>').join('');$('#sourceFilter').value=state.criteria.source||'all';$('#includeUnknown').checked=state.criteria.includeUnknown!==false;
@@ -174,7 +174,7 @@ function updateImportSource(){const source=$('#importSource').value;$('#copyHerm
 
 function resetCriteria(){state.criteria=structuredClone(defaultCriteria);persist();render();}
 function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
-const hermesInstructions='Export your independent midsize hybrid SUV search as JSON: {"vehicles":[{"vin":"17-CHARACTER-VIN","name":"Toyota Venza","trim":"LE","year":2022,"price":24484,"mileage":64180,"city":"Montclair","state":"CA","drivetrain":"AWD","hybridType":"HEV","rows":2,"checkedAt":"2026-10-15T07:00:00-07:00","url":"https://original-listing-url","priceBasis":"Describe mandatory fees and conditional pricing","titleHistory":"Separate seller claims from report evidence and dates","availability":"Describe the evidence; do not assume unsold","notes":"History conflicts, missing maintenance, recalls and battery checks"}]}. Use real observed facts only. Include all your discoveries, not just the top five. Use null for unknown values. Do not contact sellers. This is for a friend; home destination and departure airport are unknown.';
+const hermesInstructions='Export your independent compact hybrid SUV, Civic and Corolla hybrid search (2022-2026, under 40,000 miles, under $40,000) as JSON: {"vehicles":[{"vin":"17-CHARACTER-VIN","name":"Toyota Venza","trim":"LE","year":2022,"price":24484,"mileage":64180,"city":"Montclair","state":"CA","drivetrain":"AWD","hybridType":"HEV","rows":2,"checkedAt":"2026-10-15T07:00:00-07:00","url":"https://original-listing-url","priceBasis":"Describe mandatory fees and conditional pricing","titleHistory":"Separate seller claims from report evidence and dates","availability":"Describe the evidence; do not assume unsold","notes":"History conflicts, missing maintenance, recalls and battery checks"}]}. Use real observed facts only. Include all your discoveries, not just the top five. Use null for unknown values. Do not contact sellers. This is for a friend; home destination and departure airport are unknown.';
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button,a');if(!b)return;
  if(b.hasAttribute('data-gallery-photo')){

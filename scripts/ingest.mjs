@@ -8,7 +8,7 @@ import {seed} from '../dist/data.js';
 import {museRows,museDate} from '../dist/muse-snapshot.js';
 import {museVehicles,listingIdentity} from '../dist/sources.js';
 import {directListingUrl} from '../dist/listings.js';
-import {buildInventory,normalizeMuse,normalizeIndependent,parseMuseSupplement,validateDataset,rankVehicles,countInventory,isArchived} from '../dist/inventory.js';
+import {buildInventory,normalizeMuse,usableMuse,relevantModel,normalizeIndependent,parseMuseSupplement,validateDataset,rankVehicles,countInventory,isArchived} from '../dist/inventory.js';
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const args=process.argv.slice(2),option=name=>{const i=args.indexOf(name);return i<0?null:args[i+1];};
@@ -43,8 +43,10 @@ try{
   const checkout=process.env.GITHUB_ACTIONS==='true'&&await exists(resolve(root,'listings.json'));
   const [raw,page]=await Promise.allSettled([checkout?readFile(resolve(root,'listings.json'),'utf8'):fetchText(origin+'listings.json'),fetchText('https://tmp85.github.io/hybrid-suv-search/listings.json')]);
   if(raw.status==='rejected')throw raw.reason;
-  muse=JSON.parse(raw.value);normalizeMuse(muse);
-  provenance={origin:origin+'listings.json',mode:checkout?'repository_checkout':'remote_fetch',originSha256:digest(raw.value),pagesSha256:page.status==='fulfilled'?digest(page.value):null,pagesMatchesOrigin:page.status==='fulfilled'&&digest(page.value)===digest(raw.value),sourceRecordCount:muse.listings.length};
+  muse=JSON.parse(raw.value);if(!Array.isArray(muse?.listings))throw Error('Invalid Muse listing array');
+  // The origin file keeps every row. Import only models and years this buyer wants, so the board stays small.
+  const sourceRows=muse.listings.length;muse.listings=muse.listings.filter(relevantModel);const otherModels=sourceRows-muse.listings.length;usableMuse(muse);
+  provenance={origin:origin+'listings.json',mode:checkout?'repository_checkout':'remote_fetch',originSha256:digest(raw.value),pagesSha256:page.status==='fulfilled'?digest(page.value):null,pagesMatchesOrigin:page.status==='fulfilled'&&digest(page.value)===digest(raw.value),sourceRecordCount:sourceRows,otherModelsNotImported:otherModels};
   if(muse.schema_version==='2.0')provenance.supplementRecordCount=0;
   else try{
    const html=await fetchText(origin+'index.html'),rows=parseMuseSupplement(html,muse.search_date);
@@ -53,7 +55,7 @@ try{
    provenance.supplementSource=origin+'index.html';muse.listings.push(...supplement);
   }catch(e){supplementError=e.message;}
  }
- normalizeMuse(muse);
+ usableMuse(muse);
 }catch(e){muse=null;sourceError=e.message;}
 let independent=null,independentError=null,independentProvenance={},independentAutomation=null,independentAttempted=false;
 const independentConfigPath=resolve(root,'independent/automation.json');

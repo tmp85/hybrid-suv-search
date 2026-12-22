@@ -12,6 +12,10 @@ This is the existing static dashboard, with a persistent daily inventory pipelin
 
 The complete static dashboard from Sites version 10 (source commit `5b59a316dfcdf2e348d064cac6481da8eda8c6e1`) is preserved under `dist/`. Serve `dist/` as the web root; do not serve the repository root as the dashboard, since Muse rewrites the root `index.html` with its daily research report. See [VPS deployment](VPS-DEPLOY.md). The existing Sites deployment remains available during migration.
 
+## Buyer criteria (December 21, 2026)
+
+Compact hybrid SUVs plus Civic and Corolla hybrids (HEV or PHEV), model years 2022–2026, under 40,000 miles, under $40,000, clean title, in AZ, CA, NV, OR or WA. No minimum price. Enforced by `qualifies` in `dist/inventory.js`. Earlier midsize records are kept for audit and hidden from the default views. Incomplete Muse rows are skipped and listed in `data/health.json` (`skippedRows`); the feed is rejected only if over a quarter of its rows are unusable.
+
 ## Data flow and schedule
 
 `scripts/ingest.mjs` reads Muse's current [`listings.json`](https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json) from the GitHub origin and compares its hash with the [GitHub Pages feed](https://tmp85.github.io/hybrid-suv-search/listings.json). It supplements missing entries from the origin's dated HTML listings table only when that table passes its date, count, and identity checks. GitHub Pages lag is recorded rather than mistaken for origin freshness.
@@ -38,7 +42,7 @@ A personal shortlist choice cannot override a documented archive or exclusion. H
 
 Every discovery agent uses the same ranking function in `dist/inventory.js`. It scores mileage, price, age, recorded history, documented maintenance, availability evidence, and an AWD bonus. Age and mileage are approximate remaining-life indicators; this is not a validated brand-reliability model, battery diagnosis, or lifespan prediction. Unknown documentation earns no documentation bonus. Price-drop badges require comparable observations for the same listing and price basis; conflicting simultaneous quotes are not treated as reductions.
 
-The health counts describe retained records: **active/new** excludes stale and archived; **stale** and **archived** are separate totals. `qualifyingActive` additionally applies the price, region, hybrid, and midsize rules. UI filters can reduce visible cards further. A qualifying lead is not a guarantee of clean title; reported history remains attributed evidence.
+The health counts describe retained records: **active/new** excludes stale and archived; **stale** and **archived** are separate totals. `qualifyingActive` additionally applies the buyer criteria above. UI filters can reduce visible cards further. A qualifying lead is not a guarantee of clean title; reported history remains attributed evidence.
 
 ## Manual run and checks
 

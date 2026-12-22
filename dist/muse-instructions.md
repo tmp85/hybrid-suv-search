@@ -1,3 +1,5 @@
+> **Criteria changed December 21, 2026.** The buyer wants compact hybrid SUVs plus Civic and Corolla hybrids, 2022–2026, under 40,000 miles and under $40,000, in AZ, CA, NV, OR or WA. The midsize criteria below are historical.
+
 # Muse → Next Mile: Facebook Marketplace search handoff
 
 Search Facebook Marketplace for a friend's used midsize hybrid SUV. Use the buyer's authorized Facebook access. Read listings; do not message sellers, book travel, make offers, place deposits or commitments. Do not collect unrelated profile information.

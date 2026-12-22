@@ -18,8 +18,12 @@ const identity=(url,vin)=>{
   return id?host+':'+id:value;
  }catch{return '';}
 };
+// Buyer criteria confirmed December 21, 2026: compact hybrid SUVs plus Civic and Corolla hybrids.
+export const BUYER=Object.freeze({minYear:2022,maxYear:2026,maxPrice:40000,maxMiles:40000,states:['AZ','CA','NV','OR','WA']});
+const compactModel=/(?:RAV4|CR-?V\b|Tucson|Sportage|Escape|Corolla|Civic|Crosstrek|Forester|CX-?50|Niro|Venza|Outlander|Corsair|Tonale|Hornet|\bUX\b|\bNX\b|\bUX ?\d|\bNX ?\d)/i;
+export const relevantModel=v=>compactModel.test([v.make,v.model||v.name].join(' '))&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear;
 export function qualifies(v){
- return ['HEV','PHEV'].includes(v.type)&&v.price>=20000&&v.price<=30000&&['AZ','CA','NV','OR','WA'].includes(v.state)&&!/(?:CR-V|Sportage|Tucson|Escape|RAV4|Outlander)/i.test(v.name||'');
+ return ['HEV','PHEV'].includes(v.type)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear&&v.price>0&&v.price<BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state)&&compactModel.test(v.name||'');
 }
 export function listingState(v,now=new Date().toISOString()){
  if(['excluded','confirmed_unavailable'].includes(v.listingState)&&v.evidence?.reason)return v.listingState;
@@ -34,8 +38,8 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
   const v=structuredClone(input),state=listingState(v,now);
   const history=[v.title,v.accidents,v.use].join(' ');
   // Transparent proxies, not brand-specific reliability or lifespan predictions.
-  const mileage=Math.max(0,22-Math.max(0,(v.mileage||150000)-20000)/5000);
-  const price=Math.max(0,18-(v.price-20000)/650);
+  const mileage=Math.max(0,22-Math.max(0,(v.mileage??150000)-5000)/2500);
+  const price=Math.max(0,18-Math.max(0,v.price-20000)/1200);
   const remainingLife=Math.max(0,10-(new Date(now).getUTCFullYear()-v.year)*1.2);
   const clean=/reported clean|clean title|clean carfax/i.test(history)?10:0;
   const accident=/none reported|0 accidents|no accidents/i.test(history)?7:0;
@@ -51,7 +55,7 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
   const last=historyRows.at(-1),prior=last&&historyRows.slice(0,-1).reverse().find(o=>identity(o.url,v.vin)===identity(last.url,v.vin)&&o.basis===last.basis&&dateValue(o.date)<dateValue(last.date));
   if(prior&&last.price<prior.price)v.priceDrop=prior.price-last.price;
   v.listingState=state;v.status=isArchived(v,now)?'removed':state==='verified_active'&&qualifies(v)?'shortlist':'watchlist';
-  v.eligibility={qualifies:qualifies(v),reason:qualifies(v)?'Matches configured hybrid, midsize, price and location criteria; history still needs review.':'Outside configured hybrid, midsize, price or location criteria; preserved for audit.'};
+  v.eligibility={qualifies:qualifies(v),reason:qualifies(v)?'Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review.':'Outside the buyer criteria for hybrid type, model, year, mileage, price or location criteria; preserved for audit.'};
   return v;
  });
  ranked.sort((a,b)=>Number(isArchived(a,now))-Number(isArchived(b,now))||Number(qualifies(b))-Number(qualifies(a))||b.score-a.score||String(key(a)).localeCompare(String(key(b))));
@@ -110,6 +114,19 @@ export function normalizeMuse(feed){
   }
   return v;
  });
+}
+// One incomplete row must not discard a whole day's feed. Skipped rows are counted, never guessed at.
+export function usableMuse(feed){
+ if(!feed||!Array.isArray(feed.listings)||feed.listings.length>2000)throw Error('Invalid Muse listing array');
+ const seen=new Set(),skipped=[],listings=[];
+ for(const row of feed.listings){
+  try{
+   if(row?.id&&seen.has(row.id))throw Error('Duplicate Muse source id');
+   normalizeMuse({...feed,listings:[row]});if(row.id)seen.add(row.id);listings.push(row);
+  }catch(error){skipped.push({id:String(row?.id||'unknown').slice(0,300),reason:error.message});}
+ }
+ if(skipped.length>feed.listings.length*0.25)throw Error(skipped[0].reason+' ('+skipped.length+' of '+feed.listings.length+' rows unusable)');
+ return {feed:{...feed,listings},skipped};
 }
 // Independent reports are partial observations, never a complete inventory snapshot.
 const independentStates=['ad_observed','awaiting_verification','inaccessible','not_found','confirmed_unavailable','excluded'];
@@ -251,13 +268,13 @@ export function buildInventory({previous=null,seedVehicles=[],muse=null,independ
   const ids=new Set();
   for(const v of incoming){const i=vehicles.findIndex(x=>match(x,v));if(i>=0){vehicles[i]=merge(vehicles[i],v);ids.add(key(vehicles[i]));}else{vehicles.push(v);ids.add(key(v));}}
   if(sourceKey==='muse')for(const v of vehicles)if(v.discoveryAgents.includes('Muse')&&!ids.has(key(v))&&!isArchived(v,now))v.sourcePresence={...(v.sourcePresence||{}),muse:{...(v.sourcePresence?.muse||{}),present:false,lastCheckedAt:now}};
-  for(const v of incoming){const out=vehicles.find(x=>match(x,v));reconciliation.push({source:sourceKey,sourceId:v.sourceIds[0],vehicleId:key(out),disposition:isArchived(out,now)?'archived':qualifies(out)?'imported':'outside_criteria',reason:isArchived(out,now)?out.evidence.reason:qualifies(out)?'Merged by VIN or exact vehicle-specific URL.':'Outside price, location, midsize or hybrid criteria; retained for audit.'});}
+  for(const v of incoming){const out=vehicles.find(x=>match(x,v));reconciliation.push({source:sourceKey,sourceId:v.sourceIds[0],vehicleId:key(out),disposition:isArchived(out,now)?'archived':qualifies(out)?'imported':'outside_criteria',reason:isArchived(out,now)?out.evidence.reason:qualifies(out)?'Merged by VIN or exact vehicle-specific URL.':'Outside the buyer criteria for hybrid type, model, year, mileage, price or location criteria; retained for audit.'});}
  }
  if(muse){
-  const incoming=normalizeMuse(muse);applyRows(incoming,'muse');
+  const usable=usableMuse(muse),incoming=normalizeMuse(usable.feed);applyRows(incoming,'muse');
   if(previous?.sources?.muse?.imported&&incoming.length<previous.sources.muse.imported*0.65)alerts.push('Muse inventory dropped by more than 35%; missing records retained as stale.');
   if(age(muse.search_date,now)>2)alerts.push('Muse feed is more than 48 hours old.');
-  health={...health,status:alerts.length?'warning':'connected',lastSuccessAt:now,reportDate:muse.search_date,error:null,imported:incoming.length,feedUrl:'https://tmp85.github.io/hybrid-suv-search/listings.json'};
+  health={...health,status:alerts.length?'warning':'connected',lastSuccessAt:now,reportDate:muse.search_date,error:null,imported:incoming.length,skippedRows:usable.skipped,feedUrl:'https://tmp85.github.io/hybrid-suv-search/listings.json'};
  }else{health={...health,status:'error',error:sourceError||'Muse source unavailable; last known good vehicles retained.'};alerts.push(health.error);reconciliation.push(...(previous?.reconciliation||[]).filter(r=>r.source==='muse'||r.sourceId?.startsWith('muse:')));}
  if(independent){
   const incoming=independentRows;applyRows(incoming,'independent');
@@ -297,6 +314,8 @@ export function validateDataset(data){
   if(isArchived(v)&&!v.evidence?.reason)throw Error('Archived vehicle has no evidence');
  }
  for(const r of data.reconciliation)if(!ids.has(r.vehicleId))throw Error('Reconciliation references missing vehicle');
- if(JSON.stringify(data.counts)!==JSON.stringify(countInventory(data.vehicles,data.generatedAt)))throw Error('Inventory counts disagree');
+ // Totals that depend on buyer criteria may legitimately differ after a criteria change.
+ const expected=countInventory(data.vehicles,data.generatedAt);
+ for(const k of ['imported','active','stale','archived','verified','awaitingVerification'])if(data.counts?.[k]!==expected[k])throw Error('Inventory counts disagree');
  return data;
 }
