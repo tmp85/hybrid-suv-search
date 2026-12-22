@@ -14,7 +14,7 @@ The complete static dashboard from Sites version 10 (source commit `5b59a316dfcd
 
 ## Buyer criteria (December 21, 2026)
 
-Used hybrids and plug-in hybrids only: compact and subcompact SUVs, Honda Civic Hybrid and Toyota Corolla Hybrid. Model years 2022–2026, under 40,000 miles, under $40,000, in AZ, CA, NV, OR or WA. No minimum price. Clean title required.
+Used hybrids and plug-in hybrids only: compact and subcompact SUVs, Honda Civic Hybrid and Toyota Corolla Hybrid. Model years 2022–2026, under 40,000 miles, no more than $36,000 (the buyers' ceiling since December 22), in AZ, CA, NV, OR or WA. No minimum price. Clean title required.
 
 - **Scope** is one named model list, `GROUPS` in `dist/inventory.js` (`modelGroup`, `qualifies`). Midsize models such as Venza, Sorento, Santa Fe and Highlander are out. Civics and Corollas count only when the listing itself says hybrid.
 - **Tiers** (`matchTier`): `verified` needs a listing opened individually within the last week, a clean-title report and resolved dealer fees, with no accident reported. Only verified cars can be the daily pick. `check` is in range with something still to confirm (`openChecks` lists what). `old` has not been rechecked in over a week.

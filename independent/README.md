@@ -42,3 +42,12 @@ Only after observing a genuine unattended export, its GitHub commit, successful 
 ```
 
 These are placeholders showing the shape, not valid verification evidence. Do not copy this example as configuration. If scheduler metadata is unavailable, scheduled exports remain `scheduled_unverified`; ingestion still works. A one-time export always remains labeled `one_time`, including after an earlier scheduled run was verified. The exporter must not award itself verified status.
+
+## Buyer answers, December 22, 2026
+
+- Budget is now $36,000 at most, including mandatory dealer fees.
+- Restored or rebuilt titles are acceptable. Report them with `history.title: "branded"` and name the brand in `notes`; do not mark them `excluded` for the title alone. Manufacturer buybacks stay excluded. The board shows title-problem cars in their own section, never as the daily pick.
+- Private sellers are preferred. Optional `sellerType`: `"private"` or `"dealer"`. A private listing needs no `fees` value.
+- Preferred, not required: AWD (mostly for the SUVs), and Honda, Toyota, Subaru or Kia.
+- Wanted features: optional `features: {"heatedSeats": true|false|null, "carPlay": true|false|null}`, read from that car's own feature list and never inferred from the trim name.
+- They can buy any time up to March 12, 2027.

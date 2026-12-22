@@ -1,4 +1,4 @@
-> **Criteria changed December 21, 2026.** The buyer wants compact hybrid SUVs plus Civic and Corolla hybrids, 2022–2026, under 40,000 miles and under $40,000, in AZ, CA, NV, OR or WA. The midsize criteria below are historical.
+> **Criteria changed December 21, 2026.** The buyer wants compact hybrid SUVs plus Civic and Corolla hybrids, 2022–2026, under 40,000 miles and no more than $36,000 (lowered December 22), in AZ, CA, NV, OR or WA. The midsize criteria below are historical.
 
 # Used Midsize Hybrid SUV Search — ChatGPT Handoff for Hermes
 

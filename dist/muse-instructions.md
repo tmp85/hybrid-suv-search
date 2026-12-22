@@ -2,8 +2,15 @@
 >
 > - Used hybrids or plug-in hybrids only. No gasoline-only, mild-hybrid or electric vehicles.
 > - Compact and subcompact SUVs: RAV4 Hybrid/Prime, CR-V Hybrid, Tucson, Sportage, Escape, Corolla Cross, Crosstrek, Forester, CX-50, Niro, Kona, Outlander PHEV, Lexus UX/NX, Lincoln Corsair, Dodge Hornet, Alfa Romeo Tonale, Mini Countryman. Plus Honda Civic Hybrid (2025 and 2026 only; no hybrid Civic exists for 2022 to 2024) and Toyota Corolla Hybrid. No midsize SUVs: no Venza, Sorento, Santa Fe, Highlander, RX, CX-90 or Grand Cherokee.
-> - Model years 2022 to 2026. Under 40,000 miles. Under $40,000 including mandatory dealer fees. No minimum price.
-> - AZ, CA, NV, OR, WA. Clean title only.
+> - Model years 2022 to 2026. Under 40,000 miles. No more than $36,000 including mandatory dealer fees. No minimum price.
+> - AZ, CA, NV, OR, WA.
+> - **Buyer answers, December 22, 2026:**
+>   - Budget is now $36,000 at most, including mandatory dealer fees.
+>   - Restored or rebuilt titles are acceptable. Keep reporting them, and say exactly what the brand is in `title_history` (for example `Rebuilt title`, `Salvage title`, `Flood`, `Odometer brand`). "Title issue reported" alone is too vague to act on. Manufacturer buybacks stay excluded. The board shows title-problem cars in their own section and never as the daily pick.
+>   - Private sellers are preferred. Search private listings too (Facebook Marketplace, Craigslist, OfferUp, and private-seller listings on CarGurus and Autotrader). Set `seller_type` to `private` or `dealer`. A private listing has no dealer fees; record whether the seller says the title is in their name and whether there is a loan on the car.
+>   - Preferred, not required: AWD (matters most on the SUVs), and Honda, Toyota, Subaru or Kia. Always record `drivetrain` when the ad shows it; most rows currently say Unknown.
+>   - Wanted features: heated seats and Apple CarPlay. When a listing is opened, set `heated_seats` and `carplay` to true or false from that car's own feature list, or null if it does not say. Do not infer from the trim name.
+>   - They can buy any time up to March 12, 2027.
 > - Photos: for each listing you open, put up to eight direct HTTPS links to that exact car's listing photos in `photos` (main photo first). No stock, logo or placeholder images.
 > - For each listing also record, when the ad shows it: `dealer_fees` (number, with `price` as the total including them) or `fees_included: true`, `title_history`, `accident_history`, the VIN and the link to the specific car. Use null when unknown. A car can only become the daily pick when its listing was opened individually and its title and fees are recorded.
 > - **Give every car its own link (updated 2026-12-21).** On an iSeeCars results page each car opens at its own address, `https://www.iseecars.com/cars-for-sale#id=…`. Record that address in `url`, never the address of the results page, and put the card's thumbnail in `photos`. This needs no extra page loads. A car with only a results-page link cannot be opened by the buyers.

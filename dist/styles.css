@@ -123,3 +123,4 @@
 .cb-morerow{display:flex;justify-content:center;margin:-16px 0 36px}.cb-morerow .button{font-size:14px;min-height:44px;padding:10px 20px}.cb-morerow .button span{font-weight:500;color:#7a877c}
 
 .cb-new{background:#fff1c2;color:#6a4b00;border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700}.cb-tabnote{align-self:center;font-size:12px;color:#7a877c;margin-left:2px}
+.cb-note.warn b{color:#a3412b}.cb-note.warn{color:#6b3a2c}.cb-chips .cb-pref{background:#e4efdc;color:#27563c;font-weight:600}

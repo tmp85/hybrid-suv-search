@@ -288,6 +288,37 @@
               "maxLength": 2000
             },
             "description": "Optional. Up to eight direct HTTPS photo links from this exact listing."
+          },
+          "sellerType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "private",
+              "dealer",
+              null
+            ],
+            "description": "Who is selling. A private seller has no dealer fees."
+          },
+          "features": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "Read from this car's own feature list. Null when the ad does not say; never inferred from the trim name.",
+            "properties": {
+              "heatedSeats": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "carPlay": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            }
           }
         }
       }

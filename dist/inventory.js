@@ -19,7 +19,7 @@ const identity=(url,vin)=>{
  }catch{return '';}
 };
 // Buyer criteria confirmed December 21, 2026: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids.
-export const BUYER=Object.freeze({minYear:2022,maxYear:2026,maxPrice:40000,maxMiles:40000,states:['AZ','CA','NV','OR','WA']});
+export const BUYER=Object.freeze({minYear:2022,maxYear:2026,maxPrice:36000,maxMiles:40000,states:['AZ','CA','NV','OR','WA']});
 // One named list decides scope. Order matters: Corolla Cross is an SUV, not a Corolla.
 // Midsize models (Venza, Sorento, Santa Fe, Highlander, RX and similar) are deliberately absent.
 const GROUPS=[
@@ -40,19 +40,21 @@ export function modelGroup(v){
 export const relevantModel=v=>modelGroup(v)!==null&&Number.isInteger(v.year)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear;
 export function qualifies(v){
  return ['HEV','PHEV'].includes(v.type)&&modelGroup(v)!==null&&Number.isInteger(v.year)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear
-  &&Number.isFinite(v.price)&&v.price>0&&v.price<BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage>=0&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state);
+  &&Number.isFinite(v.price)&&v.price>0&&v.price<=BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage>=0&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state);
 }
 // Photo links recorded by a search agent while it had the listing open. Shown as supplied, not verified.
 export function feedPhotos(value,sourceUrl,agent,checkedAt){
  const items=[...new Set((Array.isArray(value)?value:value?[value]:[]).map(p=>typeof p==='string'?p:p?.url).filter(u=>typeof u==='string'&&u.length<2000&&/^https:\/\/[^\s"'<>]+$/i.test(u)&&!/(?:placeholder|no[-_]?image|no[-_]?photo|logo|favicon|default[-_]?vehicle)/i.test(u)))].slice(0,8);
  return items.length&&typeof sourceUrl==='string'&&/^https?:\/\//i.test(sourceUrl)?{items,sourceUrl,agent,checkedAt}:null;
 }
-export const feesResolved=v=>Number.isFinite(v.fees)||v.feesIncluded===true;
+// A private seller charges no dealer fees, so there is nothing to confirm.
+export const feesResolved=v=>Number.isFinite(v.fees)||v.feesIncluded===true||v.sellerType==='private';
 // What still has to be confirmed before a lead counts as a verified match. Empty means verified.
 export function openChecks(v,now=new Date().toISOString()){
  const out=[],state=listingState(v,now);
  if(state==='awaiting_verification')out.push((v.sources||[]).some(s=>directListingUrl(s.url,v.vin))?'Listing not opened individually':'No link to the specific car');
- if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
+ if(v.title==='Reported branded title')out.push('Title problem reported: ask what kind and see the repair records');
+ else if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
  if(!feesResolved(v))out.push('Dealer fees not confirmed');
  if(/^(?:[1-9]\d* )?accident|^damage/i.test(v.accidents||''))out.push(/^damage/i.test(v.accidents)?'Damage reported':'Accident reported');
  else if(!/^none reported/i.test(v.accidents||''))out.push('Accident history not shown');
@@ -63,6 +65,8 @@ export function matchTier(v,now=new Date().toISOString()){
  if(!qualifies(v)||isArchived(v,now))return null;
  const state=listingState(v,now);
  if(state==='stale')return 'old';
+ // The buyers accept restored titles. These are shown apart and can never be the daily pick.
+ if(v.title==='Reported branded title')return 'branded';
  return state==='verified_active'&&!openChecks(v,now).length?'verified':'check';
 }
 export function listingState(v,now=new Date().toISOString()){
@@ -85,11 +89,15 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
   const accident=/none reported|0 accidents|no accidents/i.test(history)?7:0;
   const owner=v.owners===1?4:0;
   const maintenance=/\b(?:documented|invoices available|service records verified)\b/i.test(v.maintenance||'')&&!/unknown|unverified|not documented/i.test(v.maintenance||'')?12:0;
-  const awd=/AWD|4WD/i.test(v.drive||'')?4:0;
+  // Buyer preferences, not requirements: AWD matters most on the SUVs; four makes, private sellers, heated seats and CarPlay are preferred.
+  const awd=/AWD|4WD/i.test(v.drive||'')?(modelGroup(v)==='suv'?6:3):0;
+  const make=/^(?:Honda|Toyota|Subaru|Kia)\b/i.test(v.name||'')?4:0;
+  const priv=v.sellerType==='private'?5:0;
+  const extras=(v.features?.heatedSeats===true?2:0)+(v.features?.carPlay===true?1:0);
   const availability=state==='verified_active'?8:state==='awaiting_verification'?2:0;
   const risk=/rental|fleet|accidents\? reported|damage reported|buyback|lemon/i.test(history)&&!/^.*0 accidents.*$/.test(history)?5:0;
-  v.score=Math.round((mileage+price+remainingLife+clean+accident+owner+maintenance+awd+availability-risk)*10)/10;
-  v.rankReasons=[`Mileage / remaining-life proxy ${mileage.toFixed(1)}/22`,`Price value ${price.toFixed(1)}/18`,`Age proxy ${remainingLife.toFixed(1)}/10`,`History evidence ${clean+accident+owner}/21`,`Verified service documentation ${maintenance}/12`,`AWD bonus ${awd}/4`,`Availability evidence ${availability}/8`];
+  v.score=Math.round((mileage+price+remainingLife+clean+accident+owner+maintenance+awd+make+priv+extras+availability-risk)*10)/10;
+  v.rankReasons=[`Mileage / remaining-life proxy ${mileage.toFixed(1)}/22`,`Price value ${price.toFixed(1)}/18`,`Age proxy ${remainingLife.toFixed(1)}/10`,`History evidence ${clean+accident+owner}/21`,`Verified service documentation ${maintenance}/12`,`AWD bonus ${awd}/6`,`Preferred make ${make}/4`,`Private seller ${priv}/5`,`Heated seats and CarPlay ${extras}/3`,`Availability evidence ${availability}/8`];
   v.priceDrop=0;
   const historyRows=(v.priceHistory||[]).filter(o=>o.url&&o.date&&Number.isFinite(o.price)).sort((a,b)=>dateValue(a.date)-dateValue(b.date));
   const last=historyRows.at(-1),prior=last&&historyRows.slice(0,-1).reverse().find(o=>identity(o.url,v.vin)===identity(last.url,v.vin)&&o.basis===last.basis&&dateValue(o.date)<dateValue(last.date));
@@ -110,6 +118,8 @@ export function museTitle(row,history=''){
  if(t&&!/^no\b/i.test(t)&&BAD_TITLE.test(t))return 'Reported branded title';
  if(/^(?:clean title|no title (?:issue|problem|brand)s?(?: reported| found)?|title no issues)\b/i.test(t))return 'Reported clean';
  if(t)return 'Unknown';
+ const notes=[row.new_vs_prior,row.concerns,history].filter(Boolean).join(' ');
+ if(/\b(?:salvage|rebuilt|restored|branded)\b[^.]{0,20}\btitle|title (?:issue|problem|brand)s? reported|EXCLUDED[^.]{0,100}(?:salvage|branded)/i.test(notes)&&!/\b(?:no|not a|not) (?:salvage|rebuilt|restored|branded|title (?:issue|problem|brand))/i.test(notes))return 'Reported branded title';
  return /clean title|title no issues|no title issues|clean CARFAX/i.test(history)?'Reported clean':'Unknown';
 }
 export function museAccidents(row,history=''){
@@ -123,10 +133,11 @@ export function museAccidents(row,history=''){
  return read(a)||(a&&!/count unclear|mentioned/i.test(a)?'Unknown':read(history)||'Unknown');
 }
 function explicitState(row){
- if(museTitle(row)==='Reported branded title')return {state:'excluded',reason:'Muse reports a title problem: '+row.title_history};
- if(row.museV2?.status==='excluded'&&/buyback|buy.back|lemon|salvage|branded/i.test(row.title_history||''))return {state:'excluded',reason:'Muse reports exclusion: '+row.title_history};
+ // Restored, rebuilt and other branded titles are accepted by the buyers and shown apart. Manufacturer buybacks are not.
+ const t=typeof row.title_history==='string'?row.title_history:'';
+ if(/buyback|buy.back|lemon/i.test(t)&&!/^no\b/i.test(t.trim()))return {state:'excluded',reason:'Muse reports a manufacturer buyback: '+t};
  const evidence=[row.new_vs_prior,row.concerns].filter(Boolean).join(' ');
- if(/EXCLUDED[^.]{0,100}(?:buyback|buy.back|lemon|salvage|branded)|manufacturer buyback.*(?:reported|badge)/i.test(evidence))return {state:'excluded',reason:evidence};
+ if(/EXCLUDED[^.]{0,100}(?:buyback|buy.back|lemon)|manufacturer buyback.*(?:reported|badge)/i.test(evidence))return {state:'excluded',reason:evidence};
  if(row.verified_active===false&&/(?:page.{0,30}(?:sold or removed|no longer available|already left the lot)|SOLD badge|vehicle has been sold or removed)/i.test(evidence))return {state:'confirmed_unavailable',reason:evidence};
  return null;
 }
@@ -150,6 +161,9 @@ export function normalizeMuse(feed){
   if(!id)throw Error('Muse row needs a VIN or vehicle-specific listing identifier');
   v.id=row.vin||'muse-'+stableHash(id);v.vin=row.vin||null;
   v.title=museTitle(row,history);
+  {const st=typeof row.seller_type==='string'?row.seller_type.trim().toLowerCase():'',s=typeof row.seller==='string'?row.seller:'';
+   v.sellerType=/^private|^owner/.test(st)||/\((?:private|owner)[^)]*\)\s*$|private seller|for sale by owner/i.test(s)?'private':/^dealer/.test(st)||/\(dealer[^)]*\)\s*$/i.test(s)?'dealer':null;
+   v.features={heatedSeats:typeof row.heated_seats==='boolean'?row.heated_seats:null,carPlay:typeof row.carplay==='boolean'?row.carplay:null};}
   v.accidents=museAccidents(row,history);
   v.owners=/(?:1|one)[- ](?:previous )?owner/i.test(history)?1:/2 (?:previous )?owners/i.test(history)?2:/3 (?:previous )?owners/i.test(history)?3:null;
   v.use=/rental/i.test(history)?'Rental reported':/fleet/i.test(history)?'Fleet reported':/personal/i.test(history)?'Personal reported':'Unknown';
@@ -238,11 +252,13 @@ export function normalizeIndependent(feed,now=new Date().toISOString()){
   if(history.accidents!=null&&!['none_reported','reported','unknown'].includes(history.accidents))throw Error('Invalid independent accident classification');
   if(history.owners!=null&&(!Number.isInteger(history.owners)||history.owners<1||history.owners>50))throw Error('Invalid independent owner count');
   if(history.evidenceUrl)evidenceUrl(history.evidenceUrl,'history evidence URL');
+  if(row.sellerType!=null&&!['private','dealer'].includes(row.sellerType))throw Error('Invalid independent seller type');
+  const feat=row.features||{};for(const k of ['heatedSeats','carPlay'])if(feat[k]!=null&&typeof feat[k]!=='boolean')throw Error('Invalid independent feature flag');
   const priceBasis=textField(row.priceBasis,'priceBasis'),isObserved=verification.status==='ad_observed'&&!!directListingUrl(url,vin),archived=['confirmed_unavailable','excluded'].includes(verification.status);
   const state=archived?verification.status:isObserved?'verified_active':['inaccessible','not_found'].includes(verification.status)?'stale':'awaiting_verification';
   const observation={source:'ChatGPT independent',runId:feed.runId,url,checkedAt:observedAt,price:row.price,priceBasis,availability:note,notes:row.notes||''};
   const supplied=feedPhotos(row.photos||row.imageUrl,url,'ChatGPT',observedAt);
-  return {...(supplied?{suppliedPhotos:supplied}:{}),id,vin,name,trim:textField(row.trim,'trim',true,150),year:row.year,price:row.price,mileage:row.mileage,city:textField(row.city,'city',false,100),state:textField(row.state,'state',false,30),drive:row.drive||'Unknown',type:row.type,rows:row.rows||null,seller:textField(row.seller,'seller',true,150),fees:row.fees??null,feeNote:priceBasis,title:titleMap[history.title||'unknown'],accidents:history.accidents==='none_reported'?'None reported':history.accidents==='reported'?'Accident reported':'Unknown',owners:history.owners??null,use:history.use||'Unknown',maintenance:history.maintenance||'Unknown',checked:observedAt,lastVerified:isObserved?observedAt:null,availability:note,listingState:state,status:archived?'removed':isObserved?'shortlist':'watchlist',origin:'ChatGPT independent',imported:true,color:'blue',discoveryAgents:['ChatGPT independent'],sourceIds:[sourceId],sourcePresence:{independent:{present:true,observedAt,mode:'observations',runId:feed.runId}},currentObservation:{source:'ChatGPT independent',observedAt,url,priceBasis},evidence:archived?{source:'ChatGPT independent',url:verificationUrl,date:observedAt,reason:note}:null,verification:['inaccessible','not_found'].includes(verification.status)?{result:verification.status,url:verificationUrl,checkedAt:observedAt,reason:note}:undefined,historySource:'ChatGPT independent report; history claims attributed to recorded sources',historyDate:observedAt.slice(0,10),sellerClaim:row.notes||note,reason:'Independent discovery; ranked with the same evidence rules as every source.',concern:row.notes||note,unknowns:['Seller-confirmed unsold status','Complete title/history evidence','Maintenance invoices','Battery condition'],sources:[{label:'Original listing · via ChatGPT independent',url},...(history.evidenceUrl&&history.evidenceUrl!==url?[{label:'Reported history evidence',url:history.evidenceUrl}]:[])],observations:[observation],priceHistory:[{date:observedAt,price:row.price,url,agent:'ChatGPT independent',basis:priceBasis}],events:[{date:observedAt,text:'ChatGPT independent observation: '+note}]};
+  return {...(supplied?{suppliedPhotos:supplied}:{}),id,vin,name,trim:textField(row.trim,'trim',true,150),year:row.year,price:row.price,mileage:row.mileage,city:textField(row.city,'city',false,100),state:textField(row.state,'state',false,30),drive:row.drive||'Unknown',type:row.type,rows:row.rows||null,seller:textField(row.seller,'seller',true,150),sellerType:row.sellerType??null,features:{heatedSeats:feat.heatedSeats??null,carPlay:feat.carPlay??null},fees:row.fees??null,feeNote:priceBasis,title:titleMap[history.title||'unknown'],accidents:history.accidents==='none_reported'?'None reported':history.accidents==='reported'?'Accident reported':'Unknown',owners:history.owners??null,use:history.use||'Unknown',maintenance:history.maintenance||'Unknown',checked:observedAt,lastVerified:isObserved?observedAt:null,availability:note,listingState:state,status:archived?'removed':isObserved?'shortlist':'watchlist',origin:'ChatGPT independent',imported:true,color:'blue',discoveryAgents:['ChatGPT independent'],sourceIds:[sourceId],sourcePresence:{independent:{present:true,observedAt,mode:'observations',runId:feed.runId}},currentObservation:{source:'ChatGPT independent',observedAt,url,priceBasis},evidence:archived?{source:'ChatGPT independent',url:verificationUrl,date:observedAt,reason:note}:null,verification:['inaccessible','not_found'].includes(verification.status)?{result:verification.status,url:verificationUrl,checkedAt:observedAt,reason:note}:undefined,historySource:'ChatGPT independent report; history claims attributed to recorded sources',historyDate:observedAt.slice(0,10),sellerClaim:row.notes||note,reason:'Independent discovery; ranked with the same evidence rules as every source.',concern:row.notes||note,unknowns:['Seller-confirmed unsold status','Complete title/history evidence','Maintenance invoices','Battery condition'],sources:[{label:'Original listing · via ChatGPT independent',url},...(history.evidenceUrl&&history.evidenceUrl!==url?[{label:'Reported history evidence',url:history.evidenceUrl}]:[])],observations:[observation],priceHistory:[{date:observedAt,price:row.price,url,agent:'ChatGPT independent',basis:priceBasis}],events:[{date:observedAt,text:'ChatGPT independent observation: '+note}]};
  });
 }
 function stableHash(s){let x=2166136261;for(const c of s)x=Math.imul(x^c.charCodeAt(0),16777619);return (x>>>0).toString(36);}
@@ -296,12 +312,16 @@ function observationOrder(a,b){
  const signature=(v,o)=>JSON.stringify([o.url||'',o.priceBasis||'',v.price,v.mileage,v.name]);
  return signature(a,x).localeCompare(signature(b,y));
 }
+const titleOnlyExclusion=v=>v.listingState==='excluded'&&/^Muse reports (?:a title problem|exclusion): /.test(v.evidence?.reason||'')&&!/buyback|buy.back|lemon/i.test(v.evidence.reason);
 function merge(a,b){
  const latest=observationOrder(a,b)>=0;
  const result=latest?{...a,...b,id:a.id}:{...b,...a};
  result.vin=a.vin||b.vin||null;
  for(const field of ['sources','observations','events','discoveryAgents','priceHistory','sourceIds','verificationHistory','priceConflicts'])result[field]=union(a[field],b[field]);
  result.sourcePresence={...(a.sourcePresence||{}),...(b.sourcePresence||{})};
+ // A known answer from either agent is kept; a blank from the newer row never erases it.
+ result.sellerType=result.sellerType||a.sellerType||b.sellerType||null;
+ result.features={heatedSeats:result.features?.heatedSeats??a.features?.heatedSeats??b.features?.heatedSeats??null,carPlay:result.features?.carPlay??a.features?.carPlay??b.features?.carPlay??null};
  if(a.price!==b.price&&String(a.checked).slice(0,10)===String(b.checked).slice(0,10)&&a.currentObservation?.source!==b.currentObservation?.source){
   result.priceConflicts=union(result.priceConflicts,[a,b].map(v=>({price:v.price,...v.currentObservation})));
   result.unknowns=union(result.unknowns,['Conflicting contemporaneous quotes; obtain a current written price.']);
@@ -310,8 +330,11 @@ function merge(a,b){
  if(b.verification)result.verificationHistory=union(result.verificationHistory,[b.verification]);
  if(a.verification&&b.lastVerified&&b.listingState==='verified_active'&&dateValue(b.lastVerified)>dateValue(a.verification.checkedAt)&&!b.verification)delete result.verification;
  if(a.verification&&b.verification&&dateValue(a.verification.checkedAt)>dateValue(b.verification.checkedAt))result.verification=a.verification;
- if(isArchived(a)){result.listingState=a.listingState;result.evidence=a.evidence;}
- if(isArchived(b)){result.listingState=b.listingState;result.evidence=b.evidence;}
+ // Exclusions are sticky, with one exception: cars removed only for a restored or branded title come back
+ // once the source row is no longer excluded, because the buyers now accept those titles.
+ const lift=(x,y)=>titleOnlyExclusion(x)&&!isArchived(y);
+ if(lift(a,b)){result.listingState=b.listingState;result.evidence=b.evidence??null;}else if(isArchived(a)){result.listingState=a.listingState;result.evidence=a.evidence;}
+ if(lift(b,a)){result.listingState=a.listingState;result.evidence=a.evidence??null;}else if(isArchived(b)){result.listingState=b.listingState;result.evidence=b.evidence;}
  return result;
 }
 export function countInventory(vehicles,now){

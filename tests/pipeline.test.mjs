@@ -34,15 +34,15 @@ test('a blocked automated check is not evidence: only a missing page demotes, an
  const newer=buildInventory({previous:first,muse:feed([next],'2026-11-01'),now:'2026-11-01T18:00:00Z'});
  assert.equal(newer.vehicles[0].listingState,'verified_active');assert.equal(newer.vehicles[0].verification,undefined);assert.equal(newer.vehicles[0].verificationHistory[0].result,'not_found');
 });
-test('buyer criteria: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids, 2022-2026, strictly under 40k miles and $40k',()=>{
+test('buyer criteria: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids, 2022-2026, under 40k miles and up to $36k',()=>{
  const q=o=>rankVehicles([{...dataset().vehicles[0],type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',trim:'',...o}],now)[0];
  const groups={'Honda CR-V Hybrid':'suv','Toyota RAV4 Hybrid':'suv','Toyota Corolla Cross Hybrid':'suv','Hyundai Tucson Hybrid':'suv','Lexus NX 350h':'suv','Mitsubishi Outlander PHEV':'suv','Honda Civic Hybrid':'civic','Toyota Corolla Hybrid':'corolla'};
  for(const [name,group] of Object.entries(groups)){const v=q({name});assert.equal(v.eligibility.qualifies,true,name);assert.equal(v.group,group,name);}
  assert.equal(q({name:'Honda Civic',trim:'Sport Hybrid'}).group,'civic');
  for(const name of ['Kia Sorento Hybrid','Toyota Highlander Hybrid','Lexus RX 350h','Toyota Venza','Hyundai Santa Fe Hybrid','Honda Civic','Toyota Corolla','Honda Accord Hybrid'])assert.equal(q({name}).eligibility.qualifies,false,name);
  const name='Honda CR-V Hybrid';
- for(const o of [{year:2022},{year:2026},{price:39999.99},{mileage:39999},{price:19800},{type:'PHEV'}])assert.equal(q({name,...o}).eligibility.qualifies,true,JSON.stringify(o));
- for(const o of [{year:2021},{year:2027},{mileage:40000},{price:40000},{state:'UT'},{type:'Gasoline'},{mileage:null},{price:null}])assert.equal(q({name,...o}).eligibility.qualifies,false,JSON.stringify(o));
+ for(const o of [{year:2022},{year:2026},{price:36000},{price:35999.99},{mileage:39999},{price:19800},{type:'PHEV'}])assert.equal(q({name,...o}).eligibility.qualifies,true,JSON.stringify(o));
+ for(const o of [{year:2021},{year:2027},{mileage:40000},{price:36000.01},{price:39999},{state:'UT'},{type:'Gasoline'},{mileage:null},{price:null}])assert.equal(q({name,...o}).eligibility.qualifies,false,JSON.stringify(o));
 });
 test('only a recently opened listing with a clean-title report and resolved fees can be the daily pick',()=>{
  const base={...dataset().vehicles[0],name:'Honda CR-V Hybrid',type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',listingState:'verified_active',lastVerified:now.slice(0,10),checked:now.slice(0,10),title:'Reported clean',fees:390,accidents:'None reported'};
@@ -54,7 +54,7 @@ test('only a recently opened listing with a clean-title report and resolved fees
  assert.equal(t({accidents:'1 accident reported'}).tier,'check');
  assert.equal(t({listingState:'awaiting_verification'}).tier,'check');
  assert.equal(t({lastVerified:'2026-01-01',checked:'2026-01-01'}).tier,'old');
- assert.equal(t({name:'Kia Sorento Hybrid'}).tier,null);assert.equal(t({price:40000}).tier,null);
+ assert.equal(t({name:'Kia Sorento Hybrid'}).tier,null);assert.equal(t({price:36001}).tier,null);
 });
 test('Muse fee and title fields feed the verified tier',()=>{
  const base={...row,model:'Honda CR-V Hybrid',year:2024,mileage:20000,price:32000,history:'',title_history:'Clean title',accident_history:'0 accidents reported'};
@@ -77,16 +77,21 @@ test('iSeeCars car links count as car-specific; iSeeCars search pages do not',as
  assert.deepEqual(one({verified_active:null}).openChecks,['Listing not opened individually']);
  assert(one({url:'https://www.iseecars.com/used_cars-t5989-used-kia-niro-for-sale',verified_active:null}).openChecks.includes('No link to the specific car'));
 });
-test('Muse title and accident wording: problems exclude or block, unknowns never pass as clean',()=>{
+test('Muse title and accident wording: title problems are shown apart, buybacks are removed, unknowns never pass as clean',()=>{
  const base={...row,model:'Toyota Corolla Hybrid',trim:'LE',year:2025,mileage:9000,price:22000,verified_active:true,history:'',title_history:'Clean title',accident_history:'0 accidents reported',fees_included:true};
  const one=o=>rankVehicles(normalizeMuse(feed([{...base,...o}])),now)[0];
  assert.equal(one({}).tier,'verified');
  assert.equal(one({title_history:'No title issues reported'}).title,'Reported clean');
  for(const bad of ['Title issue reported','Branded title','Manufacturer buyback','Salvage / total-loss title issue reported']){
-  const v=one({title_history:bad});assert.equal(v.title,'Reported branded title',bad);assert.equal(v.tier,null,bad);assert(isArchived(v,now),bad);
+  const v=one({title_history:bad}),buyback=/buyback/i.test(bad);assert.equal(v.title,'Reported branded title',bad);
+  // The buyers accept restored titles: shown in their own tier, never verified. Manufacturer buybacks stay out.
+  assert.equal(v.tier,buyback?null:'branded',bad);assert.equal(isArchived(v,now),buyback,bad);
+  if(!buyback)assert.deepEqual(v.openChecks,['Title problem reported: ask what kind and see the repair records'],bad);
  }
+ assert.equal(one({title_history:null,history:'',concerns:'EXCLUDED: salvage title per AutoCheck'}).tier,'branded');
+ assert.equal(one({title_history:null,history:'Clean title; not a salvage title',concerns:''}).tier,'verified');
  // An older free-text note must not override a newer structured finding.
- assert.equal(one({history:'CarGurus: clean title, 0 accidents',title_history:'Title issue reported'}).tier,null);
+ assert.equal(one({history:'CarGurus: clean title, 0 accidents',title_history:'Title issue reported'}).tier,'branded');
  assert.equal(one({title_history:'Not shown',history:'clean title per seller'}).title,'Unknown');
  const acc=(a,h='')=>one({accident_history:a,history:h});
  assert.deepEqual(acc('1 accident(s) reported').openChecks,['Accident reported']);
@@ -97,6 +102,29 @@ test('Muse title and accident wording: problems exclude or block, unknowns never
  assert.deepEqual(acc('Accident history mentioned, count unclear').openChecks,['Accident history not shown']);
  assert.equal(acc('Accident history mentioned, count unclear','CarGurus: 0 accidents, 1 owner').accidents,'None reported');
  assert.equal(acc('No accidents reported').tier,'verified');
+});
+test('buyer preferences rank but never filter: AWD, preferred makes, private sellers, heated seats and CarPlay',()=>{
+ const base={...row,model:'Honda CR-V Hybrid',trim:'EX',year:2024,mileage:20000,price:30000,drivetrain:'FWD',verified_active:true,history:'',title_history:'Clean title',accident_history:'0 accidents reported'};
+ const one=o=>rankVehicles(normalizeMuse(feed([{...base,...o}])),now)[0];
+ const plain=one({});assert.equal(plain.tier,'check');assert.deepEqual(plain.openChecks,['Dealer fees not confirmed']);assert.equal(plain.sellerType,null);
+ assert(one({drivetrain:'AWD'}).score>plain.score);
+ assert(one({model:'Hyundai Tucson Hybrid'}).score<plain.score);assert.equal(one({model:'Hyundai Tucson Hybrid'}).eligibility.qualifies,true);
+ assert(one({heated_seats:true,carplay:true}).score>plain.score);assert.deepEqual(one({heated_seats:true,carplay:false}).features,{heatedSeats:true,carPlay:false});
+ // A private seller has no dealer fees to confirm, so the fee check falls away.
+ const priv=one({seller:'Owner in Mesa (private seller)'});assert.equal(priv.sellerType,'private');assert.equal(priv.tier,'verified');assert(priv.score>plain.score);
+ assert.equal(one({seller_type:'private'}).sellerType,'private');assert.equal(one({seller:'Kia of Cerritos (dealer)'}).sellerType,'dealer');
+});
+test('cars removed earlier for a restored or branded title return as title-problem leads; buybacks stay removed',()=>{
+ const base={...row,model:'Toyota Corolla Hybrid',trim:'LE',year:2025,mileage:9000,price:22000,verified_active:true,history:'',accident_history:'0 accidents reported',fees_included:true};
+ const run=title=>{
+  const first=buildInventory({muse:feed([{...base,title_history:title}]),now});
+  // Simulate the earlier rule, which archived every title problem.
+  Object.assign(first.vehicles[0],{listingState:'excluded',evidence:{source:'Muse',reason:'Muse reports a title problem: '+title}});
+  const next=buildInventory({previous:first,muse:feed([{...base,title_history:title,verification_date:'2026-11-01'}],'2026-11-01'),now:'2026-11-01T18:00:00Z'});
+  return rankVehicles(next.vehicles,'2026-11-01T18:00:00Z')[0];
+ };
+ assert.equal(run('Title issue reported').tier,'branded');assert.equal(run('Salvage / total-loss title issue reported').tier,'branded');
+ assert.equal(run('Manufacturer buyback').tier,null);
 });
 test('photo links recorded by a feed are kept as supplied, with unsafe or placeholder links dropped',async()=>{
  const {photosFor}=await import('../dist/photos.js');

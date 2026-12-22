@@ -97,7 +97,7 @@ function render(){
  $('#metricAll').textContent=state.vehicles.length;
  $('#metricHermes').textContent=state.vehicles.filter(v=>latestHermes(v)&&!v.imported).length||'—';
  $('#metricGap').textContent=STATES.reduce((a,b)=>state.vehicles.filter(v=>v.state===a).length<=state.vehicles.filter(v=>v.state===b).length?a:b);
- $('#heroBudget').textContent=(state.criteria.minPrice?money(state.criteria.minPrice)+'–'+money(state.criteria.maxPrice):'Under '+money(state.criteria.maxPrice));
+ $('#heroBudget').textContent=(state.criteria.minPrice?money(state.criteria.minPrice)+'–'+money(state.criteria.maxPrice):'Up to '+money(state.criteria.maxPrice));
  $('#heroStates').textContent=state.criteria.states.length+' western states';
  $('#stateFilters').innerHTML=STATES.map(s=>'<button class="state-button '+(state.criteria.states.includes(s)?'selected':'')+'" data-state="'+s+'" aria-pressed="'+state.criteria.states.includes(s)+'">'+s+'</button>').join('');
  const sources=[...new Set(state.vehicles.flatMap(marketplaces))].sort();$('#sourceFilter').innerHTML='<option value="all">All sources</option>'+sources.map(s=>'<option value="'+e(s)+'">'+e(s)+'</option>').join('');$('#sourceFilter').value=state.criteria.source||'all';$('#includeUnknown').checked=state.criteria.includeUnknown!==false;
@@ -133,7 +133,7 @@ function passesFilters(v){
  return true;
 }
 function homePool(){return state.vehicles.filter(v=>v.tier&&decision(v)!=='removed'&&!state.hidden.includes(vehicleKey(v))&&passesFilters(v));}
-const feeLine=v=>Number.isFinite(v.fees)?(v.fees>0?'Includes '+money(v.fees)+' dealer fees':'No added dealer fees reported'):v.feesIncluded?'Dealer fees included in the price':'Dealer fees not confirmed';
+const feeLine=v=>v.sellerType==='private'?'Private seller, no dealer fees':Number.isFinite(v.fees)?(v.fees>0?'Includes '+money(v.fees)+' dealer fees':'No added dealer fees reported'):v.feesIncluded?'Dealer fees included in the price':'Dealer fees not confirmed';
 const dropBadge=v=>Number(v.priceDrop)>0?'<span class="cb-drop">↓ '+money(v.priceDrop)+'</span>':'';
 const heart=v=>{const k=vehicleKey(v),fav=state.favorites.includes(k);return '<button class="cb-heart '+(fav?'saved':'')+'" data-favorite="'+e(k)+'" aria-label="'+(fav?'Remove from saved: ':'Save ')+e(vehicleTitle(v))+'" aria-pressed="'+fav+'">'+icon('heart')+'</button>';};
 // Day a car first appeared in either feed, in Arizona time. Used to tell new finds from re-checked ones.
@@ -144,6 +144,8 @@ const isNew=v=>{const f=firstSeen(v);return !!f&&f===latestReportDay();};
 const newBadge=v=>(v.tier==='verified'||isOneAway(v))&&isNew(v)?'<span class="cb-new">New today</span>':'';
 // One open item that a phone call or a page visit can settle. A reported accident is a finding, not a pending check.
 const isOneAway=v=>v.tier==='check'&&(v.openChecks||[]).length===1&&!/^(?:accident|damage) reported/i.test(v.openChecks[0]);
+// Things the buyers asked for, shown only when a feed has confirmed them.
+const prefList=v=>[v.sellerType==='private'?'Private seller':null,v.features?.heatedSeats===true?'Heated seats':null,v.features?.carPlay===true?'CarPlay':null].filter(Boolean);
 const groupChip=v=>v.group?'<span class="cb-group '+e(v.group)+'">'+e(GROUP_LABELS[v.group])+'</span>':'';
 function listingLink(v){const l=originalListing(v);return l?'<a class="cb-link" href="'+e(l.url)+'" target="_blank" rel="noopener noreferrer">View listing <span aria-hidden="true">↗</span></a>':'<span class="cb-link muted">No direct listing link yet</span>';}
 const compareBox=v=>'<label class="cb-compare"><input type="checkbox" data-select="'+e(vehicleKey(v))+'" '+(state.selected.includes(vehicleKey(v))?'checked':'')+'> Compare</label>';
@@ -178,16 +180,17 @@ const artwork=(v,extra='')=>'<div class="cb-art">'+illustration(v)+(photosFor(v)
 function leadNote(v){
  if(v.tier==='verified')return '<p class="cb-note ok">'+icon('check')+'<span>Listing opened '+e(dateLabel(v.lastVerified))+'. Clean title reported, fees confirmed.'+(firstSeen(v)&&firstSeen(v)<azDay(v.lastVerified)?' On the board since '+e(dateLabel(firstSeen(v)))+'.':'')+'</span></p>';
  if(v.tier==='check')return '<div class="cb-note"><b>To confirm</b><ul>'+(v.openChecks||[]).map(c=>'<li>'+e(c)+'</li>').join('')+'</ul></div>';
+ if(v.tier==='branded')return '<div class="cb-note warn"><b>Title problem reported</b><ul>'+(v.openChecks||[]).map(c=>'<li>'+e(c)+'</li>').join('')+'</ul></div>';
  if(v.tier==='old')return '<p class="cb-note">Not rechecked since '+e(dateLabel(v.lastVerified||v.checked))+'. It may be gone.</p>';
  return '<p class="cb-note">'+(isArchived(v)?'No longer available, or excluded for its history.':'Outside the current search criteria.')+'</p>';
 }
 function leadCard(v){
  const k=e(vehicleKey(v)),photos=photosFor(v),hidden=state.hidden.includes(vehicleKey(v));
- return '<article class="cb-card" data-vehicle-id="'+k+'">'+artwork(v,groupChip(v)+heart(v))+'<div class="cb-body">'+'<h3>'+e(v.year||'')+' '+e(v.name)+'</h3><p class="cb-meta"><span>'+e(v.trim&&v.trim!==v.name?v.trim:'Trim not listed')+'</span><span>'+icon('pin')+e(v.city)+', '+e(v.state)+'</span></p><div class="cb-price"><strong>'+money(v.price)+'</strong>'+dropBadge(v)+newBadge(v)+'<small>'+e(feeLine(v))+'</small></div><div class="cb-chips"><span>'+number(v.mileage)+' mi</span><span>'+e(v.drive&&v.drive!=='Unknown'?v.drive:'Drive not listed')+'</span><span>'+e(v.type==='PHEV'?'Plug-in hybrid':'Hybrid')+'</span></div>'+leadNote(v)+'<div class="cb-actions">'+compareBox(v)+'<button class="button dark" data-detail="'+k+'">Details <span aria-hidden="true">→</span></button></div><div class="cb-links">'+listingLink(v)+(hidden?'<button class="cb-link" data-unhide="'+k+'">Restore to shortlist</button>':'<button class="cb-link" data-hide="'+k+'">Hide</button>')+'</div></div></article>';
+ return '<article class="cb-card" data-vehicle-id="'+k+'">'+artwork(v,groupChip(v)+heart(v))+'<div class="cb-body">'+'<h3>'+e(v.year||'')+' '+e(v.name)+'</h3><p class="cb-meta"><span>'+e(v.trim&&v.trim!==v.name?v.trim:'Trim not listed')+'</span><span>'+icon('pin')+e(v.city)+', '+e(v.state)+'</span></p><div class="cb-price"><strong>'+money(v.price)+'</strong>'+dropBadge(v)+newBadge(v)+'<small>'+e(feeLine(v))+'</small></div><div class="cb-chips"><span>'+number(v.mileage)+' mi</span><span>'+e(v.drive&&v.drive!=='Unknown'?v.drive:'Drive not listed')+'</span><span>'+e(v.type==='PHEV'?'Plug-in hybrid':'Hybrid')+'</span>'+prefList(v).map(p=>'<span class="cb-pref">'+e(p)+'</span>').join('')+'</div>'+leadNote(v)+'<div class="cb-actions">'+compareBox(v)+'<button class="button dark" data-detail="'+k+'">Details <span aria-hidden="true">→</span></button></div><div class="cb-links">'+listingLink(v)+(hidden?'<button class="cb-link" data-unhide="'+k+'">Restore to shortlist</button>':'<button class="cb-link" data-hide="'+k+'">Hide</button>')+'</div></div></article>';
 }
 function pickCard(v,pool){
  const k=e(vehicleKey(v)),photos=photosFor(v);
- return '<section class="cb-pick" aria-label="Daily pick" data-vehicle-id="'+k+'">'+artwork(v,heart(v))+'<div class="cb-pick-body"><div class="cb-eyebrow"><span>DAILY PICK <i>/</i> '+e((v.city+', '+v.state).toUpperCase())+'</span>'+'</div><h2>'+e(v.year)+' '+e(v.name)+'</h2><p class="cb-pick-meta">'+[v.trim,number(v.mileage)+' mi',v.drive&&v.drive!=='Unknown'?v.drive:null,v.type==='PHEV'?'Plug-in hybrid':'Hybrid'].filter(Boolean).map(e).join(' · ')+'</p><div class="cb-price"><strong>'+money(v.price)+'</strong>'+dropBadge(v)+newBadge(v)+'<small>'+e(feeLine(v))+'</small></div><p class="cb-pick-reason">'+e(pickReason(v,pool))+'</p><div class="cb-pick-actions"><button class="button cb-lime" data-detail="'+k+'">View details <span aria-hidden="true">→</span></button>'+compareBox(v)+listingLink(v)+'</div></div></section>';
+ return '<section class="cb-pick" aria-label="Daily pick" data-vehicle-id="'+k+'">'+artwork(v,heart(v))+'<div class="cb-pick-body"><div class="cb-eyebrow"><span>DAILY PICK <i>/</i> '+e((v.city+', '+v.state).toUpperCase())+'</span>'+'</div><h2>'+e(v.year)+' '+e(v.name)+'</h2><p class="cb-pick-meta">'+[v.trim,number(v.mileage)+' mi',v.drive&&v.drive!=='Unknown'?v.drive:null,v.type==='PHEV'?'Plug-in hybrid':'Hybrid',...prefList(v)].filter(Boolean).map(e).join(' · ')+'</p><div class="cb-price"><strong>'+money(v.price)+'</strong>'+dropBadge(v)+newBadge(v)+'<small>'+e(feeLine(v))+'</small></div><p class="cb-pick-reason">'+e(pickReason(v,pool))+'</p><div class="cb-pick-actions"><button class="button cb-lime" data-detail="'+k+'">View details <span aria-hidden="true">→</span></button>'+compareBox(v)+listingLink(v)+'</div></div></section>';
 }
 function researchLine(){
  if(!inventory)return 'Loading the latest research…';
@@ -207,7 +210,7 @@ function renderHome(){
  const verified=inTab.filter(v=>v.tier==='verified').sort(homeSorts.recommended),pick=verified[0]||null;
  const feesOnly=v=>v.openChecks[0]==='Dealer fees not confirmed'?0:1;
  const oneAway=inTab.filter(isOneAway).sort((a,b)=>feesOnly(a)-feesOnly(b)||sort(a,b)).slice(0,12),shown=new Set(oneAway.map(vehicleKey));
- const also=verified.slice(1).sort(sort),check=inTab.filter(v=>v.tier==='check'&&!shown.has(vehicleKey(v))).sort(sort),old=inTab.filter(v=>v.tier==='old').sort(sort);
+ const also=verified.slice(1).sort(sort),check=inTab.filter(v=>v.tier==='check'&&!shown.has(vehicleKey(v))).sort(sort),old=inTab.filter(v=>v.tier==='old').sort(sort),branded=inTab.filter(v=>v.tier==='branded').sort(sort);
  const ok=current.filter(v=>v.tier==='verified');
  const tabs=[['all','All',ok.length],...Object.entries(GROUP_LABELS).map(([k,l])=>[k,l,ok.filter(v=>v.group===k).length])];
  const tabName=homeTab==='all'?'':GROUP_LABELS[homeTab]+' ';
@@ -217,6 +220,7 @@ function renderHome(){
  if(also.length)html+='<div class="cb-head"><h2>Also worth a look <span>'+also.length+'</span></h2><p>Verified the same way as the daily pick.</p></div><div class="cb-grid">'+also.map(leadCard).join('')+'</div>';
  if(oneAway.length)html+='<div class="cb-head"><h2>One check away <span>'+oneAway.length+'</span></h2><p>Everything else is confirmed. Dealer fees are the usual gap, so ask for a written out-the-door price.</p></div><div class="cb-grid">'+oneAway.map(leadCard).join('')+'</div>';
  if(check.length)html+='<div class="cb-head"><h2>Needs checking <span>'+check.length+'</span></h2><p>In range on paper. Each one has something to confirm before it counts as a match.</p></div><div class="cb-grid">'+check.slice(0,homeLimit).map(leadCard).join('')+'</div>'+(check.length>homeLimit?'<p class="cb-morerow"><button class="button light" data-more>Show '+Math.min(12,check.length-homeLimit)+' more <span>('+(check.length-homeLimit)+' not shown)</span></button></p>':'');
+ if(branded.length)html+='<div class="cb-head"><h2>Title problem reported <span>'+branded.length+'</span></h2><p>Usually priced lower. Restored titles are acceptable for this search, but they can be harder to insure, finance and resell. Find out what the title brand is and see the repair records before travelling.</p></div><div class="cb-grid">'+branded.slice(0,12).map(leadCard).join('')+'</div>'+(branded.length>12?'<p class="cb-foot">Showing 12 of '+branded.length+'. The rest are under All discoveries.</p>':'');
  if(old.length)html+='<details class="cb-old"><summary>'+old.length+' older '+(old.length===1?'lead':'leads')+' not rechecked in over a week</summary><p>These were in range when last seen. Treat them as possibly sold until they are rechecked.</p><div class="cb-grid">'+old.slice(0,12).map(leadCard).join('')+'</div>'+(old.length>12?'<p>Showing 12 of '+old.length+'. The rest are under All discoveries.</p>':'')+'</details>';
  html+='<p class="cb-foot">Prices are before tax, registration and travel. Saved, hidden and compared cars stay on this browser only.</p><p class="cb-more"><button class="cb-link" data-view="hidden">Hidden ('+state.hidden.length+')</button><button class="cb-link" data-view="all">All discoveries</button><button class="cb-link" data-view="coverage">Search coverage</button><button class="cb-link" data-view="history">Research history</button></p>';
  box.innerHTML=html;
@@ -289,7 +293,7 @@ function updateImportSource(){const source=$('#importSource').value;$('#copyHerm
 
 function resetCriteria(){state.criteria=structuredClone(defaultCriteria);persist();render();}
 function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
-const hermesInstructions='Export your independent compact hybrid SUV, Civic and Corolla hybrid search (2022-2026, under 40,000 miles, under $40,000) as JSON: {"vehicles":[{"vin":"17-CHARACTER-VIN","name":"Toyota Venza","trim":"LE","year":2022,"price":24484,"mileage":64180,"city":"Montclair","state":"CA","drivetrain":"AWD","hybridType":"HEV","rows":2,"checkedAt":"2026-10-15T07:00:00-07:00","url":"https://original-listing-url","priceBasis":"Describe mandatory fees and conditional pricing","titleHistory":"Separate seller claims from report evidence and dates","availability":"Describe the evidence; do not assume unsold","notes":"History conflicts, missing maintenance, recalls and battery checks"}]}. Use real observed facts only. Include all your discoveries, not just the top five. Use null for unknown values. Do not contact sellers. This is for a friend; home destination and departure airport are unknown.';
+const hermesInstructions='Export your independent compact hybrid SUV, Civic and Corolla hybrid search (2022-2026, under 40,000 miles, up to $36,000) as JSON: {"vehicles":[{"vin":"17-CHARACTER-VIN","name":"Toyota Venza","trim":"LE","year":2022,"price":24484,"mileage":64180,"city":"Montclair","state":"CA","drivetrain":"AWD","hybridType":"HEV","rows":2,"checkedAt":"2026-10-15T07:00:00-07:00","url":"https://original-listing-url","priceBasis":"Describe mandatory fees and conditional pricing","titleHistory":"Separate seller claims from report evidence and dates","availability":"Describe the evidence; do not assume unsold","notes":"History conflicts, missing maintenance, recalls and battery checks"}]}. Use real observed facts only. Include all your discoveries, not just the top five. Use null for unknown values. Do not contact sellers. This is for a friend; home destination and departure airport are unknown.';
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button,a');if(!b)return;
  if(b.hasAttribute('data-gallery-photo')){

@@ -21,7 +21,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function fetchText(url){
  let error;
  for(let attempt=0;attempt<3;attempt++){
-  try{const r=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{'User-Agent':'HybridSearchData/1.0 (+https://github.com/tmp85/hybrid-suv-search)','Accept':'application/json,text/html'}});if(!r.ok)throw Error(`${new URL(url).hostname} HTTP ${r.status}`);const text=await r.text();if(text.length>3000000)throw Error('Source exceeds size limit');return text;}catch(e){error=e;if(attempt<2)await pause((attempt+1)*1500);}
+  try{const r=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{'User-Agent':'HybridSearchData/1.0 (+https://github.com/tmp85/hybrid-suv-search)','Accept':'application/json,text/html'}});if(!r.ok)throw Error(`${new URL(url).hostname} HTTP ${r.status}`);const text=await r.text();if(text.length>30000000)throw Error('Source exceeds size limit');return text;}catch(e){error=e;if(attempt<2)await pause((attempt+1)*1500);}
  }
  throw error;
 }
