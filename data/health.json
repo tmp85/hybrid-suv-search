@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:20:46.554Z",
+  "generatedAt": "2026-12-22T04:22:22.957Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T04:20:46.554Z",
+      "lastAttemptAt": "2026-12-22T04:22:22.957Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:20:46.554Z",
+      "lastSuccessAt": "2026-12-22T04:22:22.957Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 563,
@@ -32,10 +32,10 @@
     },
     "independent": {
       "status": "warning",
-      "lastSuccessAt": "2026-12-22T04:20:46.554Z",
+      "lastSuccessAt": "2026-12-22T04:22:22.957Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-12-22T04:20:46.554Z",
+      "lastAttemptAt": "2026-12-22T04:22:22.957Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -43,7 +43,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "fa7b59d121f571936b6b9d1b4ac2be5780d014be"
+        "triggerRevision": "5afab79167498bb0e0888975a8d9b3002ab4f983"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -70,15 +70,15 @@
     "qualifyingActive": 502
   },
   "photos": {
-    "checkedAt": "2026-12-22T04:20:46.554Z",
+    "checkedAt": "2026-12-22T04:22:22.957Z",
     "attempted": 45,
     "collected": 0,
     "retained": 741,
     "archivedSkipped": 29,
     "skippedExistingPhotos": 5,
-    "skippedRecentAttempt": 268,
-    "eligible": 468,
-    "deferred": 423,
+    "skippedRecentAttempt": 313,
+    "eligible": 423,
+    "deferred": 378,
     "withPhotos": 22,
     "withoutPhotos": 719,
     "outcomes": {
@@ -90,7 +90,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 15
+    "elapsedMs": 17
   },
   "alerts": [
     "Independent research feed is more than 48 hours old."
