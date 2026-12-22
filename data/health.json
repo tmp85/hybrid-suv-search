@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:28:40.466Z",
+  "generatedAt": "2026-12-22T17:37:03.020Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T17:28:40.466Z",
+      "lastAttemptAt": "2026-12-22T17:37:03.020Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:28:40.466Z",
+      "lastSuccessAt": "2026-12-22T17:37:03.020Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1120,
@@ -13,8 +13,8 @@
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
         "originSha256": "e230bb1317377e788305b9a5cc3bb50c248545b26f9b1c8440a8f901b990a7a9",
-        "pagesSha256": "906894513f02d6837956b046e7c6ae2e357aaaef02e8e39a4ca480451f5cc3e2",
-        "pagesMatchesOrigin": false,
+        "pagesSha256": "e230bb1317377e788305b9a5cc3bb50c248545b26f9b1c8440a8f901b990a7a9",
+        "pagesMatchesOrigin": true,
         "sourceRecordCount": 2061,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:28:40.466Z",
+      "lastSuccessAt": "2026-12-22T17:37:03.020Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T17:28:40.466Z",
+      "lastAttemptAt": "2026-12-22T17:37:03.020Z",
       "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "8ed965f500ccd559d85f7e94fb3ef0d2e091f9da"
+        "triggerRevision": "43fd5bf30e1b680d938911ab2fc818c9834cd503"
       },
       "lastExportAt": "2026-12-22T17:02:39.169Z",
       "imported": 3,
@@ -198,7 +198,7 @@
     "qualifyingActive": 1018
   },
   "photos": {
-    "checkedAt": "2026-12-22T17:28:40.466Z",
+    "checkedAt": "2026-12-22T17:37:03.020Z",
     "attempted": 0,
     "collected": 0,
     "retained": 1758,
@@ -218,7 +218,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 21
+    "elapsedMs": 17
   },
   "alerts": []
 }
