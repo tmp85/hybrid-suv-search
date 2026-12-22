@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:22:22.957Z",
+  "generatedAt": "2026-12-22T04:30:54.522Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T04:22:22.957Z",
+      "lastAttemptAt": "2026-12-22T04:30:54.522Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:22:22.957Z",
+      "lastSuccessAt": "2026-12-22T04:30:54.522Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 563,
@@ -31,55 +31,55 @@
       ]
     },
     "independent": {
-      "status": "warning",
-      "lastSuccessAt": "2026-12-22T04:22:22.957Z",
-      "reportDate": "2026-11-23",
+      "status": "connected",
+      "lastSuccessAt": "2026-12-22T04:30:54.522Z",
+      "reportDate": "2026-12-21",
       "error": null,
-      "lastAttemptAt": "2026-12-22T04:22:22.957Z",
-      "exporterMode": "scheduled_verified",
+      "lastAttemptAt": "2026-12-22T04:30:54.522Z",
+      "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-        "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
+        "originSha256": "30cffe94b8bfc6bffc8d269b5bd1e0b02029047a1cb64b7d2f89b0ca3b337142",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "5afab79167498bb0e0888975a8d9b3002ab4f983"
+        "triggerRevision": "b3d11116eb8cc88ebdc9d84acb164a4b276cae01"
       },
-      "lastExportAt": "2026-11-23T13:58:54Z",
-      "imported": 9,
+      "lastExportAt": "2026-12-22T04:30:17.231Z",
+      "imported": 16,
       "feedUrl": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-      "runId": "chatgpt-scheduled-e80b652d-dfec-8323-bdd3-c96884676fe7",
+      "runId": "chatgpt-test-20261222043017231",
       "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
-      "contentHash": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
+      "contentHash": "30cffe94b8bfc6bffc8d269b5bd1e0b02029047a1cb64b7d2f89b0ca3b337142",
       "automationId": "6acc0c049d908191bdd620f519aee69c",
       "writer": {
-        "mode": "scheduled",
+        "mode": "one_time",
         "automationId": "6acc0c049d908191bdd620f519aee69c",
         "runUrl": null
       }
     }
   },
   "counts": {
-    "imported": 770,
-    "active": 513,
-    "stale": 228,
+    "imported": 786,
+    "active": 528,
+    "stale": 229,
     "archived": 29,
-    "verified": 1,
+    "verified": 16,
     "awaitingVerification": 512,
     "outsideCriteria": 258,
-    "qualifyingActive": 502
+    "qualifyingActive": 517
   },
   "photos": {
-    "checkedAt": "2026-12-22T04:22:22.957Z",
+    "checkedAt": "2026-12-22T04:30:54.522Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 741,
+    "retained": 757,
     "archivedSkipped": 29,
-    "skippedExistingPhotos": 5,
-    "skippedRecentAttempt": 313,
-    "eligible": 423,
-    "deferred": 378,
-    "withPhotos": 22,
+    "skippedExistingPhotos": 21,
+    "skippedRecentAttempt": 358,
+    "eligible": 378,
+    "deferred": 333,
+    "withPhotos": 38,
     "withoutPhotos": 719,
     "outcomes": {
       "collected": 0,
@@ -90,9 +90,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 17
+    "elapsedMs": 20
   },
-  "alerts": [
-    "Independent research feed is more than 48 hours old."
-  ]
+  "alerts": []
 }
