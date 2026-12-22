@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T16:12:51.310Z",
+  "generatedAt": "2026-12-22T17:03:17.001Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T16:12:51.310Z",
+      "lastAttemptAt": "2026-12-22T17:03:17.001Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T16:12:51.310Z",
+      "lastSuccessAt": "2026-12-22T17:03:17.001Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1072,
@@ -160,28 +160,28 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T16:12:51.310Z",
+      "lastSuccessAt": "2026-12-22T17:03:17.001Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T16:12:51.310Z",
-      "exporterMode": "scheduled_verified",
+      "lastAttemptAt": "2026-12-22T17:03:17.001Z",
+      "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-        "originSha256": "9ceb521e7097644051638a9d1956e3d990eb645b65a2152f6937aa112cc497e6",
+        "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "125625648691b802584ca0793b2e0bfd1c5f42c8"
+        "triggerRevision": "78dd5c633baceec7e483aa1a4ead07b19122a101"
       },
-      "lastExportAt": "2026-12-22T14:05:40Z",
-      "imported": 20,
+      "lastExportAt": "2026-12-22T17:02:39.169Z",
+      "imported": 3,
       "feedUrl": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-      "runId": "chatgpt-scheduled-ff1f87a2-cb38-8332-b6bf-37423b7ef330",
+      "runId": "chatgpt-location-20261222170239169",
       "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
-      "contentHash": "9ceb521e7097644051638a9d1956e3d990eb645b65a2152f6937aa112cc497e6",
+      "contentHash": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
       "automationId": "6acc0c049d908191bdd620f519aee69c",
       "writer": {
-        "mode": "scheduled",
+        "mode": "one_time",
         "automationId": "6acc0c049d908191bdd620f519aee69c",
         "runUrl": null
       }
@@ -189,36 +189,36 @@
   },
   "counts": {
     "imported": 1741,
-    "active": 1018,
-    "stale": 673,
+    "active": 1019,
+    "stale": 672,
     "archived": 50,
-    "verified": 49,
+    "verified": 50,
     "awaitingVerification": 969,
     "outsideCriteria": 260,
-    "qualifyingActive": 1007
+    "qualifyingActive": 1008
   },
   "photos": {
-    "checkedAt": "2026-12-22T16:12:51.310Z",
-    "attempted": 45,
-    "collected": 1,
+    "checkedAt": "2026-12-22T17:03:17.001Z",
+    "attempted": 12,
+    "collected": 0,
     "retained": 1691,
     "archivedSkipped": 50,
-    "skippedExistingPhotos": 892,
-    "skippedRecentAttempt": 742,
-    "eligible": 57,
-    "deferred": 12,
+    "skippedExistingPhotos": 893,
+    "skippedRecentAttempt": 786,
+    "eligible": 12,
+    "deferred": 0,
     "withPhotos": 909,
     "withoutPhotos": 782,
     "outcomes": {
-      "collected": 1,
-      "no_source": 25,
-      "no_photos": 3,
-      "inaccessible": 16
+      "collected": 0,
+      "no_source": 6,
+      "no_photos": 0,
+      "inaccessible": 6
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 1381
+    "elapsedMs": 12188
   },
   "alerts": []
 }
