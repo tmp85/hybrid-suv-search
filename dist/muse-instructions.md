@@ -11,6 +11,7 @@
 >   - Preferred, not required: AWD (matters most on the SUVs), and Honda, Toyota, Subaru or Kia. Always record `drivetrain` when the ad shows it; most rows currently say Unknown.
 >   - Wanted features: heated seats and Apple CarPlay. When a listing is opened, set `heated_seats` and `carplay` to true or false from that car's own feature list, or null if it does not say. Do not infer from the trim name.
 >   - They can buy any time up to March 12, 2027.
+>   - The car will be registered in Arizona. Say whether a title is `Salvage` (not yet restored) or `Restored`/`Rebuilt`; the two are very different to register.
 > - Photos: for each listing you open, put up to eight direct HTTPS links to that exact car's listing photos in `photos` (main photo first). No stock, logo or placeholder images.
 > - For each listing also record, when the ad shows it: `dealer_fees` (number, with `price` as the total including them) or `fees_included: true`, `title_history`, `accident_history`, the VIN and the link to the specific car. Use null when unknown. A car can only become the daily pick when its listing was opened individually and its title and fees are recorded.
 > - **Give every car its own link (updated 2026-12-21).** On an iSeeCars results page each car opens at its own address, `https://www.iseecars.com/cars-for-sale#id=…`. Record that address in `url`, never the address of the results page, and put the card's thumbnail in `photos`. This needs no extra page loads. A car with only a results-page link cannot be opened by the buyers.

@@ -51,3 +51,4 @@ These are placeholders showing the shape, not valid verification evidence. Do no
 - Preferred, not required: AWD (mostly for the SUVs), and Honda, Toyota, Subaru or Kia.
 - Wanted features: optional `features: {"heatedSeats": true|false|null, "carPlay": true|false|null}`, read from that car's own feature list and never inferred from the trim name.
 - They can buy any time up to March 12, 2027.
+- The car will be registered in Arizona. In `notes`, distinguish a salvage title (not yet restored) from a restored or rebuilt one.
