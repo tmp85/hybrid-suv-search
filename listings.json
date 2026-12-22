@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T16:06:20.336414Z",
+  "generated_at": "2026-12-22T17:20:02.154473Z",
   "search_date": "2026-12-22",
   "source": "Hybrid SUV Search daily research",
   "counts": {
-    "active": 44,
-    "unverified": 1340,
+    "active": 54,
+    "unverified": 1325,
     "stale": 541,
     "unavailable": 60,
-    "excluded": 28
+    "excluded": 33
   },
   "listing_count": 2013,
   "listings": [
@@ -497,7 +497,7 @@
         }
       ],
       "photos": [
-        "https://cdn-fastly.autoguide.com/media/2026/11/23/002/2026-kia-niro-hybrid-lx-fwd-8400-miles-pasadena-ca.jpg?size=800x600"
+        "https://t3.iseecars.com/img/ec3c50a8-88eb-48c1-bd05-1dccef6ee7ea.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -546,9 +546,7 @@
         }
       ],
       "photos": [
-        "https://imagescdn.dealercarsearch.com/Media/22430/24299036/639012262218291056.jpg?size=800x600",
-        "https://imagescdn.dealercarsearch.com/Media/22430/24299036/639012262237923057.jpg?size=800x600",
-        "https://imagescdn.dealercarsearch.com/Media/22430/24299036/639012262254759760.jpg?size=800x600"
+        "https://t3.iseecars.com/img/db89a8de-770a-4d6d-8ece-5cc5fe0297c2.jpg"
       ],
       "dealer_fees": 499,
       "fees_included": null,
@@ -726,7 +724,7 @@
         }
       ],
       "photos": [
-        "https://images.autobytel.com/cyber/587959/563270325/itbwt24v2hku53px7.jpg"
+        "https://t1.iseecars.com/img/d4def2b3-5c43-4460-abcd-a851d5db1a7e.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -771,7 +769,7 @@
         }
       ],
       "photos": [
-        "https://images.autobytel.com/cyber/577803/550055185/ilatgwx2csla6w7db.jpg"
+        "https://t1.iseecars.com/img/232d19b1-515f-426b-9b7b-a94d1279cb57.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -816,14 +814,7 @@
         }
       ],
       "photos": [
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/001_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/002_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/003_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/004_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/005_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/006_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/007_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/008_2026111507.jpg"
+        "https://t3.iseecars.com/img/4cc27441-ec1b-4ecd-beaf-298e5d77f283.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -868,7 +859,7 @@
         }
       ],
       "photos": [
-        "https://cdn-pods3.dealerinspire.com/peddernissan/uploads/2026/12/001_2026121910-1024x768.jpg"
+        "https://t3.iseecars.com/img/1b5cad13-5e52-4f0d-844c-9141ec423f5b.jpg"
       ],
       "dealer_fees": null,
       "fees_included": true,
@@ -913,7 +904,7 @@
         }
       ],
       "photos": [
-        "https://images.autobytel.com/cyber/581991/559684296/iqzt4jq6rvqnzw6a4.jpg"
+        "https://t1.iseecars.com/img/a5957516-b490-4d33-8bdc-8f76e0ff9a0e.jpg"
       ],
       "dealer_fees": null,
       "fees_included": true,
@@ -1279,9 +1270,7 @@
           "price": 23699
         }
       ],
-      "photos": [
-        "https://listings-prod.tcimg.net/listings/13679/23/36/KNDCR3LF3P5052336/001_2026091112.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": true,
       "location": "Las Vegas, NV",
@@ -1376,7 +1365,7 @@
         }
       ],
       "photos": [
-        "https://cdn-fastly.autoguide.com/media/2026/09/27/022/2024-kia-niro-plug-in-hybrid-ex-fwd-29274-miles-el-monte-ca.jpg?size=800x600"
+        "https://t1.iseecars.com/img/c236b5b8-a96c-4fa9-b221-64d65089ade6.jpg"
       ],
       "dealer_fees": 721,
       "fees_included": null,
@@ -1421,8 +1410,7 @@
         }
       ],
       "photos": [
-        "https://pictures.dealer.com/e/envisiontoyotamilpitas/1778/14f9e3f0ac181d60ef5e55d3bef094cbx.jpg",
-        "https://pictures.dealer.com/e/envisiontoyotamilpitas/1778/14f9e3f0ac181d60ef5e55d3bef094cbx_1.jpg"
+        "https://t1.iseecars.com/img/06d4b6cc-787b-422e-8a85-d2c0a5981e83.jpg"
       ],
       "dealer_fees": 172,
       "fees_included": true,
@@ -1542,6 +1530,51 @@
       "battery_warranty_note": "Ford hybrid components 8yr/100k \u2014 NOT verified for this VIN; confirm with a Ford dealer."
     },
     {
+      "id": "vin-2HGFE4F89SH323088",
+      "listing_id": "vin-2HGFE4F89SH323088",
+      "vin": "2HGFE4F89SH323088",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 25536,
+      "mileage": 32450,
+      "city": "Scottsdale",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1v0nONw9-q_e1HZMkkqcqFQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Right Honda, Scottsdale, AZ",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 25536
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/ae81a84d-ae21-4443-b22d-68a9ad2fedfd.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": true,
+      "location": "Scottsdale, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 151 days; 12 price drops; was 27564 | Dec 22 Right Honda page: $25,536, price includes doc fee ($649 doc prep per CARFAX snippet; older CARFAX total conflicted); one owner, AZ-owned/serviced Scottsdale; accident/title not shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
       "id": "vin-2HGFE4F80SH341933",
       "listing_id": "vin-2HGFE4F80SH341933",
       "vin": "2HGFE4F80SH341933",
@@ -1572,9 +1605,7 @@
           "price": 25699
         }
       ],
-      "photos": [
-        "https://listings-prod.tcimg.net/listings/12340/39/33/2HGFE4F80SH341933/001_2026102108.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": true,
       "location": "Alhambra, CA",
@@ -1636,6 +1667,409 @@
       "new_vs_prior": "PRICE DROP Dec 21: $27,449 -> $25,949 (-$1,500); verified via live browser filtered SRP (iSeeCars, ZIP 85001, 500 mi)",
       "price_vs_prior": -1500,
       "battery_warranty_note": "Hyundai hybrid components 10yr/100k for original owner; subsequent owners get balance of 5yr/60k from original in-service date \u2014 verify by VIN with a Hyundai dealer (estimate, not yet verified)."
+    },
+    {
+      "id": "vin-2HGFE4F83TH341801",
+      "listing_id": "vin-2HGFE4F83TH341801",
+      "vin": "2HGFE4F83TH341801",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26000,
+      "mileage": 11000,
+      "city": "Encino",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1lC8ZbZdRQKWuQ5-whT2nGQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Victorious Motors, Encino, CA",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident reported (Copart Sep 2026, side+front damage; title status Clean per auction archive)",
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26000
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/71baf415-fdeb-4a27-ba39-82e7bdfdaffc.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Encino, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 95 days; was 27496 | Dec 22: Copart Sep 2026 side+front damage, auction title status Clean; dealer fees not shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F80SH302050",
+      "listing_id": "vin-2HGFE4F80SH302050",
+      "vin": "2HGFE4F80SH302050",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26000,
+      "mileage": 22801,
+      "city": "Tracy",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1AdH8HRqNEOujdBAQnEXcjw%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26000
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/c3bec831-6773-4604-bc88-1b4d729896ba.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Tracy, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 9 days | Dec 22: Tracy, CA CarGurus listing (stock 302050); history/fees not found.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F83TH306112",
+      "listing_id": "vin-2HGFE4F83TH306112",
+      "vin": "2HGFE4F83TH306112",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26366,
+      "mileage": 26421,
+      "city": "Scottsdale",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1FCD6NE1KDEciSARu29-52A%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26366
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/716a05c8-cc89-457b-82fb-0fa61a540ad0.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Scottsdale, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 26 days; was 26635 | Dec 22: CarGurus Scottsdale, AZ $26,636 (ledger $26,366); seller/fees/history not confirmed.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F87SH314101",
+      "listing_id": "vin-2HGFE4F87SH314101",
+      "vin": "2HGFE4F87SH314101",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26467,
+      "mileage": 21133,
+      "city": "San Jose",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1DsCePe52Qdig2-eXw63tvQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Honda of Stevens Creek, San Jose/Santa Clara, CA",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26467
+        }
+      ],
+      "photos": [],
+      "dealer_fees": null,
+      "fees_included": true,
+      "location": "San Jose, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 32 days; 1 Owner; was 27078 | Dec 22: $26,467 dealer fees/add-ons included (TrueCar); Sonic disclaimer includes $83 doc + $37 e-filing + $50 emissions if applicable; accident/title not shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F8XSH301181",
+      "listing_id": "vin-2HGFE4F8XSH301181",
+      "vin": "2HGFE4F8XSH301181",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26483,
+      "mileage": 24399,
+      "city": "Avondale",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1UtGV3RvXuvdderbB7lIViA%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26483
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/95642861-afba-40b9-8a73-c7a953444f62.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Avondale, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 23 days; was 26763 | Dec 22: CarGurus Avondale, AZ $26,763 (ledger $26,483); seller/fees/history not confirmed.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F82SH316287",
+      "listing_id": "vin-2HGFE4F82SH316287",
+      "vin": "2HGFE4F82SH316287",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26646,
+      "mileage": 12009,
+      "city": "Avondale",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1lgqOZmD6Korna6JFN4X2Lg%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "EchoPark Phoenix (Avondale, AZ)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26646
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/384f7a4b-da33-4895-bd09-ba1b0680df96.jpg"
+      ],
+      "dealer_fees": 699,
+      "fees_included": true,
+      "location": "Avondale, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 39 days; was 26896 | Dec 22 EchoPark page: Total Transparent Price $26,646 includes $699 AZ documentary fee; CarFax accident-free, single owner; title status not explicitly shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F82SH340928",
+      "listing_id": "vin-2HGFE4F82SH340928",
+      "vin": "2HGFE4F82SH340928",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26652,
+      "mileage": 15111,
+      "city": "Culver City",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1nJ1tcjy1FKB5m2Mk7NvbWA%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Chevrolet of Culver City, CA",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "Accident history mentioned, count unclear",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26652
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/32c78505-dd84-4cad-abc2-ce3803a9b797.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Culver City, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; listed 209 days | Dec 22: CARFAX listing removed 07/04/2026, price history ends Jul 2026 \u2014 conflicts with Dec 22 iSeeCars card; availability unconfirmed, not verified.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F85SH308717",
+      "listing_id": "vin-2HGFE4F85SH308717",
+      "vin": "2HGFE4F85SH308717",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26960,
+      "mileage": 13228,
+      "city": "Burlingame",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1-kXXAOy_mSK1Eh2PdNWpSQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Ocean Honda of Burlingame, CA",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26960
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/c35ab80e-220b-4b39-8999-c3db3e43ecdc.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": true,
+      "location": "Burlingame, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 114 days; 1 Owner; was 28000 | Dec 22 dealer page: $26,960, one owner & clean Carfax, price includes doc fee (plus unquantified electronic filing/emission charges); title wording not explicitly shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F83TH320477",
+      "listing_id": "vin-2HGFE4F83TH320477",
+      "vin": "2HGFE4F83TH320477",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 27169,
+      "mileage": 12108,
+      "city": "Roseville",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1yMIxFWweS3EPijRHuR6ltQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "EchoPark Sacramento (Roseville, CA)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": null,
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 27169
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/b9a308f9-a3d0-4d2b-90a9-306ddbaeb6a1.jpg"
+      ],
+      "dealer_fees": 172,
+      "fees_included": true,
+      "location": "Roseville, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 12 days; was 27659 | Dec 22 EchoPark page: $27,169 CA price includes $85 doc + $37 e-filing + $50 emissions (if applicable); CarFax accident-free, single owner; title status not explicitly shown.",
+      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-JM3KKDHA8R1150573",
@@ -1724,9 +2158,7 @@
         }
       ],
       "photos": [
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/001_2026102911.jpg",
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/002_2026102911.jpg",
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/003_2026102911.jpg"
+        "https://t3.iseecars.com/img/2436df20-6163-40b3-a136-39cb1a1a812d.jpg"
       ],
       "dealer_fees": 809,
       "fees_included": null,
@@ -2096,9 +2528,7 @@
         }
       ],
       "photos": [
-        "https://media-cf.assets-cdk.com/teams/repository/export/1e34/07b34f0d0cbd4e5dbf6c97b1a5a1f3f3/001.jpg?impolicy=resize&w=800",
-        "https://media-cf.assets-cdk.com/teams/repository/export/1e34/07b34f0d0cbd4e5dbf6c97b1a5a1f3f3/002.jpg?impolicy=resize&w=200",
-        "https://media-cf.assets-cdk.com/teams/repository/export/1e34/07b34f0d0cbd4e5dbf6c97b1a5a1f3f3/003.jpg?impolicy=resize&w=200"
+        "https://t3.iseecars.com/img/a13acb26-3d78-46f3-82bc-7c062d9acd01.jpg"
       ],
       "dealer_fees": 699,
       "fees_included": null,
@@ -2889,9 +3319,7 @@
           "price": 19774
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/a01d8af2-0058-450a-bf83-fc6dac7d2104.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Montclair, CA",
@@ -5197,9 +5625,7 @@
           "price": 22572
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/4a50c29c-0fc5-4622-876e-416e95ba49d5.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Goleta, CA",
@@ -5242,9 +5668,7 @@
           "price": 22578
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/568940/557612408/inacmlnfky66lxe2e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Carlsbad, CA",
@@ -5645,9 +6069,7 @@
           "price": 22796
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/1baef793-5f48-4a38-8e32-b13cbbcfb41a.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Scottsdale, AZ",
@@ -7042,9 +7464,7 @@
           "price": 23112
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/587946/562219353/iusqt62xarwwfohng.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Bernardino, CA",
@@ -8867,9 +9287,7 @@
           "price": 23697
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/3da12a6a-4f78-415c-a100-52703d18e3f1.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Scottsdale, AZ",
@@ -9268,9 +9686,7 @@
           "price": 23794
         }
       ],
-      "photos": [
-        "https://t1.iseecars.com/img/53495241-d458-4223-91f2-21ce3d365178.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Bellevue, WA",
@@ -9724,9 +10140,7 @@
           "price": 23922
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/578416/562305654/ikpoh2gyvz4cbyhmw.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Carlsbad, CA",
@@ -10649,9 +11063,7 @@
           "price": 23996
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/35594c77-2a18-4483-9cc8-235d8c88ad23.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Scottsdale, AZ",
@@ -11228,9 +11640,7 @@
           "price": 24080
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/6d5405bd-d041-4009-8245-f05a793be09c.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Lakeside, CA",
@@ -11402,9 +11812,7 @@
           "price": 24137
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/a22c1f1c-26f1-48fc-84ab-9dd46ec8ec1d.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Riverside, CA",
@@ -11848,9 +12256,7 @@
           "price": 24196
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/54ee9cbb-d34b-4ff0-bb18-2370a1f92461.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Scottsdale, AZ",
@@ -12834,9 +13240,7 @@
           "price": 24499
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/ead365fc-de5d-4068-94cf-7d2e81081efb.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Chandler, AZ",
@@ -14528,9 +14932,7 @@
           "price": 24990
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/590910/560328965/ih7bgkxzwqcjwy6l4.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Salem, OR",
@@ -14573,9 +14975,7 @@
           "price": 24991
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/569107/561780518/iasmhzaahgqf6uy5d.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Spokane, WA",
@@ -14809,51 +15209,6 @@
       "battery_warranty_note": "Lexus hybrid battery 8yr/100k (pre-2020) / 10yr/150k (2020+) \u2014 NOT verified for this VIN; confirm coverage by VIN (estimate)."
     },
     {
-      "id": "vin-2HGFE4F80SH303408",
-      "listing_id": "vin-2HGFE4F80SH303408",
-      "vin": "2HGFE4F80SH303408",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 25000,
-      "mileage": 11473,
-      "city": "Henderson",
-      "state": "NV",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1J5hJh80wMY-dZ4aUdRraaw%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 25000
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/7d7bb6d0-d778-482c-87dc-f667d94da27c.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Henderson, NV",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 192 days; was 25400",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDCP3LE1T5372827",
       "listing_id": "vin-KNDCP3LE1T5372827",
       "vin": "KNDCP3LE1T5372827",
@@ -14884,9 +15239,7 @@
           "price": 25000
         }
       ],
-      "photos": [
-        "https://t3.iseecars.com/img/db8a25f1-9a89-43fe-a2e8-51efbfb98144.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Gilbert, AZ",
@@ -16429,51 +16782,6 @@
       "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
-      "id": "vin-2HGFE4F89SH323088",
-      "listing_id": "vin-2HGFE4F89SH323088",
-      "vin": "2HGFE4F89SH323088",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 25536,
-      "mileage": 32450,
-      "city": "Scottsdale",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1v0nONw9-q_e1HZMkkqcqFQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 25536
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/ae81a84d-ae21-4443-b22d-68a9ad2fedfd.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Scottsdale, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 151 days; 12 price drops; was 27564",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "car-57fc0fdd66961671",
       "listing_id": "car-57fc0fdd66961671",
       "vin": null,
@@ -16905,9 +17213,7 @@
           "price": 25620
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/040f4d75-e675-4ff2-af04-7799cc58e69a.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Rowland Heights, CA",
@@ -17257,9 +17563,7 @@
           "price": 25777
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/570611/562312468/itvgjbvtc5rcoaio6.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "El Cajon, CA",
@@ -18732,9 +19036,7 @@
           "price": 25999
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/6c079609-9e48-409b-b6a7-775615238ff8.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Hayward, CA",
@@ -18788,96 +19090,6 @@
       "new_vs_prior": "NEW Dec 21 \u2014 iSeeCars filtered SRP-level only (price/city/mileage shown); seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
       "price_vs_prior": 0,
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k (2020+ MY) / 8yr/100k (pre-2020) \u2014 NOT verified for this VIN; confirm coverage by VIN (estimate)."
-    },
-    {
-      "id": "vin-2HGFE4F83TH341801",
-      "listing_id": "vin-2HGFE4F83TH341801",
-      "vin": "2HGFE4F83TH341801",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26000,
-      "mileage": 11000,
-      "city": "Encino",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1lC8ZbZdRQKWuQ5-whT2nGQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26000
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/71baf415-fdeb-4a27-ba39-82e7bdfdaffc.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Encino, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 95 days; was 27496",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
-      "id": "vin-2HGFE4F80SH302050",
-      "listing_id": "vin-2HGFE4F80SH302050",
-      "vin": "2HGFE4F80SH302050",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26000,
-      "mileage": 22801,
-      "city": "Tracy",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1AdH8HRqNEOujdBAQnEXcjw%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26000
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/c3bec831-6773-4604-bc88-1b4d729896ba.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Tracy, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 9 days",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-2HGFE4F84SH344494",
@@ -19825,51 +20037,6 @@
       "battery_warranty_note": "Kia Hybrid System Warranty 10yr/100k; second-owner coverage normally reduced to 5yr/60k \u2014 confirm VIN eligibility (estimate)."
     },
     {
-      "id": "vin-2HGFE4F83TH306112",
-      "listing_id": "vin-2HGFE4F83TH306112",
-      "vin": "2HGFE4F83TH306112",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26366,
-      "mileage": 26421,
-      "city": "Scottsdale",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1FCD6NE1KDEciSARu29-52A%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26366
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/716a05c8-cc89-457b-82fb-0fa61a540ad0.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Scottsdale, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 26 days; was 26635",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDPVCDGXS7189131",
       "listing_id": "vin-KNDPVCDGXS7189131",
       "vin": "KNDPVCDGXS7189131",
@@ -19900,9 +20067,7 @@
           "price": 26395
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/1af5e565-0ae5-4530-8ec6-c54d86f7300a.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Scottsdale, AZ",
@@ -20044,51 +20209,6 @@
       "new_vs_prior": "NEW Dec 22 \u2014 iSeeCars SRP card extraction; detail verification pending",
       "price_vs_prior": 0,
       "battery_warranty_note": null
-    },
-    {
-      "id": "vin-2HGFE4F87SH314101",
-      "listing_id": "vin-2HGFE4F87SH314101",
-      "vin": "2HGFE4F87SH314101",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26467,
-      "mileage": 21133,
-      "city": "San Jose",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1DsCePe52Qdig2-eXw63tvQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26467
-        }
-      ],
-      "photos": [
-        "https://images.autobytel.com/cyber/589000/559522516/inkmzrm2ckahrh75w.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "San Jose, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 32 days; 1 Owner; was 27078",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-KNDPVCDG3R7158071",
@@ -20271,51 +20391,6 @@
       "battery_warranty_note": null
     },
     {
-      "id": "vin-2HGFE4F8XSH301181",
-      "listing_id": "vin-2HGFE4F8XSH301181",
-      "vin": "2HGFE4F8XSH301181",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26483,
-      "mileage": 24399,
-      "city": "Avondale",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1UtGV3RvXuvdderbB7lIViA%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26483
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/95642861-afba-40b9-8a73-c7a953444f62.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Avondale, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 23 days; was 26763",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "car-dcde8a5a866d7efc",
       "listing_id": "car-dcde8a5a866d7efc",
       "vin": null,
@@ -20389,9 +20464,7 @@
           "price": 26495
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/3af6efa2-65ae-48c0-bb4c-e43871825870.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Spokane, WA",
@@ -20829,9 +20902,7 @@
           "price": 26583
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/b2ae6b09-4d43-4dca-acb5-4edaf16f56e6.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Beaverton, OR",
@@ -20921,9 +20992,7 @@
           "price": 26589
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/50d0f409-9533-4f7c-aff5-c235f041ec1e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Seattle, WA",
@@ -21251,96 +21320,6 @@
       "battery_warranty_note": "Mazda hybrid coverage NOT verified \u2014 confirm with a Mazda dealer by VIN."
     },
     {
-      "id": "vin-2HGFE4F82SH316287",
-      "listing_id": "vin-2HGFE4F82SH316287",
-      "vin": "2HGFE4F82SH316287",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26646,
-      "mileage": 12009,
-      "city": "Avondale",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1lgqOZmD6Korna6JFN4X2Lg%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26646
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/384f7a4b-da33-4895-bd09-ba1b0680df96.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Avondale, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 39 days; was 26896",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
-      "id": "vin-2HGFE4F82SH340928",
-      "listing_id": "vin-2HGFE4F82SH340928",
-      "vin": "2HGFE4F82SH340928",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26652,
-      "mileage": 15111,
-      "city": "Culver City",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1nJ1tcjy1FKB5m2Mk7NvbWA%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26652
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/32c78505-dd84-4cad-abc2-ce3803a9b797.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Culver City, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; listed 209 days",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDPU3DG7T7308077",
       "listing_id": "vin-KNDPU3DG7T7308077",
       "vin": "KNDPU3DG7T7308077",
@@ -21592,9 +21571,7 @@
           "price": 26674
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/5478e867-8c40-445f-9a90-a466b24b2625.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Fresno, CA",
@@ -22231,51 +22208,6 @@
       "battery_warranty_note": null
     },
     {
-      "id": "vin-19XFL4H97SE004326",
-      "listing_id": "vin-19XFL4H97SE004326",
-      "vin": "19XFL4H97SE004326",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 26800,
-      "mileage": 5383,
-      "city": "Gilbert",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1yNy6A__vaApSlsZgI_CnoA%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26800
-        }
-      ],
-      "photos": [
-        "https://t4.iseecars.com/img/17a53cc0-b3a6-4292-a520-66dbc1857206.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Gilbert, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 157 days",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDCS3LF5R5127092",
       "listing_id": "vin-KNDCS3LF5R5127092",
       "vin": "KNDCS3LF5R5127092",
@@ -22306,9 +22238,7 @@
           "price": 26813
         }
       ],
-      "photos": [
-        "https://t1.iseecars.com/img/422a3205-a01c-47b5-8e61-eef18a1753ba.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Folsom, CA",
@@ -23292,9 +23222,7 @@
           "price": 26990
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/b1b5dd77-19a1-4c10-9947-fc1e86cff670.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Portland, OR",
@@ -23837,96 +23765,6 @@
       "battery_warranty_note": null
     },
     {
-      "id": "vin-JHMFL4H9XSX002620",
-      "listing_id": "vin-JHMFL4H9XSX002620",
-      "vin": "JHMFL4H9XSX002620",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 27000,
-      "mileage": 4928,
-      "city": "Las Vegas",
-      "state": "NV",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1f1iqXvU6356Mk33aBnQgoQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 27000
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/9a5783dd-c52d-4701-acd7-3e0e4b422ca4.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Las Vegas, NV",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 123 days; was 27300",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
-      "id": "vin-2HGFE4F85SH308717",
-      "listing_id": "vin-2HGFE4F85SH308717",
-      "vin": "2HGFE4F85SH308717",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 27000,
-      "mileage": 13228,
-      "city": "Burlingame",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1-kXXAOy_mSK1Eh2PdNWpSQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 27000
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/c35ab80e-220b-4b39-8999-c3db3e43ecdc.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Burlingame, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GOOD DEAL; listed 114 days; 1 Owner; was 28000",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDPVCAG9P7103755",
       "listing_id": "vin-KNDPVCAG9P7103755",
       "vin": "KNDPVCAG9P7103755",
@@ -24047,9 +23885,7 @@
           "price": 27007
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/6406d1bd-3e04-439e-b309-1af0932c2453.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -24679,9 +24515,7 @@
           "price": 27113
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/41342eee-1acc-4767-8c7c-545a85f48101.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Riverside, CA",
@@ -25056,51 +24890,6 @@
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k (2020+ MY) / 8yr/100k (pre-2020) \u2014 NOT verified for this VIN; confirm coverage by VIN (estimate)."
     },
     {
-      "id": "vin-2HGFE4F83TH320477",
-      "listing_id": "vin-2HGFE4F83TH320477",
-      "vin": "2HGFE4F83TH320477",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 27169,
-      "mileage": 12108,
-      "city": "Roseville",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1yMIxFWweS3EPijRHuR6ltQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 27169
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/b9a308f9-a3d0-4d2b-90a9-306ddbaeb6a1.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Roseville, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 12 days; was 27659",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-2HGFE4F86TH334597",
       "listing_id": "vin-2HGFE4F86TH334597",
       "vin": "2HGFE4F86TH334597",
@@ -25131,9 +24920,7 @@
           "price": 27170
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/0e1e7670-9508-4b85-80da-5d0dc42b409d.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -25590,51 +25377,6 @@
       "battery_warranty_note": null
     },
     {
-      "id": "vin-2HGFE4F89TH303909",
-      "listing_id": "vin-2HGFE4F89TH303909",
-      "vin": "2HGFE4F89TH303909",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Touring Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 27400,
-      "mileage": 1735,
-      "city": "Gilbert",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1Z_VJupI2Asx004r8ClCyFA%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 27400
-        }
-      ],
-      "photos": [
-        "https://t3.iseecars.com/img/c00d21cd-ea9a-4b6d-9f3d-e5d26dd9e402.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Gilbert, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 86 days; was 27700",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
-    },
-    {
       "id": "vin-KNDCR3LE7S5238350",
       "listing_id": "vin-KNDCR3LE7S5238350",
       "vin": "KNDCR3LE7S5238350",
@@ -25710,9 +25452,7 @@
           "price": 27429
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/f133ab68-23bd-420b-9ab2-d4187572d373.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Reno, NV",
@@ -26070,9 +25810,7 @@
           "price": 27529
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/569087/559723958/i4xbn2lgivlsblawg.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Sumner, WA",
@@ -26469,9 +26207,7 @@
           "price": 27593
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/bf996b97-a21e-4440-9b15-eeec6eb2c011.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Clovis, CA",
@@ -26525,51 +26261,6 @@
       "new_vs_prior": "NEW Dec 22 \u2014 iSeeCars SRP card extraction; detail verification pending",
       "price_vs_prior": 0,
       "battery_warranty_note": null
-    },
-    {
-      "id": "vin-2HGFE4F89TH340863",
-      "listing_id": "vin-2HGFE4F89TH340863",
-      "vin": "2HGFE4F89TH340863",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "trim": "Sport Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 27600,
-      "mileage": 2407,
-      "city": "Gilbert",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1Nzf5D0oiEATsI2eXdPsUYQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "unverified",
-      "title_history": null,
-      "accident_history": "Accident history mentioned, count unclear",
-      "history_basis": "unknown",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 27600
-        }
-      ],
-      "photos": [
-        "https://t1.iseecars.com/img/cacf6c6e-8d20-421b-801b-e770bc73c1b4.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Gilbert, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": null,
-      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 108 days",
-      "concerns": "Seller identity, title/accident/owner history, fees, financing conditions unknown; detail verification pending",
-      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-7FARS5H57PE012760",
@@ -27271,9 +26962,7 @@
           "price": 27792
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/4839cabd-228b-4436-8ed5-ac54acca561d.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Fresno, CA",
@@ -27453,9 +27142,7 @@
           "price": 27844
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/0460a9a7-06d8-482c-87c4-c20f467fddc7.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Hemet, CA",
@@ -28040,9 +27727,7 @@
           "price": 27977
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/8e4a43b5-633e-44dd-9bd4-64832c09d883.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Hayward, CA",
@@ -28721,9 +28406,7 @@
           "price": 27997
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/573284/554103780/i4wosm3sg6jz35ipb.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Lancaster, CA",
@@ -29550,9 +29233,7 @@
           "price": 28066
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/90db18f7-b812-4658-a88d-8d9d7dfca97c.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Clovis, CA",
@@ -30084,9 +29765,7 @@
           "price": 28147
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/79b38d65-b347-4317-b307-45f1ea2ca5f5.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Fontana, CA",
@@ -31453,9 +31132,7 @@
           "price": 28497
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/959880a4-7caf-4294-a5d7-1d53c55fba36.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Phoenix, AZ",
@@ -33027,9 +32704,7 @@
           "price": 28827
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/e2496770-1412-4668-9226-64faed96e66e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Livermore, CA",
@@ -35161,9 +34836,7 @@
           "price": 29120
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/1c14b958-7bc7-4afc-b1d7-bc23067f5c00.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Rowland Heights, CA",
@@ -35562,9 +35235,7 @@
           "price": 29171
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/aa559573-e00c-4161-afac-5a21ed54d410.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -35607,9 +35278,7 @@
           "price": 29171
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/fa3e7f19-722d-4cb8-9f59-71aa1e39bd6c.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -35652,9 +35321,7 @@
           "price": 29171
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/aa907ebd-5060-43e8-88f6-732921c152ac.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -35697,9 +35364,7 @@
           "price": 29171
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/c94f65db-4386-4f2d-874f-7a8c6a916cb4.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -36002,9 +35667,7 @@
           "price": 29195
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/6d55712b-28f9-4136-94c2-5a0be1bc557e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Airway Heights, WA",
@@ -36313,9 +35976,7 @@
           "price": 29255
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/5448a340-b0eb-432f-9c42-ea82345e6b2f.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Newport, OR",
@@ -38271,9 +37932,7 @@
           "price": 29688
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/b56d52f0-0690-4b2f-89e0-4be3f1ffcdb6.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Los Angeles, CA",
@@ -38404,9 +38063,7 @@
           "price": 29700
         }
       ],
-      "photos": [
-        "https://t1.iseecars.com/img/ed89977e-fa6f-4459-849c-c788621fff12.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Bakersfield, CA",
@@ -38537,9 +38194,7 @@
           "price": 29770
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/a3c202cb-666f-4a75-9ef0-9068e54cef58.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Dublin, CA",
@@ -38756,9 +38411,7 @@
           "price": 29800
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/306d3779-dca3-42e3-a2b4-77ae444d070e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Tacoma, WA",
@@ -38979,9 +38632,7 @@
           "price": 29862
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/b7b77f7d-bb27-425b-9784-9873a94ae1ab.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -39251,9 +38902,7 @@
           "price": 29881
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/d97b6800-1d2c-4516-b3a6-8ad1f798090c.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Carson, CA",
@@ -39296,9 +38945,7 @@
           "price": 29883
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/568910/560399313/inwivyoneocnnaivi.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Long Beach, CA",
@@ -39386,9 +39033,7 @@
           "price": 29888
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/b66ab79e-c120-47de-8316-c725bd0f21c2.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Las Vegas, NV",
@@ -40178,9 +39823,7 @@
           "price": 29990
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/71998672-aadf-4d83-9045-64083e60ff27.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Portland, OR",
@@ -41584,9 +41227,7 @@
           "price": 30000
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/702916ba-a92f-422c-a89a-afd92db32ce1.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Las Vegas, NV",
@@ -41854,9 +41495,7 @@
           "price": 30116
         }
       ],
-      "photos": [
-        "https://t3.iseecars.com/img/b18725ed-b56b-4bd8-9307-0a827fb63d6e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Rafael, CA",
@@ -42032,9 +41671,7 @@
           "price": 30124
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/581797/557395165/ijm4r3egaf2isbt3g.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Van Nuys, CA",
@@ -42077,9 +41714,7 @@
           "price": 30136
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/11424642-4556-40ba-b9f6-c2b4a68560fd.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Avondale, AZ",
@@ -42795,9 +42430,7 @@
           "price": 30431
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/575366/560380235/ijlehleqyk7mvjjmj.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Vancouver, WA",
@@ -43151,9 +42784,7 @@
           "price": 30532
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/ad4e2162-c853-47b7-a4ae-e4d0e8d21e07.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Spokane, WA",
@@ -43914,9 +43545,7 @@
           "price": 30625
         }
       ],
-      "photos": [
-        "https://t3.iseecars.com/img/e838746d-fb57-437a-9c3d-6f56bb42d199.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Clovis, CA",
@@ -44814,9 +44443,7 @@
           "price": 30845
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/3730c48a-af0e-42e5-809d-17a133ed57de.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -44994,9 +44621,7 @@
           "price": 30866
         }
       ],
-      "photos": [
-        "https://t3.iseecars.com/img/9c2e6df9-0e72-40da-b380-66b886fe0ad7.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Folsom, CA",
@@ -45354,9 +44979,7 @@
           "price": 30923
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/f24f1c3b-1241-4c98-8865-41a10610720e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Orange, CA",
@@ -45399,9 +45022,7 @@
           "price": 30941
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/681f9a4c-3fca-4542-b024-31e0d43a2aa3.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -45489,9 +45110,7 @@
           "price": 30976
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/589000/557556786/idpcrclphjzgvhdld.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Jose, CA",
@@ -45935,9 +45554,7 @@
           "price": 31000
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/578537/561963010/io3pbmzn2edtlz2sc.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Redlands, CA",
@@ -46431,7 +46048,7 @@
         }
       ],
       "photos": [
-        "https://images.autobytel.com/cyber/589000/557566997/iazkg7icn2de5dl6a.jpg"
+        "https://t2.iseecars.com/img/a9d37488-b8b4-4c34-8c76-d66765b398bb.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -47060,9 +46677,7 @@
           "price": 31138
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/5e49d494-a347-4a74-8907-4d2f4047eccc.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Hillsboro, OR",
@@ -47330,9 +46945,7 @@
           "price": 31191
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/9af4c965-019a-4c4b-bc8c-022515e53160.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Seattle, WA",
@@ -47375,9 +46988,7 @@
           "price": 31198
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/f3bdf073-e8aa-497b-86c5-9f5f3c5ca918.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Newport, OR",
@@ -47645,9 +47256,7 @@
           "price": 31256
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/fc0426b6-36da-457c-afc3-139af87e3573.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -47915,9 +47524,7 @@
           "price": 31313
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/591012/557946168/insannzx7ubvxsb6g.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Van Nuys, CA",
@@ -48230,9 +47837,7 @@
           "price": 31477
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/598f0dba-3790-4b3a-a44f-b80220726d60.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Medford, OR",
@@ -48590,9 +48195,7 @@
           "price": 31559
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/a1c96a96-2fb8-4fb9-b786-72ead2e65d41.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -48948,9 +48551,7 @@
           "price": 31602
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/2b486a57-947b-451f-b91c-368887d7b7fb.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Liberty Lake, WA",
@@ -48993,9 +48594,7 @@
           "price": 31613
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/fbda1755-f99d-4291-a58b-5c4b5ca2cad9.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Van Nuys, CA",
@@ -49083,9 +48682,7 @@
           "price": 31620
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/b7ba03dd-ffb8-48e7-b8b5-5e75a14b45c9.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Rowland Heights, CA",
@@ -50159,9 +49756,7 @@
           "price": 32004
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/ce8c60f4-bd8e-4823-b5a9-19a9aeaad60f.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -50292,9 +49887,7 @@
           "price": 32022
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/590120/561121177/irdxqrvt5q5vjrahj.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oxnard, CA",
@@ -51233,9 +50826,7 @@
           "price": 32283
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/731db980-9bf8-4a29-b2e8-8d37922fdd01.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Sacramento, CA",
@@ -52493,9 +52084,7 @@
           "price": 32881
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/57634251-5d5b-494e-870b-adcdb49d280c.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Chehalis, WA",
@@ -52986,9 +52575,7 @@
           "price": 32997
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/52a949c0-1cb4-40d3-a707-eb54f476beeb.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Oakland, CA",
@@ -53749,9 +53336,7 @@
           "price": 33122
         }
       ],
-      "photos": [
-        "https://t4.iseecars.com/img/ddcf48ef-ffb8-42a3-89f1-8900d3e02fa4.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "San Francisco, CA",
@@ -54504,9 +54089,7 @@
           "price": 33466
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/4921ed5e-8950-4b23-8920-cafb5282114e.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Yuma, AZ",
@@ -55044,9 +54627,7 @@
           "price": 33895
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/5fff0f82-fa5d-4a67-a94c-a17ed95c021d.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Edmonds, WA",
@@ -55672,9 +55253,7 @@
           "price": 34169
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/590127/561910804/iqqo3uzbwvuyntbkc.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Daly City, CA",
@@ -55850,9 +55429,7 @@
           "price": 34289
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/d1a201cd-4eaa-49fd-b641-e73cdbdb2e82.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Roseville, CA",
@@ -55895,9 +55472,7 @@
           "price": 34341
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/7695030b-057a-4e9f-be49-120c79ed9408.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Tracy, CA",
@@ -58035,9 +57610,7 @@
           "price": 35995
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/e8f6f1bf-4315-41f8-987d-6dd66dc81866.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Spokane, WA",
@@ -59535,9 +59108,7 @@
           "price": 36997
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/590099/560323672/i72emo6dun2psqym4.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Glendale, CA",
@@ -60730,9 +60301,7 @@
           "price": 37550
         }
       ],
-      "photos": [
-        "https://t2.iseecars.com/img/5e9daa1c-42db-4f88-adb5-a77884714f88.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Olympia, WA",
@@ -86300,9 +85869,7 @@
           "price": 22021
         }
       ],
-      "photos": [
-        "https://images.autobytel.com/cyber/570894/557314186/it5hk66swdjy5tnr4.jpg"
-      ],
+      "photos": [],
       "dealer_fees": null,
       "fees_included": null,
       "location": "Cerritos, CA",
@@ -88663,7 +88230,7 @@
         }
       ],
       "photos": [
-        "https://images.autobytel.com/cyber/581866/551336196/iupco3jhocgwc4ssv.jpg"
+        "https://t3.iseecars.com/img/ea8734bc-05b1-418c-adc5-03a0f9c83c91.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -88753,7 +88320,7 @@
         }
       ],
       "photos": [
-        "https://images.dealersync.com/2074/Photos/1609844/wm_3a40a8ad0a664d8db1f3f8e8d5a09ce3_1609844.jpg"
+        "https://t1.iseecars.com/img/14171f3e-77bc-4ef2-9ffc-b31256d5f1ec.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -89066,7 +88633,7 @@
         }
       ],
       "photos": [
-        "https://cdn-fastly.autoguide.com/media/2026/06/09/004/2024-toyota-corolla-hybrid-le-fwd-4826-miles-fremont-ca.jpg?size=800x600"
+        "https://t3.iseecars.com/img/66f43c1c-564f-44b5-8c8a-6764a7061b1e.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -89162,7 +88729,7 @@
         }
       ],
       "photos": [
-        "https://cdn-fastly.autoguide.com/media/2026/06/09/020/2023-kia-niro-plug-in-hybrid-ex-fwd-22205-miles-tempe-az.jpg?size=800x600"
+        "https://t1.iseecars.com/img/10512759-9b16-4466-acc8-816d11dd6a91.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -89220,6 +88787,51 @@
       "history": "Detail-opened Dec 21 late evening: GREAT DEAL $5,568 below market ($30,368), 195 days, 8 price changes, latest -$300 12/11 to $24,800; dealer ad (AutoSavvy): BRANDED title, price includes dealer fees; accident/owner summary not shown; 2 recall records; 32-33 photos",
       "concerns": "EXCLUDED - branded title per dealer ad (clean-title rule); 195 days listed",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-2HGFE4F80SH303408",
+      "listing_id": "vin-2HGFE4F80SH303408",
+      "vin": "2HGFE4F80SH303408",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 25000,
+      "mileage": 11473,
+      "city": "Henderson",
+      "state": "NV",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1J5hJh80wMY-dZ4aUdRraaw%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "excluded",
+      "title_history": "Salvage title reported",
+      "accident_history": null,
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 25000
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/7d7bb6d0-d778-482c-87dc-f667d94da27c.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Henderson, NV",
+      "verification_date": "2026-12-22",
+      "verified_active": null,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 192 days; was 25400 | Dec 22 Civic check: Copart salvage title (ST - SALVAGE TITLE, rear-end damage, sold Jun 2026); AutoSavvy Las Vegas listing Dec 22.",
+      "concerns": "Excluded: salvage/branded title evidence Dec 22. Copart salvage title (ST - SALVAGE TITLE, rear-end damage, sold Jun 2026); AutoSavvy Las Vegas listing Dec 22.",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
       "price_vs_prior": 0,
       "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
@@ -89347,7 +88959,7 @@
         }
       ],
       "photos": [
-        "https://listings-prod.tcimg.net/listings/12653/45/13/2HGFE4F87SH349513/001_2026120209.jpg"
+        "https://t1.iseecars.com/img/79782533-ed32-4639-8423-9aad19d8589f.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -89392,9 +89004,7 @@
         }
       ],
       "photos": [
-        "https://media-cf.assets-cdk.com/teams/repository/export/cde5/2a8c1d9f40bd4acb86f7db9f2c6cccd5/001.jpg?impolicy=resize&w=800",
-        "https://media-cf.assets-cdk.com/teams/repository/export/cde5/2a8c1d9f40bd4acb86f7db9f2c6cccd5/002.jpg?impolicy=resize&w=200",
-        "https://media-cf.assets-cdk.com/teams/repository/export/cde5/2a8c1d9f40bd4acb86f7db9f2c6cccd5/003.jpg?impolicy=resize&w=200"
+        "https://t3.iseecars.com/img/7d1e0187-ca83-4c74-8c1a-c3f3e52da157.jpg"
       ],
       "dealer_fees": null,
       "fees_included": null,
@@ -89406,6 +89016,96 @@
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
       "price_vs_prior": 0,
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
+    },
+    {
+      "id": "vin-19XFL4H97SE004326",
+      "listing_id": "vin-19XFL4H97SE004326",
+      "vin": "19XFL4H97SE004326",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 26800,
+      "mileage": 5383,
+      "city": "Gilbert",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1yNy6A__vaApSlsZgI_CnoA%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "excluded",
+      "title_history": "Salvage title reported",
+      "accident_history": null,
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 26800
+        }
+      ],
+      "photos": [
+        "https://t4.iseecars.com/img/17a53cc0-b3a6-4292-a520-66dbc1857206.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Gilbert, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": null,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 157 days | Dec 22 Civic check: IAAI salvage, CA salvage title, right-side collision (Dec 22 VIN check).",
+      "concerns": "Excluded: salvage/branded title evidence Dec 22. IAAI salvage, CA salvage title, right-side collision (Dec 22 VIN check).",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
+      "id": "vin-JHMFL4H9XSX002620",
+      "listing_id": "vin-JHMFL4H9XSX002620",
+      "vin": "JHMFL4H9XSX002620",
+      "year": 2025,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 27000,
+      "mileage": 4928,
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1f1iqXvU6356Mk33aBnQgoQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "excluded",
+      "title_history": "Salvage title reported",
+      "accident_history": null,
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 27000
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/9a5783dd-c52d-4701-acd7-3e0e4b422ca4.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Las Vegas, NV",
+      "verification_date": "2026-12-22",
+      "verified_active": null,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 123 days; was 27300 | Dec 22 Civic check: Copart salvage title, front-end damage; AutoSavvy Las Vegas (Dec 22 VIN check).",
+      "concerns": "Excluded: salvage/branded title evidence Dec 22. Copart salvage title, front-end damage; AutoSavvy Las Vegas (Dec 22 VIN check).",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-7MUFBABG1SV075039",
@@ -89548,6 +89248,51 @@
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
     },
     {
+      "id": "vin-2HGFE4F89TH303909",
+      "listing_id": "vin-2HGFE4F89TH303909",
+      "vin": "2HGFE4F89TH303909",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Touring Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 27400,
+      "mileage": 1735,
+      "city": "Gilbert",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1Z_VJupI2Asx004r8ClCyFA%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "excluded",
+      "title_history": "Salvage title reported",
+      "accident_history": null,
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 27400
+        }
+      ],
+      "photos": [
+        "https://t3.iseecars.com/img/c00d21cd-ea9a-4b6d-9f3d-e5d26dd9e402.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Gilbert, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": null,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 86 days; was 27700 | Dec 22 Civic check: Copart salvage sale document (OH); AutoSavvy Gilbert (Dec 22 VIN check).",
+      "concerns": "Excluded: salvage/branded title evidence Dec 22. Copart salvage sale document (OH); AutoSavvy Gilbert (Dec 22 VIN check).",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
+    },
+    {
       "id": "vin-KNDRKDLG7P5206169",
       "listing_id": "vin-KNDRKDLG7P5206169",
       "vin": "KNDRKDLG7P5206169",
@@ -89589,6 +89334,51 @@
       "new_vs_prior": "Verified active Nov 24 via live browser (iSeeCars detail): still $27,584 / 45,401 mi confirmed; GREAT DEAL $4,102 below market ($31,686); listed 5 days; VIN KNDRKDLG7P5206169; AutoCheck LOADED Nov 24: 1 accident reported, 1 owner, title issue reported, non-personal use \u2014 verify title/accident before any consideration; 2 recall records; California Motors Direct Montclair",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia Hybrid System Warranty 10yr/100k; second-owner coverage normally reduced to 5yr/60k \u2014 confirm VIN eligibility (estimate)."
+    },
+    {
+      "id": "vin-2HGFE4F89TH340863",
+      "listing_id": "vin-2HGFE4F89TH340863",
+      "vin": "2HGFE4F89TH340863",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 27600,
+      "mileage": 2407,
+      "city": "Gilbert",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1Nzf5D0oiEATsI2eXdPsUYQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "excluded",
+      "title_history": "Salvage title reported",
+      "accident_history": null,
+      "history_basis": "unknown",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 27600
+        }
+      ],
+      "photos": [
+        "https://t1.iseecars.com/img/cacf6c6e-8d20-421b-801b-e770bc73c1b4.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Gilbert, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": null,
+      "history": "iSeeCars filtered SRP-level only Dec 21 evening (price/city/mileage shown); detail verification pending; iSeeCars deal rating GREAT DEAL; listed 108 days | Dec 22 Civic check: Copart salvage sale document (MD); AutoSavvy Gilbert (Dec 22 VIN check).",
+      "concerns": "Excluded: salvage/branded title evidence Dec 22. Copart salvage sale document (MD); AutoSavvy Gilbert (Dec 22 VIN check).",
+      "new_vs_prior": "NEW Dec 21 evening \u2014 first recorded under Dec 21 criteria; iSeeCars SRP-level only; detail verification pending",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
     },
     {
       "id": "vin-5NMP14G15TH072818",
