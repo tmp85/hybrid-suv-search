@@ -1,4 +1,4 @@
-import {rankVehicles,listingState,isArchived,validateDataset,GROUP_LABELS} from './inventory.js';
+import {rankVehicles,listingState,isArchived,validateDataset,GROUP_LABELS,titleKind} from './inventory.js';
 import {museRows,museDate} from './muse-snapshot.js';
 import {MUSE_URL,marketplaces,museVehicles,deduplicate,parseMuseJson,mergeMuseReport,MUSE_FEED_URL} from './sources.js';
 import {seed,defaultCriteria,snapshot,CRITERIA_VERSION} from './data.js';
@@ -180,7 +180,7 @@ const artwork=(v,extra='')=>'<div class="cb-art">'+illustration(v)+(photosFor(v)
 function leadNote(v){
  if(v.tier==='verified')return '<p class="cb-note ok">'+icon('check')+'<span>Listing opened '+e(dateLabel(v.lastVerified))+'. Clean title reported, fees confirmed.'+(firstSeen(v)&&firstSeen(v)<azDay(v.lastVerified)?' On the board since '+e(dateLabel(firstSeen(v)))+'.':'')+'</span></p>';
  if(v.tier==='check')return '<div class="cb-note"><b>To confirm</b><ul>'+(v.openChecks||[]).map(c=>'<li>'+e(c)+'</li>').join('')+'</ul></div>';
- if(v.tier==='branded')return '<div class="cb-note warn"><b>Title problem reported</b><ul>'+(v.openChecks||[]).map(c=>'<li>'+e(c)+'</li>').join('')+'</ul></div>';
+ if(v.tier==='branded')return '<div class="cb-note warn"><b>'+e(v.titleBrand||'Title problem reported')+'</b><ul>'+(v.openChecks||[]).map(c=>'<li>'+e(c)+'</li>').join('')+'</ul></div>';
  if(v.tier==='old')return '<p class="cb-note">Not rechecked since '+e(dateLabel(v.lastVerified||v.checked))+'. It may be gone.</p>';
  return '<p class="cb-note">'+(isArchived(v)?'No longer available, or excluded for its history.':'Outside the current search criteria.')+'</p>';
 }
@@ -208,9 +208,11 @@ function renderHome(){
  const pool=homePool(),current=pool.filter(v=>v.tier!=='old'),inTab=pool.filter(v=>homeTab==='all'||v.group===homeTab);
  const sortKey=homeSorts[state.criteria.sort]?state.criteria.sort:'recommended',sort=homeSorts[sortKey];
  const verified=inTab.filter(v=>v.tier==='verified').sort(homeSorts.recommended),pick=verified[0]||null;
+ // Rebuilt and restored titles first: those are what the buyers said they accept.
+ const kindOrder=v=>({rebuilt:0,unknown:1,flood:2,salvage:3})[titleKind(v)]??1;
  const feesOnly=v=>v.openChecks[0]==='Dealer fees not confirmed'?0:1;
  const oneAway=inTab.filter(isOneAway).sort((a,b)=>feesOnly(a)-feesOnly(b)||sort(a,b)).slice(0,12),shown=new Set(oneAway.map(vehicleKey));
- const also=verified.slice(1).sort(sort),check=inTab.filter(v=>v.tier==='check'&&!shown.has(vehicleKey(v))).sort(sort),old=inTab.filter(v=>v.tier==='old').sort(sort),branded=inTab.filter(v=>v.tier==='branded').sort(sort);
+ const also=verified.slice(1).sort(sort),check=inTab.filter(v=>v.tier==='check'&&!shown.has(vehicleKey(v))).sort(sort),old=inTab.filter(v=>v.tier==='old').sort(sort),branded=inTab.filter(v=>v.tier==='branded').sort((a,b)=>kindOrder(a)-kindOrder(b)||sort(a,b));
  const ok=current.filter(v=>v.tier==='verified');
  const tabs=[['all','All',ok.length],...Object.entries(GROUP_LABELS).map(([k,l])=>[k,l,ok.filter(v=>v.group===k).length])];
  const tabName=homeTab==='all'?'':GROUP_LABELS[homeTab]+' ';

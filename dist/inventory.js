@@ -48,12 +48,14 @@ export function feedPhotos(value,sourceUrl,agent,checkedAt){
  return items.length&&typeof sourceUrl==='string'&&/^https?:\/\//i.test(sourceUrl)?{items,sourceUrl,agent,checkedAt}:null;
 }
 // A private seller charges no dealer fees, so there is nothing to confirm.
+export const titleKind=v=>{const b=v.titleBrand||'';return /rebuilt|restored|reconstructed|revived/i.test(b)?'rebuilt':/salvage|total.loss|junk/i.test(b)?'salvage':/flood/i.test(b)?'flood':'unknown';};
+const titleProblem=v=>({rebuilt:'Rebuilt or restored title: see the repair records and the inspection paperwork',salvage:'Listed with a salvage title: ask whether it has been restored and re-titled',flood:'Flood brand on the title: ask for the full repair history'})[titleKind(v)]||'Title problem reported: ask what kind and see the repair records';
 export const feesResolved=v=>Number.isFinite(v.fees)||v.feesIncluded===true||v.sellerType==='private';
 // What still has to be confirmed before a lead counts as a verified match. Empty means verified.
 export function openChecks(v,now=new Date().toISOString()){
  const out=[],state=listingState(v,now);
  if(state==='awaiting_verification')out.push((v.sources||[]).some(s=>directListingUrl(s.url,v.vin))?'Listing not opened individually':'No link to the specific car');
- if(v.title==='Reported branded title')out.push('Title problem reported: ask what kind and see the repair records');
+ if(v.title==='Reported branded title')out.push(titleProblem(v));
  else if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
  if(!feesResolved(v))out.push('Dealer fees not confirmed');
  if(/^(?:[1-9]\d* )?accident|^damage/i.test(v.accidents||''))out.push(/^damage/i.test(v.accidents)?'Damage reported':'Accident reported');
@@ -112,7 +114,9 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
 }
 
 // Muse's structured history fields win over its free-text notes, which can carry older wording.
-const BAD_TITLE=/buyback|buy.back|lemon|salvage|branded|rebuilt|total.loss|flood|title (?:issue|problem|brand)s? reported/i;
+const BAD_TITLE=/buyback|buy.back|lemon|salvage|branded|rebuilt|restored|reconstructed|revived|junk|total.loss|flood|odometer|not actual mileage|title (?:issue|problem|brand)s? reported/i;
+// Never acceptable: a manufacturer buyback, or an odometer brand, which means the mileage cannot be trusted.
+const NEVER_TITLE=/buyback|buy.back|lemon|odometer|not actual mileage/i;
 export function museTitle(row,history=''){
  const t=typeof row.title_history==='string'?row.title_history.trim():'';
  if(t&&!/^no\b/i.test(t)&&BAD_TITLE.test(t))return 'Reported branded title';
@@ -135,7 +139,7 @@ export function museAccidents(row,history=''){
 function explicitState(row){
  // Restored, rebuilt and other branded titles are accepted by the buyers and shown apart. Manufacturer buybacks are not.
  const t=typeof row.title_history==='string'?row.title_history:'';
- if(/buyback|buy.back|lemon/i.test(t)&&!/^no\b/i.test(t.trim()))return {state:'excluded',reason:'Muse reports a manufacturer buyback: '+t};
+ if(NEVER_TITLE.test(t)&&!/^no\b/i.test(t.trim()))return {state:'excluded',reason:(/odometer|mileage/i.test(t)?'Muse reports an odometer brand: ':'Muse reports a manufacturer buyback: ')+t};
  const evidence=[row.new_vs_prior,row.concerns].filter(Boolean).join(' ');
  if(/EXCLUDED[^.]{0,100}(?:buyback|buy.back|lemon)|manufacturer buyback.*(?:reported|badge)/i.test(evidence))return {state:'excluded',reason:evidence};
  if(row.verified_active===false&&/(?:page.{0,30}(?:sold or removed|no longer available|already left the lot)|SOLD badge|vehicle has been sold or removed)/i.test(evidence))return {state:'confirmed_unavailable',reason:evidence};
@@ -163,6 +167,8 @@ export function normalizeMuse(feed){
   v.title=museTitle(row,history);
   // A clean title that rests only on the seller's word is a claim, not a report. This matters most for private listings.
   if(v.title==='Reported clean'&&row.history_basis==='seller_claim')v.title='Seller claims clean';
+  // Keep the brand as the listing words it, so the board can say salvage or rebuilt instead of a vague warning.
+  v.titleBrand=v.title==='Reported branded title'&&typeof row.title_history==='string'&&row.title_history.trim()?row.title_history.trim().slice(0,80):null;
   {const st=typeof row.seller_type==='string'?row.seller_type.trim().toLowerCase():'',s=typeof row.seller==='string'?row.seller:'';
    v.sellerType=/^private|^owner/.test(st)||/\((?:private|owner)[^)]*\)\s*$|private seller|for sale by owner/i.test(s)?'private':/^dealer/.test(st)||/\(dealer[^)]*\)\s*$/i.test(s)?'dealer':null;
    v.features={heatedSeats:typeof row.heated_seats==='boolean'?row.heated_seats:null,carPlay:typeof row.carplay==='boolean'?row.carplay:null};}
@@ -180,7 +186,7 @@ export function normalizeMuse(feed){
   v.events=union(v.events,[{date:feed.search_date,text:row.new_vs_prior||'Imported from Muse JSON feed.'}]);
   {const supplied=feedPhotos(row.photos,row.museV2?.originalUrl||row.url,'Muse',date);if(supplied)v.suppliedPhotos=supplied;}
   if(row.museV2){
-   v.name=row.model;v.trim=row.trim||'';v.city=row.city||'Unknown';v.state=row.state||'Unknown';
+   v.name=row.model;{const seen=new Set(String(row.model).toLowerCase().split(/\s+/)),words=String(row.trim||'').trim().split(/\s+/).filter(Boolean);while(words.length>1&&seen.has(words[0].toLowerCase()))words.shift();v.trim=words.join(' ');}v.city=row.city||'Unknown';v.state=row.state||'Unknown';
    if(row.city&&row.state)v.unknowns=v.unknowns.filter(x=>x!=='Vehicle location');
    v.museReport={...row.museV2,checkedAt:date,firstDiscovered:row.date_first_discovered||null,titleHistory:row.title_history||null,accidentHistory:row.accident_history||null,historyBasis:row.history_basis||null,maintenanceHistory:row.maintenance_history||null,priceHistory:row.price_history||[],photos:row.photos||[]};
    if(!reported&&['unavailable','stale'].includes(row.museV2.status)){
@@ -314,7 +320,7 @@ function observationOrder(a,b){
  const signature=(v,o)=>JSON.stringify([o.url||'',o.priceBasis||'',v.price,v.mileage,v.name]);
  return signature(a,x).localeCompare(signature(b,y));
 }
-const titleOnlyExclusion=v=>v.listingState==='excluded'&&/^Muse reports (?:a title problem|exclusion): /.test(v.evidence?.reason||'')&&!/buyback|buy.back|lemon/i.test(v.evidence.reason);
+const titleOnlyExclusion=v=>v.listingState==='excluded'&&/^Muse reports (?:a title problem|exclusion): /.test(v.evidence?.reason||'')&&!NEVER_TITLE.test(v.evidence.reason);
 function merge(a,b){
  const latest=observationOrder(a,b)>=0;
  const result=latest?{...a,...b,id:a.id}:{...b,...a};

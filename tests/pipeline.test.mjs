@@ -86,9 +86,14 @@ test('Muse title and accident wording: title problems are shown apart, buybacks 
   const v=one({title_history:bad}),buyback=/buyback/i.test(bad);assert.equal(v.title,'Reported branded title',bad);
   // The buyers accept restored titles: shown in their own tier, never verified. Manufacturer buybacks stay out.
   assert.equal(v.tier,buyback?null:'branded',bad);assert.equal(isArchived(v,now),buyback,bad);
-  if(!buyback)assert.deepEqual(v.openChecks,['Title problem reported: ask what kind and see the repair records'],bad);
+  if(!buyback)assert.equal(v.openChecks.length,1,bad);
+  if(!buyback)assert.match(v.openChecks[0],/salvage/i.test(bad)?/^Listed with a salvage title/:/^Title problem reported/,bad);
  }
  assert.equal(one({title_history:null,history:'',concerns:'EXCLUDED: salvage title per AutoCheck'}).tier,'branded');
+ const rebuilt=one({title_history:'Rebuilt title'});assert.equal(rebuilt.tier,'branded');assert.equal(rebuilt.titleBrand,'Rebuilt title');assert.match(rebuilt.openChecks[0],/^Rebuilt or restored title/);
+ assert.equal(one({title_history:'Restored title'}).tier,'branded');
+ // An odometer brand means the mileage limit cannot be checked, so the car is removed like a buyback.
+ for(const never of ['Odometer brand','Not actual mileage'])assert.equal(one({title_history:never}).tier,null,never);
  assert.equal(one({title_history:null,history:'Clean title; not a salvage title',concerns:''}).tier,'verified');
  // An older free-text note must not override a newer structured finding.
  assert.equal(one({history:'CarGurus: clean title, 0 accidents',title_history:'Title issue reported'}).tier,'branded');
