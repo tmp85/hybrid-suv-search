@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:20:29.565Z",
+  "generatedAt": "2026-12-22T17:21:12.822Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T17:20:29.565Z",
+      "lastAttemptAt": "2026-12-22T17:21:12.822Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:20:29.565Z",
+      "lastSuccessAt": "2026-12-22T17:21:12.822Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1072,
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:20:29.565Z",
+      "lastSuccessAt": "2026-12-22T17:21:12.822Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T17:20:29.565Z",
+      "lastAttemptAt": "2026-12-22T17:21:12.822Z",
       "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "c73035fe95c3a2826b597da41d5aec6461a83658"
+        "triggerRevision": "e28ae3fb6da5e3f7dfd1ec930c17fb0983229b8f"
       },
       "lastExportAt": "2026-12-22T17:02:39.169Z",
       "imported": 3,
@@ -198,7 +198,7 @@
     "qualifyingActive": 969
   },
   "photos": {
-    "checkedAt": "2026-12-22T17:20:29.565Z",
+    "checkedAt": "2026-12-22T17:21:12.822Z",
     "attempted": 0,
     "collected": 0,
     "retained": 1710,
@@ -218,7 +218,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 27
+    "elapsedMs": 26
   },
   "alerts": []
 }
