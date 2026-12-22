@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T14:28:45.548681Z",
+  "generated_at": "2026-12-22T15:38:43.174093Z",
   "search_date": "2026-12-22",
   "source": "Hybrid SUV Search daily research",
   "counts": {
-    "active": 45,
+    "active": 43,
     "unverified": 859,
     "stale": 542,
-    "unavailable": 58,
+    "unavailable": 60,
     "excluded": 28
   },
   "listing_count": 1532,
@@ -503,7 +503,7 @@
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 21 late evening: GOOD DEAL $1,698 below market ($22,193), 28 days, -$1,000 12/07 to $20,495; AutoCheck: no title issues reported, 0 accidents, 1 owner, personal use, 0 recall records; 1 photo; fees not shown",
-      "concerns": "Seller is a transportation company; only 1 photo; fees/financing conditions not shown - confirm out-the-door",
+      "concerns": "Seller is a transportation company; only 1 photo; fees/financing conditions not shown - confirm out-the-door | Dec 22 fees backfill: fees not shown on CarGurus/dealer pages (\"Price may exclude certain taxes, fees, and/or charges\") - left null",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -518,7 +518,7 @@
       "trim": "LXS",
       "hybrid_type": "Full hybrid",
       "drivetrain": "FWD",
-      "price": 20898,
+      "price": 20926,
       "mileage": 21218,
       "city": "Reno",
       "state": "NV",
@@ -537,6 +537,10 @@
         {
           "date": "2026-12-21",
           "price": 20898
+        },
+        {
+          "date": "2026-12-22",
+          "price": 20926
         }
       ],
       "photos": [
@@ -544,13 +548,13 @@
         "https://imagescdn.dealercarsearch.com/Media/22430/24299036/639012262237923057.jpg?size=800x600",
         "https://imagescdn.dealercarsearch.com/Media/22430/24299036/639012262254759760.jpg?size=800x600"
       ],
-      "dealer_fees": null,
+      "dealer_fees": 499,
       "fees_included": null,
       "location": "Reno, NV",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 21 late evening: GOOD DEAL $2,161 below market ($23,059), 14 days, $20,898 no price changes; AutoCheck: no title issues reported, 0 accidents, 1 owner, personal use, 1 recall record; 28 photos; fees not shown",
-      "concerns": "1 recall record - verify remedy; fees not shown - confirm out-the-door",
+      "concerns": "1 recall record - verify remedy; fees not shown - confirm out-the-door | Dec 22 fees backfill: dealer Net Price $20,926 includes $499 doc fee (billpearcehonda.com)",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -595,50 +599,7 @@
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: FAIR DEAL $1 below market ($21,199), 61 days, latest -$200 12/20 to $21,198; AutoCheck: title no issues, no accidents, 1 owner, personal use (Enterprise seller - verify rental history), 2 recall records; fees not shown",
-      "concerns": "Enterprise seller - confirm prior rental/fleet use despite personal-use flag; at market price; fees not shown",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
-    },
-    {
-      "id": "vin-KNDCP3LE1S5306289",
-      "listing_id": "vin-KNDCP3LE1S5306289",
-      "vin": "KNDCP3LE1S5306289",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "trim": "LX",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 21388,
-      "mileage": 38571,
-      "city": "Avondale",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale?#id=1-U1Qnr56kODufpcmKJPvkg%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Ken Garff Kia Avondale (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 21388
-        }
-      ],
-      "photos": [],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Avondale, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: FAIR DEAL $329 above market ($21,059), 19 days, $21,388; AutoCheck: title no issues, no accidents, 1 owner, personal use, 2 recall records; only stock-style image; fees not shown",
-      "concerns": "Above market, high miles/year, no real photo; fees not shown",
+      "concerns": "Enterprise seller - confirm prior rental/fleet use despite personal-use flag; at market price; fees not shown | Dec 22 fees backfill: Enterprise listing shows no fee amount; generic \"$409 or less\" cap not listing-specific - left null",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -676,12 +637,12 @@
       ],
       "photos": [],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Van Nuys, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: FAIR DEAL $369 above market ($21,045), 6 days, latest -$658 12/21 to $21,414; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 2 recall records; photo URL not reliably extractable; fees not shown",
-      "concerns": "Non-personal use; above market; fees not shown",
+      "concerns": "Non-personal use; above market; fees not shown | Dec 22 fees backfill: dealer: \"Price includes $85 Documentation Fee and $37 Electronic Filing Fee\"",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -769,7 +730,7 @@
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GOOD DEAL $546 below market ($22,090), 7 days, price up $1,845 from original $19,699 to $21,544; AutoCheck: title no issues, no accidents, 1 owner, personal use, 0 recall records; fees not shown",
-      "concerns": "Price raised twice; very high miles for 2026; fees not shown",
+      "concerns": "Price raised twice; very high miles for 2026; fees not shown | Dec 22 fees backfill: fees not shown on dealer/CarGurus pages - left null",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -820,68 +781,16 @@
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
     },
     {
-      "id": "vin-JTDBCMFE8S3082359",
-      "listing_id": "vin-JTDBCMFE8S3082359",
-      "vin": "JTDBCMFE8S3082359",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Corolla Hybrid",
-      "trim": "LE Hybrid",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 21799,
-      "mileage": 30767,
-      "city": "Henderson",
-      "state": "NV",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1n40bq6Bum61pSZQhFlIPDg%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Dealer (name not shown on iSeeCars card)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 21799
-        }
-      ],
-      "photos": [
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/001_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/002_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/003_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/004_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/005_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/006_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/007_2026111507.jpg",
-        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/008_2026111507.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Henderson, NV",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: GREAT DEAL (SRP), 41 days; AutoCheck: title no issues, no accidents, 1 owner; 28 photos; seller name/fees not shown in extracted detail",
-      "concerns": "Seller identity and fees not shown - confirm before travel",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
-    },
-    {
-      "id": "vin-KNDCP3LE3S5258237",
-      "listing_id": "vin-KNDCP3LE3S5258237",
-      "vin": "KNDCP3LE3S5258237",
+      "id": "vin-KNDCP3LE1S5304316",
+      "listing_id": "vin-KNDCP3LE1S5304316",
+      "vin": "KNDCP3LE1S5304316",
       "year": 2025,
       "make": "Kia",
       "model": "Niro Hybrid",
       "trim": "LX",
       "hybrid_type": "Full hybrid",
       "drivetrain": "FWD",
-      "price": 21867,
+      "price": 21817,
       "mileage": 29683,
       "city": "Hemet",
       "state": "CA",
@@ -899,19 +808,19 @@
       "price_history": [
         {
           "date": "2026-12-22",
-          "price": 21867
+          "price": 21817
         }
       ],
       "photos": [
         "https://cdn-pods3.dealerinspire.com/peddernissan/uploads/2026/12/001_2026121910-1024x768.jpg"
       ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Hemet, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GOOD DEAL $1,053 below market ($22,920), 3 days on iSeeCars (SRP showed 72 - discrepancy), no price changes; AutoCheck: title no issues, no accidents, 1 owner, personal use, 2 recall records; 1 photo; fees not shown",
-      "concerns": "High miles/year; 2 recall records; fees not shown",
+      "concerns": "High miles/year; 2 recall records; fees not shown | Dec 22 fees backfill: VIN corrected to KNDCP3LE1S5304316 (ledger VIN had no listing; matching Pedder Nissan car); dealer total $21,817 incl $85 doc + $37 e-filing",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -951,15 +860,58 @@
         "https://images.autobytel.com/cyber/581991/559684296/iqzt4jq6rvqnzw6a4.jpg"
       ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Norco, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GREAT DEAL $3,535 below market ($25,519), 46 days, $1,000 below original, latest to $21,984 12/16; AutoCheck: title no issues, no accidents, 1 owner, personal use, 2 recall records; 1 photo; fees not shown",
-      "concerns": "2 recall records; fees/out-the-door not shown",
+      "concerns": "2 recall records; fees/out-the-door not shown | Dec 22 fees backfill: dealer: $21,899 + $85 doc = $21,984; live dealer-site presence not re-confirmed Dec 22",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
+    },
+    {
+      "id": "vin-KNDCP3LE1S5306289",
+      "listing_id": "vin-KNDCP3LE1S5306289",
+      "vin": "KNDCP3LE1S5306289",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "trim": "LX",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 21986,
+      "mileage": 38571,
+      "city": "Avondale",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale?#id=1-U1Qnr56kODufpcmKJPvkg%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Ken Garff Kia Avondale (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 21986
+        }
+      ],
+      "photos": [],
+      "dealer_fees": 598,
+      "fees_included": null,
+      "location": "Avondale, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "Detail-opened Dec 22: FAIR DEAL $329 above market ($21,059), 19 days, $21,388; AutoCheck: title no issues, no accidents, 1 owner, personal use, 2 recall records; only stock-style image; fees not shown",
+      "concerns": "Above market, high miles/year, no real photo; fees not shown | Dec 22 fees backfill: AutoTrader: $21,986, \"Dealer fees ($598) included\"",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
     },
     {
       "id": "vin-JTDBCMFE0S3071355",
@@ -1051,49 +1003,6 @@
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
     },
     {
-      "id": "vin-KNDCR3LE3R5132598",
-      "listing_id": "vin-KNDCR3LE3R5132598",
-      "vin": "KNDCR3LE3R5132598",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "trim": "EX",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "FWD",
-      "price": 22021,
-      "mileage": 26884,
-      "city": "Cerritos",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=12e_AfUNUEGqsuNspGX6SNw%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Norm Reeves Hyundai (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 22021
-        }
-      ],
-      "photos": [],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Cerritos, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: GREAT DEAL $3,323 below market ($25,344), 51 days, latest -$100 12/18 to $22,021; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 2 recall records; photo URL not reliably extractable; fees not shown",
-      "concerns": "Non-personal use; 2 recall records; fees/out-the-door not shown",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
-    },
-    {
       "id": "vin-JTDBCMFE1T3133072",
       "listing_id": "vin-JTDBCMFE1T3133072",
       "vin": "JTDBCMFE1T3133072",
@@ -1170,14 +1079,23 @@
           "price": 22280
         }
       ],
-      "photos": [],
+      "photos": [
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/1.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/2.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/3.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/4.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/5.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/6.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/7.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400",
+        "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/8.jpg?timestamp=2026-12-21T22:31:42Z&bg-color=FFFFFF&width=400"
+      ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Tulare, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: FAIR DEAL $383 below market ($22,663), 79 days, $22,280; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 2 recall records; photo URL not reliably extractable; fees not shown",
-      "concerns": "Non-personal use; only $383 below market; fees not shown",
+      "concerns": "Non-personal use; only $383 below market; fees not shown | Dec 22 fees backfill: dealer total $22,280 incl $85 doc + $37 e-filing",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -1215,12 +1133,64 @@
       ],
       "photos": [],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Santa Ana, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GREAT DEAL $3,240 below market ($25,524), 39 days, latest -$100 12/17 to $22,284; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 0 recall records; photo URL not reliably extractable; fees not shown",
-      "concerns": "Non-personal use, high miles/year; fees/out-the-door not shown",
+      "concerns": "Non-personal use, high miles/year; fees/out-the-door not shown | Dec 22 fees backfill: dealer: $22,199 + $85 doc = $22,284",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
+    },
+    {
+      "id": "vin-JTDBCMFE8S3082359",
+      "listing_id": "vin-JTDBCMFE8S3082359",
+      "vin": "JTDBCMFE8S3082359",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla Hybrid",
+      "trim": "LE Hybrid",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 22298,
+      "mileage": 30767,
+      "city": "Henderson",
+      "state": "NV",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1n40bq6Bum61pSZQhFlIPDg%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Dealer (name not shown on iSeeCars card)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 22298
+        }
+      ],
+      "photos": [
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/001_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/002_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/003_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/004_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/005_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/006_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/007_2026111507.jpg",
+        "https://photos.dealerphotos.com/listings/594784/59/23/JTDBCMFE8S3082359/008_2026111507.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Henderson, NV",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "Detail-opened Dec 22: GREAT DEAL (SRP), 41 days; AutoCheck: title no issues, no accidents, 1 owner; 28 photos; seller name/fees not shown in extracted detail",
+      "concerns": "Seller identity and fees not shown - confirm before travel | Dec 22 fees backfill: price up to $22,298 (dealer lists Hybrid SE); documentation charges excluded, amount not stated - fees left null",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
@@ -1278,7 +1248,7 @@
       "trim": "SX Touring",
       "hybrid_type": "Plug-in hybrid",
       "drivetrain": "FWD",
-      "price": 23000,
+      "price": 23699,
       "mileage": 36734,
       "city": "Las Vegas",
       "state": "NV",
@@ -1296,19 +1266,66 @@
       "price_history": [
         {
           "date": "2026-12-22",
-          "price": 23000
+          "price": 23699
         }
       ],
       "photos": [
         "https://listings-prod.tcimg.net/listings/13679/23/36/KNDCR3LF3P5052336/001_2026091112.jpg"
       ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Las Vegas, NV",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GREAT DEAL $3,373 below market ($26,373), 102 days, 11 price changes $5,699 below original; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 3 recall records; online-only seller; 1 photo; fees not shown",
-      "concerns": "Online-only seller (delivery model - confirm fly-and-drive feasibility); non-personal use; confirm charging cable/EV health, fees",
+      "concerns": "Online-only seller (delivery model - confirm fly-and-drive feasibility); non-personal use; confirm charging cable/EV health, fees | Dec 22 fees backfill: dealer price $23,699 includes $699 doc fee; optional $999 PermaPlate/$999 LoJack excluded",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Kia PHEV battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
+    },
+    {
+      "id": "vin-KNDCR3LFXP5041091",
+      "listing_id": "vin-KNDCR3LFXP5041091",
+      "vin": "KNDCR3LFXP5041091",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Niro Plug-In Hybrid",
+      "trim": "SX Touring",
+      "hybrid_type": "Plug-in hybrid",
+      "drivetrain": "FWD",
+      "price": 24198,
+      "mileage": 35070,
+      "city": "Puyallup",
+      "state": "WA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1QZK_dR5EYVwK1R1wX0GQ5g%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Kia of Puyallup (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 24198
+        }
+      ],
+      "photos": [
+        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/001_2026112012.jpg",
+        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/002_2026103108.jpg",
+        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/003_2026112012.jpg"
+      ],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Puyallup, WA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "Detail-opened Dec 22: GREAT DEAL $3,069 below market ($27,067), 57 days, latest -$1,000 12/20 to $23,998; AutoCheck: title no issues, no accidents, 1 owner, personal use, 3 recall records; fees not shown",
+      "concerns": "3 recall records; confirm charging cable/EV health, fees/out-the-door | Dec 22 fees backfill: price corrected to $24,198; doc fee amount not disclosed - fees left null",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia PHEV battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
@@ -1323,7 +1340,7 @@
       "trim": "EX",
       "hybrid_type": "Plug-in hybrid",
       "drivetrain": "FWD",
-      "price": 23878,
+      "price": 24427,
       "mileage": 29274,
       "city": "El Monte",
       "state": "CA",
@@ -1342,66 +1359,23 @@
         {
           "date": "2026-12-21",
           "price": 23878
+        },
+        {
+          "date": "2026-12-22",
+          "price": 24427
         }
       ],
       "photos": [
         "https://cdn-fastly.autoguide.com/media/2026/09/27/022/2024-kia-niro-plug-in-hybrid-ex-fwd-29274-miles-el-monte-ca.jpg?size=800x600"
       ],
-      "dealer_fees": null,
+      "dealer_fees": 721,
       "fees_included": null,
       "location": "El Monte, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 21 late evening: GOOD DEAL $2,082 below market ($25,960), 85 days, 7 price changes $4,122 below original, latest -$261 12/09 to $23,878; AutoCheck: no title issues reported, 0 accidents, 1 owner, personal use, 2 recall records; 1 photo; fees not shown",
-      "concerns": "Confirm charging cable/EV-battery health, recall records, fees/out-the-door",
+      "concerns": "Confirm charging cable/EV-battery health, recall records, fees/out-the-door | Dec 22 fees backfill: dealer total $24,427 = $23,706 + $85 doc + $37 e-filing + $599 dealer-added accessories",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Kia PHEV battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
-    },
-    {
-      "id": "vin-KNDCR3LFXP5041091",
-      "listing_id": "vin-KNDCR3LFXP5041091",
-      "vin": "KNDCR3LFXP5041091",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Niro Plug-In Hybrid",
-      "trim": "SX Touring",
-      "hybrid_type": "Plug-in hybrid",
-      "drivetrain": "FWD",
-      "price": 23998,
-      "mileage": 35070,
-      "city": "Puyallup",
-      "state": "WA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1QZK_dR5EYVwK1R1wX0GQ5g%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Kia of Puyallup (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 23998
-        }
-      ],
-      "photos": [
-        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/001_2026112012.jpg",
-        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/002_2026103108.jpg",
-        "https://listings-prod.tcimg.net/listings/9745/91/10/KNDCR3LFXP5041091/003_2026112012.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Puyallup, WA",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: GREAT DEAL $3,069 below market ($27,067), 57 days, latest -$1,000 12/20 to $23,998; AutoCheck: title no issues, no accidents, 1 owner, personal use, 3 recall records; fees not shown",
-      "concerns": "3 recall records; confirm charging cable/EV health, fees/out-the-door",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia PHEV battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
     },
@@ -1567,7 +1541,7 @@
       "trim": "Sport Hybrid",
       "hybrid_type": "Full hybrid",
       "drivetrain": "FWD",
-      "price": 24999,
+      "price": 25699,
       "mileage": 28966,
       "city": "Alhambra",
       "state": "CA",
@@ -1585,19 +1559,19 @@
       "price_history": [
         {
           "date": "2026-12-22",
-          "price": 24999
+          "price": 25699
         }
       ],
       "photos": [
         "https://listings-prod.tcimg.net/listings/12340/39/33/2HGFE4F80SH341933/001_2026102108.jpg"
       ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Alhambra, CA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 22: GOOD DEAL $2,687 below market ($27,686), 62 days, 9 price changes $2,478 below original; AutoCheck: title no issues, no accidents, 1 owner, personal use, 2 recall records; 1 photo; fees not shown",
-      "concerns": "Higher miles/year; 2 recall records; fees not shown",
+      "concerns": "Higher miles/year; 2 recall records; fees not shown | Dec 22 fees backfill: dealer Final Price $25,699, \"Advertised price includes $85 dealer doc fee and $37 electronic filing fee\" (extract 4-10d old, re-verify)",
       "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
       "price_vs_prior": 0,
       "battery_warranty_note": "Honda hybrid battery 8yr/100k (longer in some states) \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Honda dealer."
@@ -1654,139 +1628,6 @@
       "battery_warranty_note": "Hyundai hybrid components 10yr/100k for original owner; subsequent owners get balance of 5yr/60k from original in-service date \u2014 verify by VIN with a Hyundai dealer (estimate, not yet verified)."
     },
     {
-      "id": "vin-7MUFBABG0RV022956",
-      "listing_id": "vin-7MUFBABG0RV022956",
-      "vin": "7MUFBABG0RV022956",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla Cross Hybrid",
-      "trim": "SE",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "AWD",
-      "price": 26110,
-      "mileage": 29834,
-      "city": "City of Industry",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale#id=1RnfPADsmyjiTecizrnlnhg%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Puente Hills Toyota (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26110
-        }
-      ],
-      "photos": [],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "City of Industry, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: GREAT DEAL $3,374 below market ($29,484), 2 days, +$122 12/20 to $26,110; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 4 recall records; detail locates car in City of Industry (SRP said Hacienda Heights); no photos yet; fees not shown",
-      "concerns": "Non-personal use; 4 recall records; no photos; fees not shown",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
-    },
-    {
-      "id": "vin-7MUFBABG8RV021022",
-      "listing_id": "vin-7MUFBABG8RV021022",
-      "vin": "7MUFBABG8RV021022",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla Cross Hybrid",
-      "trim": "S",
-      "hybrid_type": "Full hybrid",
-      "drivetrain": "AWD",
-      "price": 26999,
-      "mileage": 20243,
-      "city": "Show Low",
-      "state": "AZ",
-      "url": "https://www.iseecars.com/cars-for-sale#id=12jw-MfDSSMBAg-KBAqoPZw%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Hatch Toyota (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-22",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-22",
-          "price": 26999
-        }
-      ],
-      "photos": [
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/001_2026102911.jpg",
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/002_2026102911.jpg",
-        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/003_2026102911.jpg"
-      ],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Show Low, AZ",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 22: GREAT DEAL $4,837 below market ($31,836), 53 days, 2 price changes, latest -$500 12/09 to $26,999; AutoCheck: title no issues reported, no accidents, 1 owner, non-personal use, 4 recall records; fees not shown",
-      "concerns": "Non-personal use; 4 recall records - verify remedies; fees/out-the-door not shown",
-      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
-      "price_vs_prior": 0,
-      "battery_warranty_note": null
-    },
-    {
-      "id": "vin-JF2GTDEC0PH268270",
-      "listing_id": "vin-JF2GTDEC0PH268270",
-      "vin": "JF2GTDEC0PH268270",
-      "year": 2023,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "trim": "Hybrid",
-      "hybrid_type": "Plug-in hybrid",
-      "drivetrain": "AWD",
-      "price": 27078,
-      "mileage": 33237,
-      "city": "Santa Rosa",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale?#id=1wzsge42DyY_80gdgWEiiXQ%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "Freeman Toyota (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-21",
-      "date_last_checked": "2026-12-22",
-      "status": "active",
-      "title_history": "No title issues reported",
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-21",
-          "price": 27078
-        }
-      ],
-      "photos": [],
-      "dealer_fees": null,
-      "fees_included": null,
-      "location": "Santa Rosa, CA",
-      "verification_date": "2026-12-22",
-      "verified_active": true,
-      "history": "Detail-opened Dec 21 late evening: FAIR DEAL $82 below market, 40 days, 6 price changes, latest +$85 12/21 to $27,078; AutoCheck: no title issues reported, 0 accidents, 1 owner, personal use, 0 recall records; only a photos-coming-soon graphic, no real photo; fees not shown",
-      "concerns": "No real photos yet; fees not shown - confirm out-the-door and condition photos",
-      "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "Subaru hybrid battery warranty \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Subaru dealer."
-    },
-    {
       "id": "vin-JM3KKDHA8R1150573",
       "listing_id": "vin-JM3KKDHA8R1150573",
       "vin": "JM3KKDHA8R1150573",
@@ -1840,6 +1681,53 @@
       "new_vs_prior": "PRICE DROP Dec 21: $28,109 -> $27,219 (-$890); verified via live browser filtered SRP (iSeeCars, ZIP 85001, 500 mi)",
       "price_vs_prior": -890,
       "battery_warranty_note": "Battery warranty 96 months / 100,000 miles shown on dealer page (estimate, confirm by VIN)"
+    },
+    {
+      "id": "vin-7MUFBABG8RV021022",
+      "listing_id": "vin-7MUFBABG8RV021022",
+      "vin": "7MUFBABG8RV021022",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Cross Hybrid",
+      "trim": "SE",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "AWD",
+      "price": 27808,
+      "mileage": 20243,
+      "city": "Show Low",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=12jw-MfDSSMBAg-KBAqoPZw%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Hatch Toyota (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "mixed",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 27808
+        }
+      ],
+      "photos": [
+        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/001_2026102911.jpg",
+        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/002_2026102911.jpg",
+        "https://listings-prod.tcimg.net/listings/10310/20/10/7MUFBABG8RV021022/003_2026102911.jpg"
+      ],
+      "dealer_fees": 809,
+      "fees_included": null,
+      "location": "Show Low, AZ",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "Detail-opened Dec 22: GREAT DEAL $4,837 below market ($31,836), 53 days, 2 price changes, latest -$500 12/09 to $26,999; AutoCheck: title no issues reported, no accidents, 1 owner, non-personal use, 4 recall records; fees not shown",
+      "concerns": "Non-personal use; 4 recall records - verify remedies; fees/out-the-door not shown | Dec 22 fees backfill: dealer: $26,999 + $599 doc + $210 etch; trim SE per dealer",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": null
     },
     {
       "id": "vin-JTHX9JBH3N2060572",
@@ -1932,6 +1820,49 @@
       "new_vs_prior": "PRICE DROP Dec 21: $29,584 -> $28,984 (-$600); verified via live browser filtered SRP (iSeeCars, ZIP 85001, 500 mi)",
       "price_vs_prior": -600,
       "battery_warranty_note": "Kia Hybrid System Warranty 10yr/100k; second-owner coverage normally reduced to 5yr/60k \u2014 confirm VIN eligibility (estimate)."
+    },
+    {
+      "id": "vin-7MUFBABG0RV022956",
+      "listing_id": "vin-7MUFBABG0RV022956",
+      "vin": "7MUFBABG0RV022956",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Cross Hybrid",
+      "trim": "SE",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "AWD",
+      "price": 29010,
+      "mileage": 29834,
+      "city": "City of Industry",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1RnfPADsmyjiTecizrnlnhg%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Puente Hills Toyota (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "active",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 29010
+        }
+      ],
+      "photos": [],
+      "dealer_fees": null,
+      "fees_included": true,
+      "location": "City of Industry, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": true,
+      "history": "Detail-opened Dec 22: GREAT DEAL $3,374 below market ($29,484), 2 days, +$122 12/20 to $26,110; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 4 recall records; detail locates car in City of Industry (SRP said Hacienda Heights); no photos yet; fees not shown",
+      "concerns": "Non-personal use; 4 recall records; no photos; fees not shown | Dec 22 fees backfill: price rose: dealer Net Price $29,010 incl $85 doc + $37 e-filing",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Toyota hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Toyota dealer."
     },
     {
       "id": "vin-JA4T5VA98RZ024266",
@@ -2031,7 +1962,7 @@
       "trim": "250h F SPORT",
       "hybrid_type": "Full hybrid",
       "drivetrain": "AWD",
-      "price": 30999,
+      "price": 31199,
       "mileage": 20391,
       "city": "Lynnwood",
       "state": "WA",
@@ -2050,18 +1981,22 @@
         {
           "date": "2026-12-21",
           "price": 30999
+        },
+        {
+          "date": "2026-12-22",
+          "price": 31199
         }
       ],
       "photos": [
-        "https://imagescdn.dealercarsearch.com/Media/0/24402136/639019847175934438.jpg"
+        "https://images2.autotrader.com/scaler/408/306/hn/c/6d444a7186cc4076b3bf319f3dba29bd.jpg?ps=1.p1.4254099672.8HUwTfUWatq0cWnJ7c9zYgaxOJGmEkXGN67quW2Cz1-cA57PDWpSESvHhIIsQtsm13-zSM059PDvvrdIfd6VDQ"
       ],
       "dealer_fees": null,
-      "fees_included": null,
+      "fees_included": true,
       "location": "Lynnwood, WA",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 21 late evening: GREAT DEAL $4,084 below market, 51 days, 3 price changes -$2,000 to $30,999; AutoCheck: no title issues reported, 0 accidents, 1 owner, non-personal use, 0 recall records; 1 photo; fees not shown",
-      "concerns": "Non-personal use; only 1 photo; fees not shown - confirm out-the-door",
+      "concerns": "Non-personal use; only 1 photo; fees not shown - confirm out-the-door | Dec 22 fees backfill: AutoTrader $31,199 \"Dealer Fees Included\"",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
       "price_vs_prior": 0,
       "battery_warranty_note": "Lexus hybrid battery 10yr/150k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Lexus dealer."
@@ -2076,7 +2011,7 @@
       "trim": "Sport Hybrid",
       "hybrid_type": "Full hybrid",
       "drivetrain": "AWD",
-      "price": 31680,
+      "price": 32678,
       "mileage": 6799,
       "city": "Peoria",
       "state": "AZ",
@@ -2095,6 +2030,10 @@
         {
           "date": "2026-12-21",
           "price": 31680
+        },
+        {
+          "date": "2026-12-22",
+          "price": 32678
         }
       ],
       "photos": [
@@ -2102,13 +2041,13 @@
         "https://media-cf.assets-cdk.com/teams/repository/export/1e34/07b34f0d0cbd4e5dbf6c97b1a5a1f3f3/002.jpg?impolicy=resize&w=200",
         "https://media-cf.assets-cdk.com/teams/repository/export/1e34/07b34f0d0cbd4e5dbf6c97b1a5a1f3f3/003.jpg?impolicy=resize&w=200"
       ],
-      "dealer_fees": null,
+      "dealer_fees": 699,
       "fees_included": null,
       "location": "Peoria, AZ",
       "verification_date": "2026-12-22",
       "verified_active": true,
       "history": "Detail-opened Dec 21 late evening: FAIR DEAL $263 below market, 8 days, +$1,000 12/18 to $31,680; AutoCheck: no title issues reported, 0 accidents, 2 owners, personal use, 0 recall records; 11 photos; fees not shown",
-      "concerns": "2 owners on a 2026; price raised $1,000 Dec 18; fees not shown",
+      "concerns": "2 owners on a 2026; price raised $1,000 Dec 18; fees not shown | Dec 22 fees backfill: dealer structured price $31,979 + standard $699 doc fee disclosure; possible $895 safety-inspection fee flagged, not counted",
       "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
       "price_vs_prior": 0,
       "battery_warranty_note": "Subaru hybrid battery warranty \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Subaru dealer."
@@ -63964,6 +63903,49 @@
       "battery_warranty_note": "Kia Hybrid System Warranty 10yr/100k; second-owner coverage normally reduced to 5yr/60k \u2014 confirm VIN eligibility (estimate)."
     },
     {
+      "id": "vin-KNDCR3LE3R5132598",
+      "listing_id": "vin-KNDCR3LE3R5132598",
+      "vin": "KNDCR3LE3R5132598",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Niro Hybrid",
+      "trim": "EX",
+      "hybrid_type": "Full hybrid",
+      "drivetrain": "FWD",
+      "price": 22021,
+      "mileage": 26884,
+      "city": "Cerritos",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=12e_AfUNUEGqsuNspGX6SNw%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Norm Reeves Hyundai (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-22",
+      "date_last_checked": "2026-12-22",
+      "status": "unavailable",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-22",
+          "price": 22021
+        }
+      ],
+      "photos": [],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Cerritos, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": false,
+      "history": "Detail-opened Dec 22: GREAT DEAL $3,323 below market ($25,344), 51 days, latest -$100 12/18 to $22,021; AutoCheck: title no issues, no accidents, 1 owner, non-personal use, 2 recall records; photo URL not reliably extractable; fees not shown",
+      "concerns": "Non-personal use; 2 recall records; fees/out-the-door not shown | Dec 22 fees backfill: dealer VDPs redirect to generic inventory Dec 22 - appears gone, fees not shown",
+      "new_vs_prior": "Detail-opened Dec 22 - detail-verified active",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
+    },
+    {
       "id": "car-756eeace6cb01906",
       "listing_id": "car-756eeace6cb01906",
       "vin": null,
@@ -65281,6 +65263,49 @@
       "new_vs_prior": "GONE Nov 11: Edmunds VIN page says 'Vehicle no longer available \u2014 sold or removed by the dealer' (verified via live browser); live CarGurus search within 50 mi contains no 46,815-mi unit; conflicting crawl prices ($26,835/$29,787/$30,073/$30,665) were stale; VIN KNDRMDLHXP5165541 identified today; was $26,835 / 46,815 mi, Scottsdale AZ",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia Hybrid System Warranty 10yr/100k; second-owner coverage normally reduced to 5yr/60k \u2014 confirm VIN eligibility (estimate)."
+    },
+    {
+      "id": "vin-JF2GTDEC0PH268270",
+      "listing_id": "vin-JF2GTDEC0PH268270",
+      "vin": "JF2GTDEC0PH268270",
+      "year": 2023,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "trim": "Hybrid",
+      "hybrid_type": "Plug-in hybrid",
+      "drivetrain": "AWD",
+      "price": 27078,
+      "mileage": 33237,
+      "city": "Santa Rosa",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale?#id=1wzsge42DyY_80gdgWEiiXQ%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "Freeman Toyota (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-21",
+      "date_last_checked": "2026-12-22",
+      "status": "unavailable",
+      "title_history": "No title issues reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 27078
+        }
+      ],
+      "photos": [],
+      "dealer_fees": null,
+      "fees_included": null,
+      "location": "Santa Rosa, CA",
+      "verification_date": "2026-12-22",
+      "verified_active": false,
+      "history": "Detail-opened Dec 21 late evening: FAIR DEAL $82 below market, 40 days, 6 price changes, latest +$85 12/21 to $27,078; AutoCheck: no title issues reported, 0 accidents, 1 owner, personal use, 0 recall records; only a photos-coming-soon graphic, no real photo; fees not shown",
+      "concerns": "No real photos yet; fees not shown - confirm out-the-door and condition photos | Dec 22 fees backfill: dealer detail page rendered generic/other car Dec 22 - possibly gone; fees not verified for this VIN, left null",
+      "new_vs_prior": "Detail-opened Dec 21 late evening (25-strongest rule); detail-verified",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "Subaru hybrid battery warranty \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Subaru dealer."
     },
     {
       "id": "vin-2HKRS6H53PH811745",
