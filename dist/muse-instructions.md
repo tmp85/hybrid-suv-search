@@ -6,6 +6,9 @@
 > - AZ, CA, NV, OR, WA. Clean title only.
 > - Photos: for each listing you open, put up to eight direct HTTPS links to that exact car's listing photos in `photos` (main photo first). No stock, logo or placeholder images.
 > - For each listing also record, when the ad shows it: `dealer_fees` (number, with `price` as the total including them) or `fees_included: true`, `title_history`, `accident_history`, the VIN and the link to the specific car. Use null when unknown. A car can only become the daily pick when its listing was opened individually and its title and fees are recorded.
+> - **Give every car its own link (updated 2026-12-21).** On an iSeeCars results page each car opens at its own address, `https://www.iseecars.com/cars-for-sale#id=…`. Record that address in `url`, never the address of the results page, and put the card's thumbnail in `photos`. This needs no extra page loads. A car with only a results-page link cannot be opened by the buyers.
+> - **Open the best cars fully first.** Each run, open the 10 strongest in-range cars in each group (small SUV, Civic Hybrid, Corolla Hybrid) and record VIN, `photos`, `title_history`, `accident_history`, and `fees_included` or `dealer_fees`. A car reaches the verified list only with `verified_active: true`, its own link, a clean title (`Clean title` or `No title issues reported`), `0 accidents reported`, and fees recorded.
+> - Title wording such as `Title issue reported`, `Branded title`, `Manufacturer buyback` or `Salvage` removes the car from the board.
 
 # Muse → Next Mile: Facebook Marketplace search handoff
 

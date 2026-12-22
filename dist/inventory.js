@@ -54,7 +54,8 @@ export function openChecks(v,now=new Date().toISOString()){
  if(state==='awaiting_verification')out.push((v.sources||[]).some(s=>directListingUrl(s.url,v.vin))?'Listing not opened individually':'No link to the specific car');
  if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
  if(!feesResolved(v))out.push('Dealer fees not confirmed');
- if(/^(?:[1-9]\d* )?accident/i.test(v.accidents||''))out.push('Accident reported');
+ if(/^(?:[1-9]\d* )?accident|^damage/i.test(v.accidents||''))out.push(/^damage/i.test(v.accidents)?'Damage reported':'Accident reported');
+ else if(!/^none reported/i.test(v.accidents||''))out.push('Accident history not shown');
  return out;
 }
 // verified: may be the daily pick. check: in range, something to confirm. old: not rechecked in over a week.
@@ -86,7 +87,7 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
   const maintenance=/\b(?:documented|invoices available|service records verified)\b/i.test(v.maintenance||'')&&!/unknown|unverified|not documented/i.test(v.maintenance||'')?12:0;
   const awd=/AWD|4WD/i.test(v.drive||'')?4:0;
   const availability=state==='verified_active'?8:state==='awaiting_verification'?2:0;
-  const risk=/rental|fleet|accident reported|buyback|lemon/i.test(history)&&!/^.*0 accidents.*$/.test(history)?5:0;
+  const risk=/rental|fleet|accidents\? reported|damage reported|buyback|lemon/i.test(history)&&!/^.*0 accidents.*$/.test(history)?5:0;
   v.score=Math.round((mileage+price+remainingLife+clean+accident+owner+maintenance+awd+availability-risk)*10)/10;
   v.rankReasons=[`Mileage / remaining-life proxy ${mileage.toFixed(1)}/22`,`Price value ${price.toFixed(1)}/18`,`Age proxy ${remainingLife.toFixed(1)}/10`,`History evidence ${clean+accident+owner}/21`,`Verified service documentation ${maintenance}/12`,`AWD bonus ${awd}/4`,`Availability evidence ${availability}/8`];
   v.priceDrop=0;
@@ -102,7 +103,27 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
  return ranked.map((v,i)=>({...v,rank:i+1}));
 }
 
+// Muse's structured history fields win over its free-text notes, which can carry older wording.
+const BAD_TITLE=/buyback|buy.back|lemon|salvage|branded|rebuilt|total.loss|flood|title (?:issue|problem|brand)s? reported/i;
+export function museTitle(row,history=''){
+ const t=typeof row.title_history==='string'?row.title_history.trim():'';
+ if(t&&!/^no\b/i.test(t)&&BAD_TITLE.test(t))return 'Reported branded title';
+ if(/^(?:clean title|no title (?:issue|problem|brand)s?(?: reported| found)?|title no issues)\b/i.test(t))return 'Reported clean';
+ if(t)return 'Unknown';
+ return /clean title|title no issues|no title issues|clean CARFAX/i.test(history)?'Reported clean':'Unknown';
+}
+export function museAccidents(row,history=''){
+ const read=s=>{
+  if(/\b(?:0|no) accidents?\b|accident.free/i.test(s)&&!/damage reported/i.test(s))return 'None reported';
+  const n=s.match(/\b([1-9]\d?) accident/i);if(n)return n[1]+' accident'+(n[1]==='1'?'':'s')+' reported';
+  if(/(?<!no )damage reported/i.test(s))return 'Damage reported';
+  return '';
+ };
+ const a=typeof row.accident_history==='string'?row.accident_history:'';
+ return read(a)||(a&&!/count unclear|mentioned/i.test(a)?'Unknown':read(history)||'Unknown');
+}
 function explicitState(row){
+ if(museTitle(row)==='Reported branded title')return {state:'excluded',reason:'Muse reports a title problem: '+row.title_history};
  if(row.museV2?.status==='excluded'&&/buyback|buy.back|lemon|salvage|branded/i.test(row.title_history||''))return {state:'excluded',reason:'Muse reports exclusion: '+row.title_history};
  const evidence=[row.new_vs_prior,row.concerns].filter(Boolean).join(' ');
  if(/EXCLUDED[^.]{0,100}(?:buyback|buy.back|lemon|salvage|branded)|manufacturer buyback.*(?:reported|badge)/i.test(evidence))return {state:'excluded',reason:evidence};
@@ -128,8 +149,8 @@ export function normalizeMuse(feed){
   const id=row.vin||row.listing_id||listingIdentity(row.url);
   if(!id)throw Error('Muse row needs a VIN or vehicle-specific listing identifier');
   v.id=row.vin||'muse-'+stableHash(id);v.vin=row.vin||null;
-  v.title=/clean title|title no issues|clean CARFAX/i.test(history)?'Reported clean':'Unknown';
-  v.accidents=/(?:0|no) accidents|accident.free/i.test(history)?'None reported':/1 accident/i.test(history)?'1 accident reported':'Unknown';
+  v.title=museTitle(row,history);
+  v.accidents=museAccidents(row,history);
   v.owners=/(?:1|one)[- ](?:previous )?owner/i.test(history)?1:/2 (?:previous )?owners/i.test(history)?2:/3 (?:previous )?owners/i.test(history)?3:null;
   v.use=/rental/i.test(history)?'Rental reported':/fleet/i.test(history)?'Fleet reported':/personal/i.test(history)?'Personal reported':'Unknown';
   v.sellerClaim=history||'History not supplied';v.discoveryAgents=['Muse'];v.sourceIds=['muse:'+(row.vin||row.listing_id||listingIdentity(row.url))];

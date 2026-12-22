@@ -63,6 +63,38 @@ test('Muse fee and title fields feed the verified tier',()=>{
  assert.equal(one({concerns:'Good Deal; price includes fees'}).tier,'verified');
  assert.equal(one({dealer_fees:499,title_history:null}).tier,'check');
 });
+test('iSeeCars car links count as car-specific; iSeeCars search pages do not',async()=>{
+ const {directListingUrl}=await import('../dist/listings.js');
+ const car='https://www.iseecars.com/cars-for-sale#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D';
+ assert.equal(directListingUrl(car),car);assert(directListingUrl(car.replace('#','?#')));
+ for(const u of ['https://www.iseecars.com/cars-for-sale','https://www.iseecars.com/cars-for-sale#id=','https://www.iseecars.com/cars-for-sale#id=abc','https://www.iseecars.com/used_cars-t5989-used-kia-sorento-hybrid-for-sale','https://www.iseecars.com/used_cars-t1#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D','https://evil.example/cars-for-sale#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D'])assert.equal(directListingUrl(u),'',u);
+ const base={...row,model:'Kia Niro Hybrid',trim:'LX',year:2026,mileage:8400,price:20495,url:car,verified_active:true,history:'',title_history:'No title issues reported',accident_history:'0 accidents reported',fees_included:true};
+ const one=o=>rankVehicles(normalizeMuse(feed([{...base,...o}])),now)[0];
+ assert.equal(one({}).tier,'verified');
+ assert.deepEqual(one({verified_active:null}).openChecks,['Listing not opened individually']);
+ assert(one({url:'https://www.iseecars.com/used_cars-t5989-used-kia-niro-for-sale',verified_active:null}).openChecks.includes('No link to the specific car'));
+});
+test('Muse title and accident wording: problems exclude or block, unknowns never pass as clean',()=>{
+ const base={...row,model:'Toyota Corolla Hybrid',trim:'LE',year:2025,mileage:9000,price:22000,verified_active:true,history:'',title_history:'Clean title',accident_history:'0 accidents reported',fees_included:true};
+ const one=o=>rankVehicles(normalizeMuse(feed([{...base,...o}])),now)[0];
+ assert.equal(one({}).tier,'verified');
+ assert.equal(one({title_history:'No title issues reported'}).title,'Reported clean');
+ for(const bad of ['Title issue reported','Branded title','Manufacturer buyback','Salvage / total-loss title issue reported']){
+  const v=one({title_history:bad});assert.equal(v.title,'Reported branded title',bad);assert.equal(v.tier,null,bad);assert(isArchived(v,now),bad);
+ }
+ // An older free-text note must not override a newer structured finding.
+ assert.equal(one({history:'CarGurus: clean title, 0 accidents',title_history:'Title issue reported'}).tier,null);
+ assert.equal(one({title_history:'Not shown',history:'clean title per seller'}).title,'Unknown');
+ const acc=(a,h='')=>one({accident_history:a,history:h});
+ assert.deepEqual(acc('1 accident(s) reported').openChecks,['Accident reported']);
+ assert.equal(acc('2 accidents reported').accidents,'2 accidents reported');assert.deepEqual(acc('2 accidents reported').openChecks,['Accident reported']);
+ assert.deepEqual(acc('Minor-to-moderate damage reported').openChecks,['Damage reported']);
+ assert.equal(acc('1 accident reported','0 accidents per older note').accidents,'1 accident reported');
+ assert.deepEqual(acc('Not shown').openChecks,['Accident history not shown']);assert.equal(acc('Not shown').tier,'check');
+ assert.deepEqual(acc('Accident history mentioned, count unclear').openChecks,['Accident history not shown']);
+ assert.equal(acc('Accident history mentioned, count unclear','CarGurus: 0 accidents, 1 owner').accidents,'None reported');
+ assert.equal(acc('No accidents reported').tier,'verified');
+});
 test('photo links recorded by a feed are kept as supplied, with unsafe or placeholder links dropped',async()=>{
  const {photosFor}=await import('../dist/photos.js');
  const v=normalizeMuse(feed([{...row,photos:['https://cdn.example.com/a.jpg','http://insecure.example.com/b.jpg','https://cdn.example.com/no-image.png',{url:'https://cdn.example.com/c.jpg'},'javascript:alert(1)']}]))[0];

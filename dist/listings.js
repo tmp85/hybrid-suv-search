@@ -11,6 +11,8 @@ export function directListingUrl(value, vin = null){
  const vins=path.toUpperCase().split(/[^A-Z0-9]+/).filter(validVin);
  if(vin&&vins.some(found=>found!==vin.toUpperCase()))return '';
  const hasVin=vins.length>0;
+ // iSeeCars opens one car from the id in the fragment (checked in a browser 2026-12-21); its search pages stay rejected.
+ if(host==='iseecars.com')return /^\/cars-for-sale\/?$/.test(p)&&/^#id=[A-Za-z0-9_%.=-]{16,200}$/.test(u.hash)?url:'';
  const routes={
   'facebook.com':/^\/marketplace\/item\/\d+\/?$/,
   'truecar.com':/^\/used-cars-for-sale\/listing\/[a-hj-npr-z0-9]{17}(?:\/|$)/,
@@ -21,8 +23,7 @@ export function directListingUrl(value, vin = null){
   'cars.com':/^\/vehicledetail\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\/?$/,
   'autotrader.com':/^\/cars-for-sale\/vehicle\/\d+\/?$/,
   'iemotorsdirect.com':/^\/pre-owned-cars\/detail\/[^/]+\/\d+\/?$/,
-  'cartruckbuysell.com':/^\/listings\/[^/]+-[a-f0-9]{8}\/?$/,
-  'iseecars.com':/$a/ // Search results and opaque fragments need direct-page verification.
+  'cartruckbuysell.com':/^\/listings\/[^/]+-[a-f0-9]{8}\/?$/
  };
  if(Object.hasOwn(routes,host))return routes[host].test(p)?url:'';
  // Dealer pages need a vehicle identifier in the path, never just a query VIN.
