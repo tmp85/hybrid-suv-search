@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "source": "chatgpt-independent",
+  "mode": "observations",
+  "runId": "chatgpt-location-20261222170239169",
+  "generatedAt": "2026-12-22T17:02:39.169Z",
+  "reportDate": "2026-12-22",
+  "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
+  "writer": {
+    "mode": "one_time",
+    "automationId": "6acc0c049d908191bdd620f519aee69c",
+    "runUrl": null
+  },
+  "listings": [
+    {
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 26998,
+      "mileage": 15380,
+      "vin": "JTDBCMFE6S3085177",
+      "city": "Scottsdale",
+      "state": "AZ",
+      "seller": "CarMax Scottsdale",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/285152/77/51/JTDBCMFE6S3085177/001_2026122107.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "observedAt": "2026-12-22T17:02:39.169Z",
+      "fees": 0,
+      "priceBasis": "VIN-specific TrueCar states no extra dealer fees; CarMax lists same price. Assumes purchase in AZ; optional transfer and government charges excluded.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": null,
+        "use": "Personal",
+        "evidenceUrl": "https://www.carmax.com/car/70229489/vehicle-history"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar and matched VIN to https://www.carmax.com/car/70229489 — Ships from CarMax Scottsdale, AZ. AutoCheck reports clean state title brand and no accidents or damage. Availability not seller-confirmed.",
+        "evidenceUrl": "https://www.carmax.com/car/70229489"
+      },
+      "notes": "Physical store: CarMax Scottsdale, Scottsdale, AZ. https://www.carmax.com/car/70229489. AutoCheck lists historical lien and duplicate title; confirm lien release before purchase."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 29998,
+      "mileage": 38285,
+      "vin": "4T3MWRFV0RU147774",
+      "city": "Canoga Park",
+      "state": "CA",
+      "seller": "CarMax Canoga Park",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/285113/74/77/4T3MWRFV0RU147774/001_2026122103.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "observedAt": "2026-12-22T17:02:39.169Z",
+      "fees": 0,
+      "priceBasis": "VIN-specific TrueCar states no extra dealer fees; CarMax lists same price. Assumes purchase in CA; optional transfer and government charges excluded. CA disclosure excludes any electronic filing and emission testing charges; confirm applicability.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet",
+        "evidenceUrl": "https://www.carmax.com/car/29099533/vehicle-history"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar and matched VIN to https://www.carmax.com/car/29099533 — Ships from CarMax Canoga Park, CA. AutoCheck reports clean state title brand and no accidents or damage. Availability not seller-confirmed.",
+        "evidenceUrl": "https://www.carmax.com/car/29099533"
+      },
+      "notes": "Physical store: CarMax Canoga Park, Canoga Park, CA. https://www.carmax.com/car/29099533. Prior fleet use."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 31998,
+      "mileage": 27542,
+      "vin": "4T3MWRFV2RU149204",
+      "city": "Las Vegas",
+      "state": "NV",
+      "seller": "CarMax West Sahara",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/66561/04/92/4T3MWRFV2RU149204/001_2026122104.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "observedAt": "2026-12-22T17:02:39.169Z",
+      "fees": 0,
+      "priceBasis": "VIN-specific TrueCar states no extra dealer fees; CarMax lists same price. Assumes purchase in NV; optional transfer and government charges excluded.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet",
+        "evidenceUrl": "https://www.carmax.com/car/29211130/vehicle-history"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar and matched VIN to https://www.carmax.com/car/29211130 — Ships from CarMax West Sahara, NV. AutoCheck reports clean state title brand and no accidents or damage. Availability not seller-confirmed.",
+        "evidenceUrl": "https://www.carmax.com/car/29211130"
+      },
+      "notes": "Physical store: CarMax West Sahara, Las Vegas, NV. https://www.carmax.com/car/29211130. Prior fleet use."
+    }
+  ]
+}
