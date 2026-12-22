@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:56:58.794Z",
+  "generatedAt": "2026-12-22T05:07:47.895Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T04:56:58.794Z",
+      "lastAttemptAt": "2026-12-22T05:07:47.895Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:56:58.794Z",
+      "lastSuccessAt": "2026-12-22T05:07:47.895Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 563,
@@ -32,10 +32,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:56:58.794Z",
+      "lastSuccessAt": "2026-12-22T05:07:47.895Z",
       "reportDate": "2026-12-21",
       "error": null,
-      "lastAttemptAt": "2026-12-22T04:56:58.794Z",
+      "lastAttemptAt": "2026-12-22T05:07:47.895Z",
       "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
@@ -43,7 +43,7 @@
         "originSha256": "30cffe94b8bfc6bffc8d269b5bd1e0b02029047a1cb64b7d2f89b0ca3b337142",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "19262152174035c86eb9c829c2a66ee50f14db1b"
+        "triggerRevision": "9225b0859934fafe9bbc65340ebef93fc0abf0c4"
       },
       "lastExportAt": "2026-12-22T04:30:17.231Z",
       "imported": 16,
@@ -61,26 +61,26 @@
   },
   "counts": {
     "imported": 801,
-    "active": 524,
+    "active": 514,
     "stale": 244,
-    "archived": 33,
-    "verified": 16,
-    "awaitingVerification": 508,
+    "archived": 43,
+    "verified": 32,
+    "awaitingVerification": 482,
     "outsideCriteria": 258,
-    "qualifyingActive": 513
+    "qualifyingActive": 503
   },
   "photos": {
-    "checkedAt": "2026-12-22T04:56:58.794Z",
+    "checkedAt": "2026-12-22T05:07:47.895Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 768,
-    "archivedSkipped": 33,
-    "skippedExistingPhotos": 34,
-    "skippedRecentAttempt": 444,
-    "eligible": 290,
-    "deferred": 245,
-    "withPhotos": 51,
-    "withoutPhotos": 717,
+    "retained": 758,
+    "archivedSkipped": 43,
+    "skippedExistingPhotos": 31,
+    "skippedRecentAttempt": 483,
+    "eligible": 244,
+    "deferred": 199,
+    "withPhotos": 48,
+    "withoutPhotos": 710,
     "outcomes": {
       "collected": 0,
       "no_source": 45,
@@ -90,7 +90,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 14
+    "elapsedMs": 15
   },
   "alerts": []
 }
