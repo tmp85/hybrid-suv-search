@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "source": "chatgpt-independent",
+  "mode": "observations",
+  "runId": "chatgpt-test-20261222043017231",
+  "generatedAt": "2026-12-22T04:30:17.231Z",
+  "reportDate": "2026-12-21",
+  "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
+  "writer": {
+    "mode": "one_time",
+    "automationId": "6acc0c049d908191bdd620f519aee69c",
+    "runUrl": null
+  },
+  "listings": [
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "4T3MWRFVXRU149810",
+      "drive": "AWD",
+      "price": 30998,
+      "fees": 0,
+      "mileage": 26636,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/113224/10/98/4T3MWRFVXRU149810/001_2026121604.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:28:57.366Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $149 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 11/13/2026; fleet use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "vin": "2HGFE4F83SH339836",
+      "drive": "FWD",
+      "price": 28552,
+      "fees": null,
+      "mileage": 26096,
+      "city": "Rancho Cordova",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/?position=11&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-rocklin-ca%2F%3FcertifiedPreOwned%5B%5D%3Dtrue&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/18927/36/98/2HGFE4F83SH339836/001_2026121708.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:28:57.366Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/?position=11&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-rocklin-ca%2F%3FcertifiedPreOwned%5B%5D%3Dtrue&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/?position=11&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-rocklin-ca%2F%3FcertifiedPreOwned%5B%5D%3Dtrue&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/4/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "4T3LWRFV9RU140964",
+      "drive": "AWD",
+      "price": 32998,
+      "fees": 0,
+      "mileage": 18284,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/?position=4&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/297673/64/09/4T3LWRFV9RU140964/001_2026112004.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.372Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $49 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/?position=4&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/?position=4&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/6/2026; personal use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "4T3MWRFV2RU149204",
+      "drive": "AWD",
+      "price": 31998,
+      "fees": 0,
+      "mileage": 27542,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/?position=6&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/66561/04/92/4T3MWRFV2RU149204/001_2026122104.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.372Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $149 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/?position=6&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/?position=6&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/3/2026; fleet use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "JTDBCMFE3R3045763",
+      "drive": "FWD",
+      "price": 24013,
+      "fees": null,
+      "mileage": 20000,
+      "city": "Mission Hills",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE3R3045763/2024-toyota-corolla/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/8303/63/57/JTDBCMFE3R3045763/001_2026120805.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.372Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE3R3045763/2024-toyota-corolla/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE3R3045763/2024-toyota-corolla/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/8/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "JTDBCMFE6RJ017631",
+      "drive": "FWD",
+      "price": 26365,
+      "fees": null,
+      "mileage": 18528,
+      "city": "Sherman Oaks",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/3385/31/76/JTDBCMFE6RJ017631/001_2026101704.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.372Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/16/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "JTDBDMHE5R3011172",
+      "drive": "AWD",
+      "price": 23918,
+      "fees": null,
+      "mileage": 22800,
+      "city": "Bellflower",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/?position=10&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/202715/72/11/JTDBDMHE5R3011172/001_2026121610.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.373Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 2,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/?position=10&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/?position=10&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Flocation-irvine-ca%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 10/12/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "vin": "7FARS6H9XRE055095",
+      "drive": "AWD",
+      "price": 35076,
+      "fees": null,
+      "mileage": 21394,
+      "city": "Van Nuys",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/372460/95/50/7FARS6H9XRE055095/001_2026121909.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.373Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/17/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "vin": "7FARS6H96RE004256",
+      "drive": "AWD",
+      "price": 35676,
+      "fees": null,
+      "mileage": 16942,
+      "city": "Van Nuys",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/372460/56/42/7FARS6H96RE004256/001_2026120308.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.373Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/?position=5&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 11/28/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "vin": "2HKRS6H90RH804709",
+      "drive": "AWD",
+      "price": 34045,
+      "fees": null,
+      "mileage": 23259,
+      "city": "Thousand Oaks",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/14383/09/47/2HKRS6H90RH804709/001_2026100120.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:32.373Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/?position=9&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 10/22/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "vin": "2HGFE4F89SH343972",
+      "drive": "FWD",
+      "price": 28998,
+      "fees": 0,
+      "mileage": 15784,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/66561/72/39/2HGFE4F89SH343972/001_2026121906.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:51.818Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $149 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 10/26/2026; fleet use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "vin": "4T3MWRFV0RU147774",
+      "drive": "AWD",
+      "price": 29998,
+      "fees": 0,
+      "mileage": 38285,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/?position=7&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/285113/74/77/4T3MWRFV0RU147774/001_2026122103.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:51.819Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $149 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/?position=7&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/?position=7&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Frav4%2Fyear-2024%2Flocation-phoenix-az%2F%3Ftrim%3Dhybrid-le&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 11/24/2026; fleet use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "vin": "2HKRS6H98RH803324",
+      "drive": "AWD",
+      "price": 33912,
+      "fees": null,
+      "mileage": 35436,
+      "city": "Lancaster",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace&sponsored=true",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/491448/24/33/2HKRS6H98RH803324/001_2026112007.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:27:51.819Z",
+      "priceBasis": "TrueCar advertised price includes dealer fees and add-ons; fee amount not itemized. No additional discount assumed.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace&sponsored=true"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcr-v%2Fyear-2024%2Flocation-sylmar-ca%2F%3Ftrim%3Dhybrid-sport-touring&sourceType=marketplace&sponsored=true"
+      },
+      "notes": "AutoCheck summary dated 10/29/2026; personal use. Verify complete history, availability and itemized quote before travel."
+    },
+    {
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "vin": "JTDBCMFE6S3085177",
+      "drive": "FWD",
+      "price": 26998,
+      "fees": 0,
+      "mileage": 15380,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2025%2Ffuel-hybrid%2Flocation-tucson-az%2F&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/285152/77/51/JTDBCMFE6S3085177/001_2026122107.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:28:24.674Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $49 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2025%2Ffuel-hybrid%2Flocation-tucson-az%2F&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/?position=0&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2025%2Ffuel-hybrid%2Flocation-tucson-az%2F&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/2/2026; personal use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "vin": "2HGFE4F89SH337878",
+      "drive": "FWD",
+      "price": 27998,
+      "fees": 0,
+      "mileage": 28934,
+      "city": "Tolleson",
+      "state": "AZ",
+      "seller": "CarMax",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/?position=2&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-las-vegas-nv%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace",
+      "imageUrl": "https://listings-prod.tcimg.net/listings/5576/78/78/2HGFE4F89SH337878/001_2026121105.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "observedAt": "2026-12-22T04:28:24.674Z",
+      "priceBasis": "Advertised vehicle price. TrueCar explicitly states no extra dealer fees; CarMax confirms no documentation or processing fee. Separate $149 transfer to Tolleson if requested, outside the sale price; confirm where to pick up.",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "Fleet Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/?position=2&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-las-vegas-nv%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Opened TrueCar VIN-specific ad and read its AutoCheck summary. Availability not confirmed by seller.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/?position=2&returnTo=%2Fused-cars-for-sale%2Flistings%2Fhonda%2Fcivic%2Fyear-2025%2Flocation-las-vegas-nv%2F%3Ftrim%3Dhybrid-sport&sourceType=marketplace"
+      },
+      "notes": "AutoCheck summary dated 12/2/2026; fleet use. Tolleson is the advertised transfer destination, not verified physical lot. Check pickup and transfer cost before travel."
+    },
+    {
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "XLE",
+      "type": "HEV",
+      "vin": "JTDBCMFE6SJ043314",
+      "drive": "FWD",
+      "price": 25942,
+      "fees": null,
+      "mileage": 20735,
+      "city": "Sandy",
+      "state": "OR",
+      "seller": "Dick Hannah Ford",
+      "url": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/",
+      "imageUrl": "https://vehicle-images.carscommerce.inc/d10d-110010035/JTDBCMFE6SJ043314/thumbnails/large/ff03b067cb99bbee84904d46ade85d2e.jpg",
+      "observedAt": "2026-12-21",
+      "priceBasis": "Advertised retail total. Dealer lists negotiable documentation of $200 for WA residents or $250 for OR residents including an optional $35 electronic charge. Mandatory fee for buyer not established.",
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": 1,
+        "evidenceUrl": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/"
+      },
+      "verification": {
+        "status": "ad_observed",
+        "note": "Dealer listing opened for stock PB908729; unsold status not confirmed.",
+        "evidenceUrl": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/"
+      },
+      "notes": "Dealer describes a one-owner CARFAX. No explicit clean-title or accident count confirmed from a history report. Confirm fees and title."
+    }
+  ]
+}
