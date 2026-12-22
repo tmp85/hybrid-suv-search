@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T04:16:22.919462Z",
+  "generated_at": "2026-12-22T04:18:21.087363Z",
   "search_date": "2026-12-21",
   "source": "Hybrid SUV Search daily research",
   "counts": {
-    "active": 26,
+    "active": 25,
     "unverified": 836,
     "stale": 542,
     "unavailable": 55,
-    "excluded": 13
+    "excluded": 14
   },
   "listing_count": 1472,
   "listings": [
@@ -117,47 +117,6 @@
       "new_vs_prior": "NEW Dec 21 - detail-verified via live browser (iSeeCars): $18,110 / 35,962 mi; GREAT DEAL $2,071 below market; AutoCheck 2 accidents, 1 owner; Aaron Kia Corona",
       "price_vs_prior": 0,
       "battery_warranty_note": "NOT verified \u2014 confirm with a Mitsubishi dealer by VIN."
-    },
-    {
-      "id": "vin-1C4RJYB65N8748952",
-      "listing_id": "vin-1C4RJYB65N8748952",
-      "vin": "1C4RJYB65N8748952",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Grand Cherokee 4xe",
-      "trim": "4xe",
-      "hybrid_type": "Plug-in hybrid",
-      "drivetrain": "4WD",
-      "price": 18684,
-      "mileage": 44582,
-      "city": "Fontana",
-      "state": "CA",
-      "url": "https://www.iseecars.com/cars-for-sale?#id=1u_NjaGUp-0xa5TQAblJP3A%3D%3D",
-      "marketplace": "Cars.com",
-      "seller": "California Motors Direct Fontana (dealer)",
-      "discovery_agent": "Muse",
-      "date_first_discovered": "2026-12-21",
-      "date_last_checked": "2026-12-21",
-      "status": "active",
-      "title_history": null,
-      "accident_history": "0 accidents reported",
-      "history_basis": "verified",
-      "maintenance_history": null,
-      "price_history": [
-        {
-          "date": "2026-12-21",
-          "price": 18684
-        }
-      ],
-      "photos": [],
-      "location": "Fontana, CA",
-      "verification_date": "2026-12-21",
-      "verified_active": true,
-      "history": "AutoCheck Dec 21: 0 accidents, 1 owner, TITLE issue flagged, non-personal use; GREAT DEAL $4,281 below market ($22,965); listed 225 days, 9 price changes",
-      "concerns": "TITLE ISSUE flagged by AutoCheck - clean-title requirement not met until verified otherwise; do not pursue without title documentation; 15 recall records incl 4xe HV-battery recalls - verify by VIN; fees not shown",
-      "new_vs_prior": "NEW Dec 21 - detail-verified via live browser (iSeeCars): $18,684 / 44,582 mi; GREAT DEAL $4,281 below market; AutoCheck TITLE issue, non-personal use; listed 225 days; California Motors Direct Fontana",
-      "price_vs_prior": 0,
-      "battery_warranty_note": "NOT verified for this VIN \u2014 confirm with a Jeep dealer; recall remedies must be verified first."
     },
     {
       "id": "vin-KM8S6DA29NU017020",
@@ -61119,6 +61078,47 @@
       "new_vs_prior": "NEW Dec 21 evening - detail-verified; flagged, not recommended (title issue + accident)",
       "price_vs_prior": 0,
       "battery_warranty_note": "Kia hybrid battery 10yr/100k \u2014 NOT verified for this VIN; confirm eligibility/transfer with a Kia dealer."
+    },
+    {
+      "id": "vin-1C4RJYB65N8748952",
+      "listing_id": "vin-1C4RJYB65N8748952",
+      "vin": "1C4RJYB65N8748952",
+      "year": 2022,
+      "make": "Jeep",
+      "model": "Grand Cherokee 4xe",
+      "trim": "4xe",
+      "hybrid_type": "Plug-in hybrid",
+      "drivetrain": "4WD",
+      "price": 18684,
+      "mileage": 44582,
+      "city": "Fontana",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale?#id=1u_NjaGUp-0xa5TQAblJP3A%3D%3D",
+      "marketplace": "Cars.com",
+      "seller": "California Motors Direct Fontana (dealer)",
+      "discovery_agent": "Muse",
+      "date_first_discovered": "2026-12-21",
+      "date_last_checked": "2026-12-21",
+      "status": "excluded",
+      "title_history": "Title issue reported",
+      "accident_history": "0 accidents reported",
+      "history_basis": "verified",
+      "maintenance_history": null,
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 18684
+        }
+      ],
+      "photos": [],
+      "location": "Fontana, CA",
+      "verification_date": "2026-12-21",
+      "verified_active": null,
+      "history": "AutoCheck Dec 21: 0 accidents, 1 owner, TITLE issue flagged, non-personal use; GREAT DEAL $4,281 below market ($22,965); listed 225 days, 9 price changes",
+      "concerns": "TITLE ISSUE flagged by AutoCheck - clean-title requirement not met until verified otherwise; do not pursue without title documentation; 15 recall records incl 4xe HV-battery recalls - verify by VIN; fees not shown",
+      "new_vs_prior": "NEW Dec 21 - detail-verified via live browser (iSeeCars): $18,684 / 44,582 mi; GREAT DEAL $4,281 below market; AutoCheck TITLE issue, non-personal use; listed 225 days; California Motors Direct Fontana",
+      "price_vs_prior": 0,
+      "battery_warranty_note": "NOT verified for this VIN \u2014 confirm with a Jeep dealer; recall remedies must be verified first."
     },
     {
       "id": "vin-JTDBCMFE5SJ041831",
