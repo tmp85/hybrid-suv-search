@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T04:19:01.675Z",
-  "revision": "d465d2eb5289c5c509052145ff29c546c606a003",
+  "generatedAt": "2026-12-22T04:20:46.554Z",
+  "revision": "fa7b59d121f571936b6b9d1b4ac2be5780d014be",
   "vehicles": [
     {
       "id": "JTDBCMFE2SJ052114",
@@ -15194,7 +15194,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "JA4T5UA90SZ001631",
@@ -15502,7 +15514,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1jppohp",
@@ -15651,7 +15675,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1u9evyd",
@@ -15800,7 +15836,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-4ari3b",
@@ -15949,7 +15997,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-jfmmnd",
@@ -16098,7 +16158,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-zx0e72",
@@ -16247,7 +16319,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-11ihiui",
@@ -16396,7 +16480,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-z2moe4",
@@ -16545,7 +16641,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1lsp678",
@@ -16694,7 +16802,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1q2hi5b",
@@ -16843,7 +16963,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1yd3cp1",
@@ -16992,7 +17124,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1z0zxqj",
@@ -17141,7 +17285,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-8uo81s",
@@ -17290,7 +17446,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-fazv0e",
@@ -17439,7 +17607,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-wonen0",
@@ -17588,7 +17768,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-wss1ao",
@@ -17737,7 +17929,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1a88gy0",
@@ -17886,7 +18090,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1cps392",
@@ -18035,7 +18251,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1wtp1ph",
@@ -18184,7 +18412,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1ll1s5z",
@@ -18333,7 +18573,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1qw2xgl",
@@ -18482,7 +18734,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-ef71wh",
@@ -18631,7 +18895,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-uk7shc",
@@ -18780,7 +19056,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1eh5b2l",
@@ -18929,7 +19217,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-mwigkg",
@@ -19078,7 +19378,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1w2aa2f",
@@ -19227,7 +19539,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-11d70ba",
@@ -19376,7 +19700,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1epbo0c",
@@ -19525,7 +19861,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1hmpal7",
@@ -19674,7 +20022,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1p2z1v8",
@@ -19823,7 +20183,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1wz3sjv",
@@ -19972,7 +20344,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-e7au11",
@@ -20121,7 +20505,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-lo4fyw",
@@ -20270,7 +20666,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-5bvrwg",
@@ -20419,7 +20827,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-9p8qq2",
@@ -20568,7 +20988,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-gzkz4k",
@@ -20717,7 +21149,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-u7xsoc",
@@ -20866,7 +21310,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1fmx2yt",
@@ -21015,7 +21471,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1ppxe5g",
@@ -21164,7 +21632,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-d7jdlb",
@@ -21313,7 +21793,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1xdiwag",
@@ -21462,7 +21954,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-zrd41u",
@@ -21611,7 +22115,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-10aucq7",
@@ -21760,7 +22276,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1agfuuv",
@@ -21909,7 +22437,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1wfj6mg",
@@ -78108,7 +78648,7 @@
           "present": false,
           "observedAt": "2026-10-29",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -78400,7 +78940,7 @@
           "present": false,
           "observedAt": "2026-11-07",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -78649,7 +79189,7 @@
       },
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.cars.com/vehicledetail/c9a03e10-3fa4-401e-8597-15aceec95590/",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -78665,7 +79205,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -79175,7 +79715,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -80247,7 +80787,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -80679,7 +81219,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -81485,7 +82025,7 @@
       },
       "verification": {
         "result": "observed",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.westonkia.com/viewdetails/used/kndrhdlg4p5223462/2023-kia-sorento-hybrid-sport-utility",
         "finalUrl": "https://www.westonkia.com/viewdetails/used/kndrhdlg4p5223462/2023-kia-sorento-hybrid-sport-utility",
         "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
@@ -82068,7 +82608,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -82364,7 +82904,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.dickshillsborohyundai.com/used-Hillsboro-2022-Hyundai-SANTA%2BFE%2BPLUG%2BIN%2BHYBRID-SEL%2BConvenience-KM8S6DA22NU035178",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -82506,7 +83046,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -83321,7 +83861,7 @@
           "present": false,
           "observedAt": "2026-10-27",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -83826,7 +84366,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -83913,7 +84453,7 @@
           "present": false,
           "observedAt": "2026-11-04",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -83931,7 +84471,7 @@
       "evidence": null,
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.autonationchevroletarrowhead.com/used-Peoria%2B%2B-2022-Kia-Sorento%2BHybrid-S-KNDRGDLG3N5107069",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -84929,7 +85469,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -85266,7 +85806,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -85818,7 +86358,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -86291,6 +86831,13 @@
           "url": "https://www.sandskia.com/used-Phoenix-2023-Kia-Sorento%2BHybrid-EX-KNDRHDLG7P5191963",
           "httpStatus": 404,
           "reason": "Request failed; availability unknown."
+        },
+        {
+          "result": "not_found",
+          "checkedAt": "2026-12-22T04:19:01.675Z",
+          "url": "https://www.sandskia.com/used-Phoenix-2023-Kia-Sorento%2BHybrid-EX-KNDRHDLG7P5191963",
+          "httpStatus": 404,
+          "reason": "Request failed; availability unknown."
         }
       ],
       "priceConflicts": [
@@ -86350,7 +86897,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.sandskia.com/used-Phoenix-2023-Kia-Sorento%2BHybrid-EX-KNDRHDLG7P5191963",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -86671,7 +87218,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -87222,7 +87769,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.sandskia.com/used-Phoenix-2022-Kia-Sorento%2BHybrid-S-KNDRG4LG8N5081732",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -87238,7 +87785,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -87503,7 +88050,7 @@
       "priceConflicts": [],
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.tonkinwilsonvillenissan.com/vehicle/used-2023-Hyundai-SantaFeHybrid-SELPremium-SUV-Gladstone-OR-5NMS3DA12PH006164/",
         "finalUrl": "https://www.tonkinwilsonvillenissan.com/vehicle/used-2023-Hyundai-SantaFeHybrid-SELPremium-SUV-Gladstone-OR-5NMS3DA12PH006164/",
         "reason": "Page title does not confirm the requested year and model; requires recheck."
@@ -87878,7 +88425,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -88195,7 +88742,7 @@
       "missingFromFeed": false,
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.iemotorsdirect.com/pre-owned-cars/detail/2022-Toyota-Venza/1588507",
         "httpStatus": 410,
         "reason": "Request failed; availability unknown."
@@ -88619,7 +89166,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -88779,7 +89326,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -89333,7 +89880,7 @@
           "present": false,
           "observedAt": "2026-10-27",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -89538,7 +90085,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -89634,7 +90181,7 @@
       "evidence": null,
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.nissanofclovis.com/viewdetails/used/kndrhdlg3n5098385/2022-kia-sorento-hybrid-sport-utility",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -89942,7 +90489,7 @@
       "evidence": null,
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.corwinfordreno.com/inventory/used-2022-hyundai-santa-fe-plug-in-hybrid-sel-convenience-awd-4-door-suv-km8s6da29nu017020/",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -90118,7 +90665,7 @@
           "present": false,
           "observedAt": "2026-11-08",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -90713,7 +91260,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.autotrader.com/cars-for-sale/vehicle/788583066",
         "finalUrl": "https://www.autotrader.com/cars-for-sale/vehicle/788583066",
         "reason": "Vehicle identity not confirmed; requires recheck."
@@ -90729,7 +91276,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -91475,7 +92022,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -91655,7 +92202,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -91897,7 +92444,7 @@
           "present": false,
           "observedAt": "2026-10-20",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -92424,7 +92971,7 @@
       "priceConflicts": [],
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.royalmoore.com/used-Hillsboro-2021-Toyota-Venza-LE-JTEAAAAH5MJ085215",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -92475,7 +93022,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -93296,7 +93843,7 @@
       },
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.kiacerritos.com/inventory/used-2023-kia-sorento-hybrid-ex-fwd-4d-sport-utility-kndrh4lg7p5193809/",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -93533,7 +94080,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -93998,7 +94545,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -94512,7 +95059,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -94812,7 +95359,7 @@
       },
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.lithia.com/used/Hyundai/2022-Hyundai-Santa-Fe-Hybrid-a3f0ac38ac1811a5b94575c6b5faa03d.htm",
         "httpStatus": 429,
         "reason": "Access restricted; availability unknown."
@@ -94974,7 +95521,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -95245,7 +95792,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -95856,7 +96403,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": -400,
@@ -96074,7 +96621,7 @@
       "priceConflicts": [],
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.autotrader.com/cars-for-sale/vehicle/792742134",
         "finalUrl": "https://www.autotrader.com/cars-for-sale/vehicle/792742134",
         "reason": "Vehicle identity not confirmed; requires recheck."
@@ -96474,7 +97021,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -96577,7 +97124,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -97400,7 +97947,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -97618,7 +98165,7 @@
       "priceConflicts": [],
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.autotrader.com/cars-for-sale/vehicle/793893458",
         "finalUrl": "https://www.autotrader.com/cars-for-sale/vehicle/793893458",
         "reason": "Vehicle identity not confirmed; requires recheck."
@@ -97760,7 +98307,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -98310,7 +98857,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -98748,7 +99295,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -99071,7 +99618,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": -1511,
@@ -99371,7 +99918,7 @@
           "present": false,
           "observedAt": "2026-11-07",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -100095,7 +100642,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -100148,7 +100695,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.autotrader.com/cars-for-sale/vehicle/793760440",
         "finalUrl": "https://www.autotrader.com/cars-for-sale/vehicle/793760440",
         "reason": "Vehicle identity not confirmed; requires recheck."
@@ -100811,7 +101358,7 @@
           "present": false,
           "observedAt": "2026-11-08",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -101012,7 +101559,7 @@
           "present": false,
           "observedAt": "2026-10-16",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -101403,7 +101950,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -101639,7 +102186,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -102063,7 +102610,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -102288,7 +102835,7 @@
           "present": false,
           "observedAt": "2026-10-17",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -102512,7 +103059,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.earnhardthyundai.com/used-city-2022-Hyundai-Santa%20Fe%20Hybrid-vehicle-KM8S5DA19NU037634",
         "httpStatus": 404,
         "reason": "Request failed; availability unknown."
@@ -102528,7 +103075,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -103037,7 +103584,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -104033,7 +104580,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -104082,7 +104629,7 @@
       },
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.tuttleclickmazda.com/used/Mazda/2024-Mazda-CX-90-PHEV-irvine-ca-faeb2743ac18003fe20877a2be018538.htm?edmcid=1995368&edminv=JM3KK_DHA8R1150573&utm_content=JM3KKDHA8R1150573",
         "finalUrl": "https://www.tuttleclickmazda.com/used/Mazda/2024-Mazda-CX-90-PHEV-irvine-ca-faeb2743ac18003fe20877a2be018538.htm?edmcid=1995368&edminv=JM3KK_DHA8R1150573&utm_content=JM3KKDHA8R1150573",
         "reason": "Page title does not confirm the requested year and model; requires recheck."
@@ -104398,7 +104945,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -104621,7 +105168,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -105482,7 +106029,7 @@
       "priceConflicts": [],
       "verification": {
         "result": "not_found",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.tonkin.com/vehicle/used-2023-Hyundai-SantaFeHybrid-Limited-SUV-Portland-OR-5NMS5DA12PH006224/",
         "finalUrl": "https://www.tonkin.com/vehicle/used-2023-Hyundai-SantaFeHybrid-Limited-SUV-Portland-OR-5NMS5DA12PH006224/",
         "reason": "Page title does not confirm the requested year and model; requires recheck."
@@ -105591,7 +106138,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105965,7 +106512,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -106159,7 +106706,7 @@
           "present": false,
           "observedAt": "2026-10-13",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -106386,7 +106933,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -106616,7 +107163,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -107316,7 +107863,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -107694,7 +108241,7 @@
       },
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.onetoyota.com/inventory/used-2023-jeep-grand-cherokee-overland-4xe-4wd-4d-sport-utility-1c4rjyd62p8785778/",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -107710,7 +108257,7 @@
           "present": false,
           "observedAt": "2026-10-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -108269,7 +108816,7 @@
       "evidence": null,
       "verification": {
         "result": "inaccessible",
-        "checkedAt": "2026-12-22T04:19:01.675Z",
+        "checkedAt": "2026-12-22T04:20:46.554Z",
         "url": "https://www.kearnymesaford.com/inventory/used-2022-hyundai-santa-fe-plug-in-hybrid-limited-awd-4-door-suv-km8s7da27nu043886/",
         "httpStatus": 403,
         "reason": "Access restricted; availability unknown."
@@ -109101,7 +109648,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -109430,7 +109977,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -109957,7 +110504,7 @@
           "present": false,
           "observedAt": "2026-10-30",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -110134,7 +110681,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -110520,7 +111067,7 @@
           "present": false,
           "observedAt": "2026-10-24",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -111299,7 +111846,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -111654,7 +112201,7 @@
           "present": false,
           "observedAt": "2026-10-13",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -112036,7 +112583,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -112918,7 +113465,7 @@
           "present": false,
           "observedAt": "2026-10-31",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -113102,7 +113649,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -113361,7 +113908,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -113972,7 +114519,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -114361,7 +114908,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -114504,7 +115051,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -114666,7 +115213,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -115075,7 +115622,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -115457,7 +116004,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -115650,7 +116197,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -116005,7 +116552,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -116199,7 +116746,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -116521,7 +117068,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -116752,7 +117299,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -116896,7 +117443,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -117288,7 +117835,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -117622,7 +118169,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -117856,7 +118403,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -118053,7 +118600,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -118406,7 +118953,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -118653,7 +119200,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         },
         "independent": {
           "present": true,
@@ -119130,7 +119677,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -120079,7 +120626,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -120771,7 +121318,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -121065,7 +121612,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -121433,7 +121980,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -121881,7 +122428,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -122112,7 +122659,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -122303,7 +122850,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -122517,7 +123064,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -123160,7 +123707,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -123361,7 +123908,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -123779,7 +124326,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -124133,7 +124680,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -124493,7 +125040,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "priceConflicts": [],
@@ -124696,7 +125243,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -125178,7 +125725,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -125568,7 +126115,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -125782,7 +126329,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -126406,7 +126953,7 @@
           "present": false,
           "observedAt": "2026-10-17",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -126880,7 +127427,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -127432,7 +127979,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -127646,7 +128193,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -128053,7 +128600,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -128277,7 +128824,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -128535,7 +129082,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -129128,7 +129675,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -129414,7 +129961,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -129757,7 +130304,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -130061,7 +130608,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": 0,
@@ -130275,7 +130822,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "museReport": {
@@ -131059,7 +131606,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-22T04:19:01.675Z"
+          "lastCheckedAt": "2026-12-22T04:20:46.554Z"
         }
       },
       "reportedPriceChange": null,
@@ -136726,9 +137273,9 @@
   ],
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T04:19:01.675Z",
+      "lastAttemptAt": "2026-12-22T04:20:46.554Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:19:01.675Z",
+      "lastSuccessAt": "2026-12-22T04:20:46.554Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 563,
@@ -136737,8 +137284,8 @@
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
         "originSha256": "e9057a719bd104b33d6ac7644684b87dcc643eb436747fa60614e1af8157099b",
-        "pagesSha256": "7b815b862d1d8f1fdcc1a9a0610abb45ef47d6b34a66925d279edca56594f91e",
-        "pagesMatchesOrigin": false,
+        "pagesSha256": "e9057a719bd104b33d6ac7644684b87dcc643eb436747fa60614e1af8157099b",
+        "pagesMatchesOrigin": true,
         "sourceRecordCount": 1472,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
@@ -136756,10 +137303,10 @@
     },
     "independent": {
       "status": "warning",
-      "lastSuccessAt": "2026-12-22T04:19:01.675Z",
+      "lastSuccessAt": "2026-12-22T04:20:46.554Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-12-22T04:19:01.675Z",
+      "lastAttemptAt": "2026-12-22T04:20:46.554Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -136767,7 +137314,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "d465d2eb5289c5c509052145ff29c546c606a003"
+        "triggerRevision": "fa7b59d121f571936b6b9d1b4ac2be5780d014be"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -140803,15 +141350,15 @@
     "Independent research feed is more than 48 hours old."
   ],
   "photos": {
-    "checkedAt": "2026-12-22T04:19:01.675Z",
+    "checkedAt": "2026-12-22T04:20:46.554Z",
     "attempted": 45,
     "collected": 0,
     "retained": 741,
     "archivedSkipped": 29,
     "skippedExistingPhotos": 5,
-    "skippedRecentAttempt": 223,
-    "eligible": 513,
-    "deferred": 468,
+    "skippedRecentAttempt": 268,
+    "eligible": 468,
+    "deferred": 423,
     "withPhotos": 22,
     "withoutPhotos": 719,
     "outcomes": {
