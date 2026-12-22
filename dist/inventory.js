@@ -161,6 +161,8 @@ export function normalizeMuse(feed){
   if(!id)throw Error('Muse row needs a VIN or vehicle-specific listing identifier');
   v.id=row.vin||'muse-'+stableHash(id);v.vin=row.vin||null;
   v.title=museTitle(row,history);
+  // A clean title that rests only on the seller's word is a claim, not a report. This matters most for private listings.
+  if(v.title==='Reported clean'&&row.history_basis==='seller_claim')v.title='Seller claims clean';
   {const st=typeof row.seller_type==='string'?row.seller_type.trim().toLowerCase():'',s=typeof row.seller==='string'?row.seller:'';
    v.sellerType=/^private|^owner/.test(st)||/\((?:private|owner)[^)]*\)\s*$|private seller|for sale by owner/i.test(s)?'private':/^dealer/.test(st)||/\(dealer[^)]*\)\s*$/i.test(s)?'dealer':null;
    v.features={heatedSeats:typeof row.heated_seats==='boolean'?row.heated_seats:null,carPlay:typeof row.carplay==='boolean'?row.carplay:null};}

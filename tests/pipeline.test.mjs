@@ -112,7 +112,10 @@ test('buyer preferences rank but never filter: AWD, preferred makes, private sel
  assert(one({heated_seats:true,carplay:true}).score>plain.score);assert.deepEqual(one({heated_seats:true,carplay:false}).features,{heatedSeats:true,carPlay:false});
  // A private seller has no dealer fees to confirm, so the fee check falls away.
  const priv=one({seller:'Owner in Mesa (private seller)'});assert.equal(priv.sellerType,'private');assert.equal(priv.tier,'verified');assert(priv.score>plain.score);
- assert.equal(one({seller_type:'private'}).sellerType,'private');assert.equal(one({seller:'Kia of Cerritos (dealer)'}).sellerType,'dealer');
+ assert.equal(one({seller_type:'private'}).sellerType,'private');
+ // Muse records private cars with dealer_fees 0. A clean title on the seller's word alone still blocks the verified tier.
+ assert.equal(one({seller_type:'private',dealer_fees:0}).tier,'verified');
+ const claim=one({seller_type:'private',dealer_fees:0,history_basis:'seller_claim'});assert.equal(claim.title,'Seller claims clean');assert.deepEqual(claim.openChecks,['Clean title is only a seller claim']);assert.equal(one({seller:'Kia of Cerritos (dealer)'}).sellerType,'dealer');
 });
 test('cars removed earlier for a restored or branded title return as title-problem leads; buybacks stay removed',()=>{
  const base={...row,model:'Toyota Corolla Hybrid',trim:'LE',year:2025,mileage:9000,price:22000,verified_active:true,history:'',accident_history:'0 accidents reported',fees_included:true};
