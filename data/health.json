@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T14:08:02.716Z",
+  "generatedAt": "2026-12-22T14:29:42.354Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T14:08:02.716Z",
+      "lastAttemptAt": "2026-12-22T14:29:42.354Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T14:08:02.716Z",
-      "reportDate": "2026-12-21",
+      "lastSuccessAt": "2026-12-22T14:29:42.354Z",
+      "reportDate": "2026-12-22",
       "error": null,
-      "imported": 563,
+      "imported": 591,
       "feedUrl": "https://tmp85.github.io/hybrid-suv-search/listings.json",
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
-        "originSha256": "8bb6abc9c84e349f707cd836fe4d2a8689f6c91b29120e633bd6216755458606",
+        "originSha256": "be40a18ce687ac047526858c7087e84ad441ed55d3f2077fc8fdaff6c5cfa8fe",
         "pagesSha256": "8bb6abc9c84e349f707cd836fe4d2a8689f6c91b29120e633bd6216755458606",
-        "pagesMatchesOrigin": true,
-        "sourceRecordCount": 1472,
+        "pagesMatchesOrigin": false,
+        "sourceRecordCount": 1532,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
       },
@@ -27,15 +27,143 @@
         {
           "id": "car-4555914633fbab61",
           "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-f86607e3ef2a117c",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-37e85697972bb823",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-7ddefaafedcf0f8b",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-c66b239e470e06a8",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-38bfe6f8f205b243",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-2eb2a20c79cb6da5",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-799ee94a5230e5eb",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-826c115b8362777b",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-511ff6f37e55b107",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-cbd8336bbdae750e",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-6a06cb6583d55e08",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-cfe64fb07709dbef",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-88f10c8690683efb",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-e74bcf48102b3d73",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-a0df6ba4c486cfb7",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-7a08629125bae4f7",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-2bcd0228d13a6fb1",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-972ff3a52777ebbc",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-fc4b95d4e40e24bc",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-f58c1fe9fcdf5993",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-70e722c7a9649154",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-10490043dbf852c8",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-de9023c6959effea",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-a6e7de0f15ade146",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-1c4a1a8864e372a0",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-5895a13c1bb8614b",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-6e0ab915dd6ff868",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-d9ac265789d7774f",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-bdb2ec89d5b3ead4",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-74dbce08a5bf7353",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-a55b91f39a9e05ef",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "car-e3d704e00011b7dc",
+          "reason": "Invalid Muse vehicle fields"
         }
       ]
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T14:08:02.716Z",
+      "lastSuccessAt": "2026-12-22T14:29:42.354Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T14:08:02.716Z",
+      "lastAttemptAt": "2026-12-22T14:29:42.354Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -43,7 +171,7 @@
         "originSha256": "9ceb521e7097644051638a9d1956e3d990eb645b65a2152f6937aa112cc497e6",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "28e10d3dfd739e12280c80b4bdb99cb3eb2028ef"
+        "triggerRevision": "e238a57f4ece1d4b7f77ad7aeefbddde46fd11dc"
       },
       "lastExportAt": "2026-12-22T14:05:40Z",
       "imported": 20,
@@ -60,37 +188,37 @@
     }
   },
   "counts": {
-    "imported": 809,
-    "active": 517,
-    "stale": 247,
-    "archived": 45,
-    "verified": 30,
-    "awaitingVerification": 487,
+    "imported": 860,
+    "active": 537,
+    "stale": 273,
+    "archived": 50,
+    "verified": 47,
+    "awaitingVerification": 490,
     "outsideCriteria": 260,
-    "qualifyingActive": 506
+    "qualifyingActive": 526
   },
   "photos": {
-    "checkedAt": "2026-12-22T14:08:02.716Z",
+    "checkedAt": "2026-12-22T14:29:42.354Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 764,
-    "archivedSkipped": 45,
-    "skippedExistingPhotos": 36,
-    "skippedRecentAttempt": 528,
-    "eligible": 200,
-    "deferred": 155,
-    "withPhotos": 53,
-    "withoutPhotos": 711,
+    "retained": 810,
+    "archivedSkipped": 50,
+    "skippedExistingPhotos": 46,
+    "skippedRecentAttempt": 573,
+    "eligible": 191,
+    "deferred": 146,
+    "withPhotos": 63,
+    "withoutPhotos": 747,
     "outcomes": {
       "collected": 0,
-      "no_source": 44,
-      "no_photos": 0,
-      "inaccessible": 1
+      "no_source": 38,
+      "no_photos": 2,
+      "inaccessible": 5
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 33
+    "elapsedMs": 214
   },
   "alerts": []
 }
