@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-22T17:22:31.102790Z",
+  "generated_at": "2026-12-22T17:27:42.697746Z",
   "search_date": "2026-12-22",
   "source": "Hybrid SUV Search daily research",
   "counts": {
@@ -703,7 +703,7 @@
       "status": "active",
       "title_history": "Clean title",
       "accident_history": null,
-      "history_basis": "unknown",
+      "history_basis": "seller_claim",
       "maintenance_history": null,
       "price_history": [
         {
@@ -2373,7 +2373,7 @@
       "status": "active",
       "title_history": "Clean title",
       "accident_history": null,
-      "history_basis": "unknown",
+      "history_basis": "seller_claim",
       "maintenance_history": null,
       "price_history": [
         {
@@ -3800,7 +3800,7 @@
       "status": "active",
       "title_history": "Clean title",
       "accident_history": "Accident reported",
-      "history_basis": "unknown",
+      "history_basis": "seller_claim",
       "maintenance_history": null,
       "price_history": [
         {
@@ -3846,7 +3846,7 @@
       "status": "active",
       "title_history": "Clean title",
       "accident_history": null,
-      "history_basis": "unknown",
+      "history_basis": "seller_claim",
       "maintenance_history": null,
       "price_history": [
         {
@@ -71840,7 +71840,7 @@
       "status": "stale",
       "title_history": null,
       "accident_history": "No accidents reported",
-      "history_basis": "verified",
+      "history_basis": "mixed",
       "maintenance_history": null,
       "price_history": [
         {
@@ -79716,7 +79716,7 @@
       "status": "stale",
       "title_history": "Clean title",
       "accident_history": null,
-      "history_basis": "unknown",
+      "history_basis": "seller_claim",
       "maintenance_history": null,
       "price_history": [
         {
