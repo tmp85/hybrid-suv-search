@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T03:54:09.740Z",
+  "generatedAt": "2026-12-22T04:12:09.593Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T03:54:09.740Z",
-      "status": "warning",
-      "lastSuccessAt": "2026-12-22T03:54:09.740Z",
+      "lastAttemptAt": "2026-12-22T04:12:09.593Z",
+      "status": "connected",
+      "lastSuccessAt": "2026-12-22T04:12:09.593Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 62,
@@ -23,10 +23,10 @@
     },
     "independent": {
       "status": "warning",
-      "lastSuccessAt": "2026-12-22T03:54:09.740Z",
+      "lastSuccessAt": "2026-12-22T04:12:09.593Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-12-22T03:54:09.740Z",
+      "lastAttemptAt": "2026-12-22T04:12:09.593Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -34,7 +34,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "90cd4e90f291541ff9724541ff9227df2c23d247"
+        "triggerRevision": "51b0cef10ea4e6af133275124eb5db4a5622beef"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -57,34 +57,33 @@
     "archived": 29,
     "verified": 1,
     "awaitingVerification": 11,
-    "outsideCriteria": 257,
+    "outsideCriteria": 258,
     "qualifyingActive": 1
   },
   "photos": {
-    "checkedAt": "2026-12-22T03:54:09.740Z",
+    "checkedAt": "2026-12-22T04:12:09.593Z",
     "attempted": 45,
-    "collected": 1,
+    "collected": 0,
     "retained": 240,
     "archivedSkipped": 29,
-    "skippedExistingPhotos": 4,
-    "skippedRecentAttempt": 89,
-    "eligible": 147,
-    "deferred": 102,
+    "skippedExistingPhotos": 5,
+    "skippedRecentAttempt": 133,
+    "eligible": 102,
+    "deferred": 57,
     "withPhotos": 22,
     "withoutPhotos": 218,
     "outcomes": {
-      "collected": 1,
-      "no_source": 28,
-      "no_photos": 5,
-      "inaccessible": 11
+      "collected": 0,
+      "no_source": 37,
+      "no_photos": 1,
+      "inaccessible": 7
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 1988
+    "elapsedMs": 845
   },
   "alerts": [
-    "Muse inventory dropped by more than 35%; missing records retained as stale.",
     "Independent research feed is more than 48 hours old."
   ]
 }
