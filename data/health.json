@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T04:18:07.769Z",
+  "generatedAt": "2026-12-22T04:19:01.675Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T04:18:07.769Z",
+      "lastAttemptAt": "2026-12-22T04:19:01.675Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T04:18:07.769Z",
+      "lastSuccessAt": "2026-12-22T04:19:01.675Z",
       "reportDate": "2026-12-21",
       "error": null,
       "imported": 563,
@@ -12,7 +12,7 @@
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
-        "originSha256": "ac98c4173bfd798d7bfd4d2357260f1b5aa8ae67cc8a23e327faed7d98565c23",
+        "originSha256": "e9057a719bd104b33d6ac7644684b87dcc643eb436747fa60614e1af8157099b",
         "pagesSha256": "7b815b862d1d8f1fdcc1a9a0610abb45ef47d6b34a66925d279edca56594f91e",
         "pagesMatchesOrigin": false,
         "sourceRecordCount": 1472,
@@ -32,10 +32,10 @@
     },
     "independent": {
       "status": "warning",
-      "lastSuccessAt": "2026-12-22T04:18:07.769Z",
+      "lastSuccessAt": "2026-12-22T04:19:01.675Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-12-22T04:18:07.769Z",
+      "lastAttemptAt": "2026-12-22T04:19:01.675Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -43,7 +43,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "25f32128d7f4db9225276674abadffa071e56e0b"
+        "triggerRevision": "d465d2eb5289c5c509052145ff29c546c606a003"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -70,15 +70,15 @@
     "qualifyingActive": 502
   },
   "photos": {
-    "checkedAt": "2026-12-22T04:18:07.769Z",
+    "checkedAt": "2026-12-22T04:19:01.675Z",
     "attempted": 45,
     "collected": 0,
     "retained": 741,
     "archivedSkipped": 29,
     "skippedExistingPhotos": 5,
-    "skippedRecentAttempt": 178,
-    "eligible": 558,
-    "deferred": 513,
+    "skippedRecentAttempt": 223,
+    "eligible": 513,
+    "deferred": 468,
     "withPhotos": 22,
     "withoutPhotos": 719,
     "outcomes": {
@@ -90,7 +90,7 @@
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 17
+    "elapsedMs": 15
   },
   "alerts": [
     "Independent research feed is more than 48 hours old."
