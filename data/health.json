@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:28:06.678Z",
+  "generatedAt": "2026-12-22T17:28:40.466Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T17:28:06.678Z",
+      "lastAttemptAt": "2026-12-22T17:28:40.466Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:28:06.678Z",
+      "lastSuccessAt": "2026-12-22T17:28:40.466Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1120,
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:28:06.678Z",
+      "lastSuccessAt": "2026-12-22T17:28:40.466Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T17:28:06.678Z",
+      "lastAttemptAt": "2026-12-22T17:28:40.466Z",
       "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "c7acfc001c813409631b72ebf088926063776502"
+        "triggerRevision": "8ed965f500ccd559d85f7e94fb3ef0d2e091f9da"
       },
       "lastExportAt": "2026-12-22T17:02:39.169Z",
       "imported": 3,
@@ -198,27 +198,27 @@
     "qualifyingActive": 1018
   },
   "photos": {
-    "checkedAt": "2026-12-22T17:28:06.678Z",
-    "attempted": 3,
+    "checkedAt": "2026-12-22T17:28:40.466Z",
+    "attempted": 0,
     "collected": 0,
     "retained": 1758,
     "archivedSkipped": 31,
     "skippedExistingPhotos": 909,
-    "skippedRecentAttempt": 846,
-    "eligible": 3,
+    "skippedRecentAttempt": 849,
+    "eligible": 0,
     "deferred": 0,
     "withPhotos": 925,
     "withoutPhotos": 833,
     "outcomes": {
       "collected": 0,
       "no_source": 0,
-      "no_photos": 3,
+      "no_photos": 0,
       "inaccessible": 0
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 945
+    "elapsedMs": 21
   },
   "alerts": []
 }
