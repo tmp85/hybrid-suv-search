@@ -31,12 +31,37 @@ test('newer positive source evidence supersedes old failed check, never the reve
  const newer=buildInventory({previous:first,muse:feed([next],'2026-11-01'),now:'2026-11-01T18:00:00Z'});
  assert.equal(newer.vehicles[0].listingState,'verified_active');assert.equal(newer.vehicles[0].verification,undefined);assert.equal(newer.vehicles[0].verificationHistory[0].result,'inaccessible');
 });
-test('buyer criteria: compact hybrid SUVs, Civics and Corollas from 2022, under 40k miles and $40k',()=>{
- const q=o=>rankVehicles([{...dataset().vehicles[0],type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',...o}],now)[0].eligibility.qualifies;
- for(const name of ['Honda CR-V Hybrid','Toyota RAV4 Hybrid','Honda Civic Hybrid','Toyota Corolla Hybrid','Toyota Corolla Cross Hybrid','Hyundai Tucson Hybrid','Lexus NX 350h'])assert.equal(q({name}),true,name);
- for(const name of ['Kia Sorento Hybrid','Toyota Highlander Hybrid','Lexus RX 350h'])assert.equal(q({name}),false,name);
+test('buyer criteria: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids, 2022-2026, strictly under 40k miles and $40k',()=>{
+ const q=o=>rankVehicles([{...dataset().vehicles[0],type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',trim:'',...o}],now)[0];
+ const groups={'Honda CR-V Hybrid':'suv','Toyota RAV4 Hybrid':'suv','Toyota Corolla Cross Hybrid':'suv','Hyundai Tucson Hybrid':'suv','Lexus NX 350h':'suv','Mitsubishi Outlander PHEV':'suv','Honda Civic Hybrid':'civic','Toyota Corolla Hybrid':'corolla'};
+ for(const [name,group] of Object.entries(groups)){const v=q({name});assert.equal(v.eligibility.qualifies,true,name);assert.equal(v.group,group,name);}
+ assert.equal(q({name:'Honda Civic',trim:'Sport Hybrid'}).group,'civic');
+ for(const name of ['Kia Sorento Hybrid','Toyota Highlander Hybrid','Lexus RX 350h','Toyota Venza','Hyundai Santa Fe Hybrid','Honda Civic','Toyota Corolla','Honda Accord Hybrid'])assert.equal(q({name}).eligibility.qualifies,false,name);
  const name='Honda CR-V Hybrid';
- for(const o of [{year:2021},{mileage:40000},{price:40000},{state:'TX'},{type:'Gasoline'},{mileage:null}])assert.equal(q({name,...o}),false,JSON.stringify(o));
+ for(const o of [{year:2022},{year:2026},{price:39999.99},{mileage:39999},{price:19800},{type:'PHEV'}])assert.equal(q({name,...o}).eligibility.qualifies,true,JSON.stringify(o));
+ for(const o of [{year:2021},{year:2027},{mileage:40000},{price:40000},{state:'UT'},{type:'Gasoline'},{mileage:null},{price:null}])assert.equal(q({name,...o}).eligibility.qualifies,false,JSON.stringify(o));
+});
+test('only a recently opened listing with a clean-title report and resolved fees can be the daily pick',()=>{
+ const base={...dataset().vehicles[0],name:'Honda CR-V Hybrid',type:'HEV',year:2024,mileage:20000,price:32000,state:'AZ',listingState:'verified_active',lastVerified:now.slice(0,10),checked:now.slice(0,10),title:'Reported clean',fees:390,accidents:'None reported'};
+ const t=o=>rankVehicles([{...base,...o}],now)[0];
+ assert.equal(t({}).tier,'verified');assert.deepEqual(t({}).openChecks,[]);
+ assert.equal(t({fees:null,feesIncluded:true}).tier,'verified');
+ assert.equal(t({fees:null}).tier,'check');assert(t({fees:null}).openChecks.includes('Dealer fees not confirmed'));
+ assert.equal(t({title:'Unknown'}).tier,'check');assert.equal(t({title:'Seller claims clean'}).tier,'check');
+ assert.equal(t({accidents:'1 accident reported'}).tier,'check');
+ assert.equal(t({listingState:'awaiting_verification'}).tier,'check');
+ assert.equal(t({lastVerified:'2026-01-01',checked:'2026-01-01'}).tier,'old');
+ assert.equal(t({name:'Kia Sorento Hybrid'}).tier,null);assert.equal(t({price:40000}).tier,null);
+});
+test('Muse fee and title fields feed the verified tier',()=>{
+ const base={...row,model:'Honda CR-V Hybrid',year:2024,mileage:20000,price:32000,history:'',title_history:'Clean title',accident_history:'0 accidents reported'};
+ const one=o=>rankVehicles(normalizeMuse(feed([{...base,...o}])),now)[0];
+ assert.equal(one({}).title,'Reported clean');assert.equal(one({}).accidents,'None reported');
+ assert(one({}).openChecks.includes('Dealer fees not confirmed'));
+ assert.equal(one({dealer_fees:499}).fees,499);assert.equal(one({dealer_fees:499}).tier,'verified');
+ assert.equal(one({fees_included:true}).tier,'verified');
+ assert.equal(one({concerns:'Good Deal; price includes fees'}).tier,'verified');
+ assert.equal(one({dealer_fees:499,title_history:null}).tier,'check');
 });
 test('an incomplete Muse row is skipped and counted without losing the feed',()=>{
  const rows=[1,2,3,4,5].map(i=>({...row,vin:'KNDRH4LG7P519380'+i,url:'https://www.cargurus.com/details/46085186'+i}));

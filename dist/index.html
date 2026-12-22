@@ -1,17 +1,19 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#163e37"><title>hybrid search</title><meta name="description" content="A thoughtful workspace for a better used hybrid SUV search. Compare listings, understand the evidence, and find the gaps."><link rel="stylesheet" href="styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#163e37"><title>hybrid search</title><meta name="description" content="A shortlist of used hybrid compact SUVs, Civics and Corollas. Compare listings, understand the evidence, and find the gaps."><link rel="stylesheet" href="styles.css"></head>
 <body>
 <a class="skip" href="#main">Skip to results</a>
 <aside class="sidebar">
  <div class="workspace"><span class="live-dot"></span> A friend’s next chapter <span>↗</span></div>
  <div class="nav-label">WORKSPACE</div>
  <nav id="navigation" aria-label="Main navigation">
-  <button data-view="shortlist" class="active"><span data-icon="spark"></span> Shortlist <b id="navShortlist">2</b></button>
-  <button data-view="all"><span data-icon="grid"></span> All discoveries <b id="navAll">9</b></button>
-  <button data-view="compare"><span data-icon="compare"></span> Compare</button>
-  <button data-view="coverage"><span data-icon="map"></span> Search coverage</button>
-  <button data-view="history"><span data-icon="clock"></span> Research history</button>
+  <button data-view="shortlist" class="active"><span data-icon="spark"></span> Shortlist <b id="navShortlist">0</b></button>
+  <button data-view="saved"><span data-icon="heart"></span> Saved <b id="navSaved">0</b></button>
+  <button data-view="hidden"><span data-icon="eyeoff"></span> Hidden <b id="navHidden">0</b></button>
+  <button data-view="compare"><span data-icon="compare"></span> Compare <b id="navCompare">0</b></button>
+  <button data-view="all"><span data-icon="grid"></span> All discoveries <b id="navAll">0</b></button>
+  <button data-view="coverage" class="nav-more"><span data-icon="map"></span> Search coverage</button>
+  <button data-view="history" class="nav-more"><span data-icon="clock"></span> Research history</button>
  </nav>
  <div class="sidebar-bottom"><div class="sidebar-note"><span data-icon="leaf"></span><p>Compact hybrid SUVs,<br>Civics and Corollas.</p></div><button id="criteriaSide" class="sidebar-settings"><span data-icon="sliders"></span> Search criteria</button><a href="research-handoff.md" download class="sidebar-settings"><span data-icon="file"></span> Research handoff <span>↗</span></a><div class="private-label"><span data-icon="lock"></span> Public research · private notes</div></div>
 </aside>
@@ -21,7 +23,7 @@
   <section class="hero">
    <div><h1>hybrid search</h1><p>Compact hybrid SUVs, Civics and Corollas, with the numbers and the evidence<br class="desktop"> in one place. Ready to compare.</p><div class="hero-tags"><span id="heroBudget">Under $40,000</span><span>2022–2026 hybrids</span><span>Under 40,000 miles</span><span id="heroStates">5 western states</span></div></div>
   </section>
-  <section class="metrics" aria-label="Research summary">
+  <section class="metrics" id="metricsSection" aria-label="Research summary">
    <div><span class="metric-icon green" data-icon="spark"></span><div><strong id="metricShortlist">2</strong><span>retained candidates</span></div></div>
    <div><span class="metric-icon tan" data-icon="grid"></span><div><strong id="metricAll">9</strong><span>discoveries tracked</span></div></div>
    <div><span class="metric-icon blue" data-icon="compare"></span><div><strong id="metricHermes">—</strong><span>manual observations</span></div></div>
@@ -29,7 +31,8 @@
   </section>
   <section id="dataHealth" class="data-health" aria-label="Data health" aria-live="polite"></section>
   <div class="evidence-banner"><span data-icon="info"></span><p><strong>A listing is a lead, not a confirmation.</strong> Prices and history are published evidence. Physical condition, full title records and actual availability still need checking.</p><button id="evidenceHelp">How to read this <span>↗</span></button></div>
-  <section id="resultsSection">
+  <section id="homeSection" aria-live="polite"></section>
+  <section id="resultsSection" hidden>
    <div class="section-heading"><div><div class="eyebrow small" id="sectionEyebrow">QUALITY OVER QUANTITY</div><h2 id="sectionTitle">The shortlist <span id="resultCount">2</span></h2><p id="sectionSubtitle">The strongest leads from the latest research. No filler.</p></div><div class="view-controls"><button id="cardsButton" class="icon-button active" aria-label="Card view" title="Card view" data-icon="grid"></button><button id="tableButton" class="icon-button" aria-label="Table view" title="Table view" data-icon="list"></button></div></div>
    <div class="filter-toolbar"><label class="search-field"><span data-icon="search"></span><input id="searchInput" placeholder="Search model, city, or VIN…" aria-label="Search model, city, or VIN"></label><button id="criteriaButton" class="button light filter-button"><span data-icon="sliders"></span><span id="filterSummary">Adjust criteria</span></button><label class="source-filter">Source<select id="sourceFilter" aria-label="Marketplace source"><option value="all">All sources</option></select></label><label class="sort-label"><span>Sort by</span><select id="sortSelect" aria-label="Sort results"><option value="recommended">Best overall evidence</option><option value="price">Lowest price</option><option value="mileage">Lowest mileage</option><option value="year">Newest year</option></select></label></div>
    <div class="state-strip"><span>SEARCH AREA</span><div id="stateFilters"></div><label class="unknown-location"><input id="includeUnknown" type="checkbox" checked> Include unknown location</label><button id="resetFilters">Reset filters</button></div>

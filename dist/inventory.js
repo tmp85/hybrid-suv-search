@@ -18,12 +18,46 @@ const identity=(url,vin)=>{
   return id?host+':'+id:value;
  }catch{return '';}
 };
-// Buyer criteria confirmed December 21, 2026: compact hybrid SUVs plus Civic and Corolla hybrids.
+// Buyer criteria confirmed December 21, 2026: hybrid compact SUVs, Civic Hybrids and Corolla Hybrids.
 export const BUYER=Object.freeze({minYear:2022,maxYear:2026,maxPrice:40000,maxMiles:40000,states:['AZ','CA','NV','OR','WA']});
-const compactModel=/(?:RAV4|CR-?V\b|Tucson|Sportage|Escape|Corolla|Civic|Crosstrek|Forester|CX-?50|Niro|Venza|Outlander|Corsair|Tonale|Hornet|\bUX\b|\bNX\b|\bUX ?\d|\bNX ?\d)/i;
-export const relevantModel=v=>compactModel.test([v.make,v.model||v.name].join(' '))&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear;
+// One named list decides scope. Order matters: Corolla Cross is an SUV, not a Corolla.
+// Midsize models (Venza, Sorento, Santa Fe, Highlander, RX and similar) are deliberately absent.
+const GROUPS=[
+ ['suv',/\bCorolla Cross\b/i],
+ ['civic',/\bCivic\b/i],
+ ['corolla',/\bCorolla\b/i],
+ ['suv',/\b(?:RAV4|CR-?V|Tucson|Sportage|Escape|Crosstrek|Forester|CX-?50|Niro|Kona|Outlander|Corsair|Tonale|Hornet|Countryman)\b|\bLexus (?:UX|NX)\b|\b(?:UX|NX) ?\d{3}/i]
+];
+export const GROUP_LABELS=Object.freeze({suv:'SUV',civic:'Civic',corolla:'Corolla'});
+export function modelGroup(v){
+ const name=[v.make,v.model||v.name,v.trim].filter(Boolean).join(' ');
+ const hit=GROUPS.find(([,re])=>re.test([v.make,v.model||v.name].filter(Boolean).join(' ')));
+ if(!hit)return null;
+ // Civics and Corollas are mostly gasoline cars: the listing itself must say hybrid.
+ if(hit[0]!=='suv'&&!/hybrid/i.test(name))return null;
+ return hit[0];
+}
+export const relevantModel=v=>modelGroup(v)!==null&&Number.isInteger(v.year)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear;
 export function qualifies(v){
- return ['HEV','PHEV'].includes(v.type)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear&&v.price>0&&v.price<BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state)&&compactModel.test(v.name||'');
+ return ['HEV','PHEV'].includes(v.type)&&modelGroup(v)!==null&&Number.isInteger(v.year)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear
+  &&Number.isFinite(v.price)&&v.price>0&&v.price<BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage>=0&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state);
+}
+export const feesResolved=v=>Number.isFinite(v.fees)||v.feesIncluded===true;
+// What still has to be confirmed before a lead counts as a verified match. Empty means verified.
+export function openChecks(v,now=new Date().toISOString()){
+ const out=[],state=listingState(v,now);
+ if(state==='awaiting_verification')out.push((v.sources||[]).some(s=>directListingUrl(s.url,v.vin))?'Listing not opened individually':'No link to the specific car');
+ if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
+ if(!feesResolved(v))out.push('Dealer fees not confirmed');
+ if(/^[1-9]\d* accident/i.test(v.accidents||''))out.push('Accident reported');
+ return out;
+}
+// verified: may be the daily pick. check: in range, something to confirm. old: not rechecked in over a week.
+export function matchTier(v,now=new Date().toISOString()){
+ if(!qualifies(v)||isArchived(v,now))return null;
+ const state=listingState(v,now);
+ if(state==='stale')return 'old';
+ return state==='verified_active'&&!openChecks(v,now).length?'verified':'check';
 }
 export function listingState(v,now=new Date().toISOString()){
  if(['excluded','confirmed_unavailable'].includes(v.listingState)&&v.evidence?.reason)return v.listingState;
@@ -54,6 +88,7 @@ export function rankVehicles(vehicles,now=new Date().toISOString()){
   const historyRows=(v.priceHistory||[]).filter(o=>o.url&&o.date&&Number.isFinite(o.price)).sort((a,b)=>dateValue(a.date)-dateValue(b.date));
   const last=historyRows.at(-1),prior=last&&historyRows.slice(0,-1).reverse().find(o=>identity(o.url,v.vin)===identity(last.url,v.vin)&&o.basis===last.basis&&dateValue(o.date)<dateValue(last.date));
   if(prior&&last.price<prior.price)v.priceDrop=prior.price-last.price;
+  v.group=modelGroup(v);v.tier=matchTier(v,now);v.openChecks=v.tier?openChecks(v,now):[];
   v.listingState=state;v.status=isArchived(v,now)?'removed':state==='verified_active'&&qualifies(v)?'shortlist':'watchlist';
   v.eligibility={qualifies:qualifies(v),reason:qualifies(v)?'Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review.':'Outside the buyer criteria for hybrid type, model, year, mileage, price or location criteria; preserved for audit.'};
   return v;
@@ -81,7 +116,10 @@ export function normalizeMuse(feed){
  const parsed=parseMuseJson(feed);
  return parsed.vehicles.map((v,i)=>{
   const row=feed.listings[i],reported=explicitState(row),date=row.verification_date||feed.search_date;
-  const history=String(row.history||'');
+  const history=[row.history,row.title_history,row.accident_history].filter(x=>typeof x==='string'&&x.trim()).join(' · ');
+  if(row.fees_included===true||/price includes (?:all |dealer |mandatory )?fees|fees? included in (?:the )?price/i.test([row.history,row.concerns].join(' ')))v.feesIncluded=true;
+  // Optional explicit fee fields: price is the total including mandatory dealer fees; dealer_fees is that fee portion.
+  if(Number.isFinite(row.dealer_fees)&&row.dealer_fees>=0&&row.dealer_fees<100000){v.fees=row.dealer_fees;v.feeNote='Muse: price includes '+row.dealer_fees+' in mandatory dealer fees.';}
   const id=row.vin||row.listing_id||listingIdentity(row.url);
   if(!id)throw Error('Muse row needs a VIN or vehicle-specific listing identifier');
   v.id=row.vin||'muse-'+stableHash(id);v.vin=row.vin||null;
