@@ -55,7 +55,8 @@ function toast(message){$('#toast').textContent=message;$('#toast').hidden=false
 const pill=(text,color='green')=>'<span class="pill '+color+'">'+e(text)+'</span>';
 const decision=v=>state.decisions[vehicleKey(v)]||v.status;
 const vehicleTitle=v=>[v.year,v.name,v.trim].filter(Boolean).join(' ');
-const dateLabel=d=>d?new Date(d.slice(0,10)+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'Unknown date';
+// Dates are shown in Arizona time; timestamps arrive in UTC and would otherwise read a day ahead in the evening.
+const dateLabel=d=>{if(!d)return 'Unknown date';const s=String(d),t=/T.*(?:Z|[+-]\d{2}:?\d{2})$/.test(s)?new Date(s):new Date(s.slice(0,10)+'T12:00:00-07:00');return Number.isNaN(t.getTime())?'Unknown date':t.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'America/Phoenix'});};
 const sourceLink=(s,cls='')=>safeUrl(s.url)?'<a class="'+cls+'" href="'+e(safeUrl(s.url))+'" target="_blank" rel="noopener noreferrer">'+e(s.label)+' <span>↗</span></a>':'';
 const sourceTags=v=>'<div class="source-tags">'+marketplaces(v).map(label=>pill(label,'blue')).join('')+(v.discoveryAgents||[v.origin||'ChatGPT historical']).map(a=>pill(a,'gray')).join('')+'</div>';
 const statusLabels={verified_active:'Verified active',awaiting_verification:'New · awaiting verification',stale:'Stale · requires recheck',confirmed_unavailable:'Confirmed unavailable',excluded:'Excluded · history / criteria'};
@@ -67,7 +68,7 @@ function photoEmpty(hidden=false){
 }
 function photoCover(v){
  const photos=photosFor(v),key=e(vehicleKey(v));
- return '<div class="photo-cover listing-photo-frame">'+photoEmpty(!!photos)+(photos?'<button class="photo-open" data-detail="'+key+'" aria-label="View '+e(vehicleTitle(v))+' listing photos"><img class="listing-photo" src="'+e(photos.items[0])+'" alt="'+e(vehicleTitle(v))+' — photo from its listing" loading="lazy" decoding="async" width="1200" height="800" referrerpolicy="no-referrer"></button><span class="photo-credit">'+(photos.verified?'LISTING PHOTO':'AGENT-SUPPLIED PHOTO')+' · '+photos.items.length+' PHOTO'+(photos.items.length===1?'':'S')+' ↗</span>':'')+'</div>';
+ return '<div class="photo-cover listing-photo-frame">'+photoEmpty(!!photos)+(photos?'<button class="photo-open" data-detail="'+key+'" aria-label="View '+e(vehicleTitle(v))+' listing photos"><img class="listing-photo" src="'+e(photos.items[0])+'" alt="'+e(vehicleTitle(v))+' — photo from its listing" loading="lazy" decoding="async" width="1200" height="800" referrerpolicy="no-referrer"></button><span class="photo-credit">'+(photos.verified||/^Photo recorded by/.test(photos.sourceLabel)?'LISTING PHOTO':'AGENT-SUPPLIED PHOTO')+' · '+photos.items.length+' PHOTO'+(photos.items.length===1?'':'S')+' ↗</span>':'')+'</div>';
 }
 function photoGallery(v){
  const photos=photosFor(v);if(!photos)return '<section class="detail-block"><div class="cb-detail-art"><div class="cb-art">'+illustration(v)+'</div></div><p class="form-hint">No photo has been recorded from this listing yet. Open the listing to see the car.</p></section>';
@@ -143,8 +144,10 @@ function pickReason(v,pool){
  const others=pool.filter(x=>x!==v),facts=[],awd=x=>/AWD|4WD/i.test(x.drive||'');
  if(!others.length)facts.push('The only fully verified match right now');
  else{
-  if(others.every(x=>v.price<x.price))facts.push('Lowest price of the '+pool.length+' verified matches');
-  if(others.every(x=>v.mileage<x.mileage))facts.push('Fewest miles of the '+pool.length+' verified matches');
+  const cheapest=others.every(x=>v.price<x.price),fewest=others.every(x=>v.mileage<x.mileage);
+  if(cheapest&&fewest)facts.push('Lowest price and fewest miles of the '+pool.length+' verified matches');
+  else if(cheapest)facts.push('Lowest price of the '+pool.length+' verified matches');
+  else if(fewest)facts.push('Fewest miles of the '+pool.length+' verified matches');
   if(awd(v)&&!others.some(awd))facts.push('The only all-wheel-drive option among them');
   if(others.every(x=>v.year>x.year))facts.push('Newest model year of the group');
   if(!facts.length)facts.push('Best overall balance of price, miles, age and reported history');
