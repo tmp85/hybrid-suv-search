@@ -1,0 +1,70 @@
+# Muse → Next Mile: Facebook Marketplace search handoff
+
+Search Facebook Marketplace for a friend's used midsize hybrid SUV. Use the buyer's authorized Facebook access. Read listings; do not message sellers, book travel, make offers, place deposits or commitments. Do not collect unrelated profile information.
+
+## Buyer brief
+
+- $20,000–$30,000 purchase price before tax, registration and travel. Identify mandatory dealer fees, add-ons and any financing/trade-in/down-payment/rebate conditions.
+- Genuine HEV or PHEV; no mild hybrids, EVs, gasoline-only versions, compact SUVs or minivans.
+- Midsize SUV, two or three rows. California, Oregon, Washington, Nevada and Arizona.
+- Clean title; exclude salvage, rebuilt, flood-damaged and manufacturer buyback vehicles.
+- Prefer under 100,000 miles, documented maintenance, fewer owners and no accidents. AWD is a bonus.
+- Prioritize reliability, condition, remaining useful life and value. No brand restriction.
+- This is for Todd's friend. Do not apply Todd's own vehicle preferences, assume Prescott, or calculate travel without the buyer's departure airport and destination.
+
+## Search and evidence
+
+Inspect individual ads and preserve direct Facebook Marketplace item URLs, not search-result or share links. Include private sellers and dealerships. Search all five states; report any state, region, model or page you could not check.
+
+Use the VIN when it is visible. Otherwise use null and retain the direct item URL; never invent a VIN. Match repeated listings by VIN or exact item ID. Without a VIN, cross-site duplicates remain uncertain.
+
+For every field, separate what is shown in the ad, what the seller claims, what an actual history report establishes, and what is unknown. A seller's “clean title” or “no accidents” claim is not independent history verification. Listing visibility does not establish unsold status. Do not classify a monthly payment or down payment as the vehicle's price.
+
+Record the actual date/time checked with timezone. Keep the seller's publication date separate. Do not call a vehicle new or claim a price reduction without supporting earlier observations.
+
+Exclude clearly disqualifying branded titles or wrong powertrains. Keep promising vehicles with unknown title/history evidence in a verification queue, not a verified shortlist.
+
+## Return a JSON file for Next Mile
+
+Return valid JSON only in the data file, with this structure:
+
+```json
+{
+  "vehicles": [
+    {
+      "vin": null,
+      "url": "https://www.facebook.com/marketplace/item/REPLACE_WITH_ACTUAL_NUMERIC_ITEM_ID/",
+      "name": "Toyota Venza",
+      "trim": "LE",
+      "year": 2022,
+      "price": null,
+      "mileage": null,
+      "city": null,
+      "state": "CA",
+      "drivetrain": null,
+      "hybridType": "HEV",
+      "rows": 2,
+      "fees": null,
+      "checkedAt": null,
+      "listedAt": null,
+      "sellerType": null,
+      "priceBasis": "Describe advertised purchase price, mandatory fees and all conditions. Unknown if not shown.",
+      "titleHistory": "Identify seller claims versus report evidence, with source and date.",
+      "availability": "Describe what was observed and whether availability remains unconfirmed.",
+      "notes": "Maintenance evidence, accidents/fleet/rental claims, reliability concerns, missing VIN and other unknowns."
+    }
+  ]
+}
+```
+
+The example is a schema, not a real listing. Replace every field with observed data; use null for unknown values. State must be CA, OR, WA, NV or AZ. hybridType must be HEV, PHEV or null; do not guess.
+
+New listings require name and state. A valid VIN or a real direct numeric Facebook item URL is required. Import up to 200 listings per batch. Include all suitable discoveries and unresolved promising leads rather than only five; distinguish uncertainty in notes.
+
+## Delivery
+
+You may include an optional `imageUrl` containing a direct HTTPS image URL actually observed on that same vehicle listing. Do not use generic model photos, guess image URLs, or copy photos from another vehicle. Use null when unavailable. Next Mile labels imported photos as agent-supplied; Facebook photo links may expire and will show a missing-photo placeholder if unavailable. Include the original listing `url` and observation `checkedAt` with every supplied image.
+
+Provide the JSON file (or JSON text) to Todd. On Next Mile, choose **Import listings → Muse / Facebook Marketplace**, then paste or upload it.
+
+The current dashboard is browser-local and has no authenticated ingestion endpoint. Do not claim you have automatically updated the website. Automatic delivery would require a separate authenticated backend/endpoint and a shared storage path; none is configured by this handoff.

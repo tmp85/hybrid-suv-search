@@ -1,0 +1,24 @@
+{
+  "vehicles": [
+    {
+      "vin": "JTEAAAAH6NJ101083",
+      "name": "Toyota Venza",
+      "trim": "LE",
+      "year": 2022,
+      "price": 24484,
+      "mileage": 64180,
+      "city": "Montclair",
+      "state": "CA",
+      "drivetrain": "AWD",
+      "hybridType": "HEV",
+      "rows": 2,
+      "fees": 85,
+      "checkedAt": "2026-10-15T07:03:00-07:00",
+      "url": "https://www.iemotorsdirect.com/pre-owned-cars/detail/2022-Toyota-Venza/1588507",
+      "priceBasis": "EXAMPLE ONLY: Prior ChatGPT research price includes $85 documentation; state smog-certificate fee unknown. Replace with your independent observed quote.",
+      "titleHistory": "EXAMPLE ONLY: Use your own report evidence, dates and source links. Do not label this independent Hermes evidence.",
+      "availability": "EXAMPLE ONLY: Replace with your own observed status and check time.",
+      "notes": "This file demonstrates the format using an existing research lead. Edit it before importing. Importing it unchanged is not an independent comparison."
+    }
+  ]
+}

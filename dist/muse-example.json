@@ -1,0 +1,19 @@
+{
+  "vehicles": [
+    {
+      "vin": null,
+      "url": "https://www.facebook.com/marketplace/item/REPLACE_WITH_ACTUAL_NUMERIC_ITEM_ID/",
+      "name": "Replace with actual model",
+      "state": "CA",
+      "year": null,
+      "price": null,
+      "mileage": null,
+      "hybridType": null,
+      "checkedAt": null,
+      "priceBasis": null,
+      "titleHistory": "Replace with source-attributed evidence; unknown is not clean.",
+      "availability": "Replace with what Muse actually observed.",
+      "notes": "SCHEMA ONLY. This template intentionally cannot be imported until a real Marketplace item URL or VIN is supplied."
+    }
+  ]
+}

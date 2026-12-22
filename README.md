@@ -8,6 +8,10 @@ Workflow: [Refresh Hybrid Search inventory](https://github.com/tmp85/hybrid-suv-
 
 This is the existing static dashboard, with a persistent daily inventory pipeline. `.openai/hosting.json` preserves Site `appgprj_6ad13a6258a481918fbd0cafc457f5e0` and its `dist/` deployment directory. UI changes are published through Sites; ordinary inventory updates require no new Sites deployment or Sites credentials in GitHub Actions.
 
+## VPS hosting
+
+The complete static dashboard from Sites version 10 (source commit `5b59a316dfcdf2e348d064cac6481da8eda8c6e1`) is preserved under `dist/`. Serve `dist/` as the web root; do not serve the repository root as the dashboard, since Muse rewrites the root `index.html` with its daily research report. See [VPS deployment](VPS-DEPLOY.md). The existing Sites deployment remains available during migration.
+
 ## Data flow and schedule
 
 `scripts/ingest.mjs` reads Muse's current [`listings.json`](https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json) from the GitHub origin and compares its hash with the [GitHub Pages feed](https://tmp85.github.io/hybrid-suv-search/listings.json). It supplements missing entries from the origin's dated HTML listings table only when that table passes its date, count, and identity checks. GitHub Pages lag is recorded rather than mistaken for origin freshness.
