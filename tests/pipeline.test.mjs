@@ -63,6 +63,13 @@ test('Muse fee and title fields feed the verified tier',()=>{
  assert.equal(one({concerns:'Good Deal; price includes fees'}).tier,'verified');
  assert.equal(one({dealer_fees:499,title_history:null}).tier,'check');
 });
+test('photo links recorded by a feed are kept as supplied, with unsafe or placeholder links dropped',async()=>{
+ const {photosFor}=await import('../dist/photos.js');
+ const v=normalizeMuse(feed([{...row,photos:['https://cdn.example.com/a.jpg','http://insecure.example.com/b.jpg','https://cdn.example.com/no-image.png',{url:'https://cdn.example.com/c.jpg'},'javascript:alert(1)']}]))[0];
+ assert.deepEqual(v.suppliedPhotos.items,['https://cdn.example.com/a.jpg','https://cdn.example.com/c.jpg']);
+ const p=photosFor({...v,listingPhotos:null});assert.equal(p.verified,false);assert.equal(p.items.length,2);
+ assert.equal(normalizeMuse(feed([{...row,photos:[]}]))[0].suppliedPhotos,undefined);
+});
 test('an incomplete Muse row is skipped and counted without losing the feed',()=>{
  const rows=[1,2,3,4,5].map(i=>({...row,vin:'KNDRH4LG7P519380'+i,url:'https://www.cargurus.com/details/46085186'+i}));
  const out=buildInventory({muse:feed([...rows,{...row,vin:null,listing_id:'bad',mileage:null}]),now});

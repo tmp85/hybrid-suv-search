@@ -42,6 +42,11 @@ export function qualifies(v){
  return ['HEV','PHEV'].includes(v.type)&&modelGroup(v)!==null&&Number.isInteger(v.year)&&v.year>=BUYER.minYear&&v.year<=BUYER.maxYear
   &&Number.isFinite(v.price)&&v.price>0&&v.price<BUYER.maxPrice&&Number.isFinite(v.mileage)&&v.mileage>=0&&v.mileage<BUYER.maxMiles&&BUYER.states.includes(v.state);
 }
+// Photo links recorded by a search agent while it had the listing open. Shown as supplied, not verified.
+export function feedPhotos(value,sourceUrl,agent,checkedAt){
+ const items=[...new Set((Array.isArray(value)?value:value?[value]:[]).map(p=>typeof p==='string'?p:p?.url).filter(u=>typeof u==='string'&&u.length<2000&&/^https:\/\/[^\s"'<>]+$/i.test(u)&&!/(?:placeholder|no[-_]?image|no[-_]?photo|logo|favicon|default[-_]?vehicle)/i.test(u)))].slice(0,8);
+ return items.length&&typeof sourceUrl==='string'&&/^https?:\/\//i.test(sourceUrl)?{items,sourceUrl,agent,checkedAt}:null;
+}
 export const feesResolved=v=>Number.isFinite(v.fees)||v.feesIncluded===true;
 // What still has to be confirmed before a lead counts as a verified match. Empty means verified.
 export function openChecks(v,now=new Date().toISOString()){
@@ -49,7 +54,7 @@ export function openChecks(v,now=new Date().toISOString()){
  if(state==='awaiting_verification')out.push((v.sources||[]).some(s=>directListingUrl(s.url,v.vin))?'Listing not opened individually':'No link to the specific car');
  if(v.title!=='Reported clean')out.push(/seller/i.test(v.title||'')?'Clean title is only a seller claim':'Clean title not confirmed');
  if(!feesResolved(v))out.push('Dealer fees not confirmed');
- if(/^[1-9]\d* accident/i.test(v.accidents||''))out.push('Accident reported');
+ if(/^(?:[1-9]\d* )?accident/i.test(v.accidents||''))out.push('Accident reported');
  return out;
 }
 // verified: may be the daily pick. check: in range, something to confirm. old: not rechecked in over a week.
@@ -136,6 +141,7 @@ export function normalizeMuse(feed){
   v.sourcePresence={muse:{present:true,observedAt:date,mode:'snapshot'}};
   v.reportedPriceChange=Number.isFinite(row.price_vs_prior)?row.price_vs_prior:null;
   v.events=union(v.events,[{date:feed.search_date,text:row.new_vs_prior||'Imported from Muse JSON feed.'}]);
+  {const supplied=feedPhotos(row.photos,row.museV2?.originalUrl||row.url,'Muse',date);if(supplied)v.suppliedPhotos=supplied;}
   if(row.museV2){
    v.name=row.model;v.trim=row.trim||'';v.city=row.city||'Unknown';v.state=row.state||'Unknown';
    if(row.city&&row.state)v.unknowns=v.unknowns.filter(x=>x!=='Vehicle location');
@@ -214,7 +220,8 @@ export function normalizeIndependent(feed,now=new Date().toISOString()){
   const priceBasis=textField(row.priceBasis,'priceBasis'),isObserved=verification.status==='ad_observed'&&!!directListingUrl(url,vin),archived=['confirmed_unavailable','excluded'].includes(verification.status);
   const state=archived?verification.status:isObserved?'verified_active':['inaccessible','not_found'].includes(verification.status)?'stale':'awaiting_verification';
   const observation={source:'ChatGPT independent',runId:feed.runId,url,checkedAt:observedAt,price:row.price,priceBasis,availability:note,notes:row.notes||''};
-  return {id,vin,name,trim:textField(row.trim,'trim',true,150),year:row.year,price:row.price,mileage:row.mileage,city:textField(row.city,'city',false,100),state:textField(row.state,'state',false,30),drive:row.drive||'Unknown',type:row.type,rows:row.rows||null,seller:textField(row.seller,'seller',true,150),fees:row.fees??null,feeNote:priceBasis,title:titleMap[history.title||'unknown'],accidents:history.accidents==='none_reported'?'None reported':history.accidents==='reported'?'Accident reported':'Unknown',owners:history.owners??null,use:history.use||'Unknown',maintenance:history.maintenance||'Unknown',checked:observedAt,lastVerified:isObserved?observedAt:null,availability:note,listingState:state,status:archived?'removed':isObserved?'shortlist':'watchlist',origin:'ChatGPT independent',imported:true,color:'blue',discoveryAgents:['ChatGPT independent'],sourceIds:[sourceId],sourcePresence:{independent:{present:true,observedAt,mode:'observations',runId:feed.runId}},currentObservation:{source:'ChatGPT independent',observedAt,url,priceBasis},evidence:archived?{source:'ChatGPT independent',url:verificationUrl,date:observedAt,reason:note}:null,verification:['inaccessible','not_found'].includes(verification.status)?{result:verification.status,url:verificationUrl,checkedAt:observedAt,reason:note}:undefined,historySource:'ChatGPT independent report; history claims attributed to recorded sources',historyDate:observedAt.slice(0,10),sellerClaim:row.notes||note,reason:'Independent discovery; ranked with the same evidence rules as every source.',concern:row.notes||note,unknowns:['Seller-confirmed unsold status','Complete title/history evidence','Maintenance invoices','Battery condition'],sources:[{label:'Original listing · via ChatGPT independent',url},...(history.evidenceUrl&&history.evidenceUrl!==url?[{label:'Reported history evidence',url:history.evidenceUrl}]:[])],observations:[observation],priceHistory:[{date:observedAt,price:row.price,url,agent:'ChatGPT independent',basis:priceBasis}],events:[{date:observedAt,text:'ChatGPT independent observation: '+note}]};
+  const supplied=feedPhotos(row.photos||row.imageUrl,url,'ChatGPT',observedAt);
+  return {...(supplied?{suppliedPhotos:supplied}:{}),id,vin,name,trim:textField(row.trim,'trim',true,150),year:row.year,price:row.price,mileage:row.mileage,city:textField(row.city,'city',false,100),state:textField(row.state,'state',false,30),drive:row.drive||'Unknown',type:row.type,rows:row.rows||null,seller:textField(row.seller,'seller',true,150),fees:row.fees??null,feeNote:priceBasis,title:titleMap[history.title||'unknown'],accidents:history.accidents==='none_reported'?'None reported':history.accidents==='reported'?'Accident reported':'Unknown',owners:history.owners??null,use:history.use||'Unknown',maintenance:history.maintenance||'Unknown',checked:observedAt,lastVerified:isObserved?observedAt:null,availability:note,listingState:state,status:archived?'removed':isObserved?'shortlist':'watchlist',origin:'ChatGPT independent',imported:true,color:'blue',discoveryAgents:['ChatGPT independent'],sourceIds:[sourceId],sourcePresence:{independent:{present:true,observedAt,mode:'observations',runId:feed.runId}},currentObservation:{source:'ChatGPT independent',observedAt,url,priceBasis},evidence:archived?{source:'ChatGPT independent',url:verificationUrl,date:observedAt,reason:note}:null,verification:['inaccessible','not_found'].includes(verification.status)?{result:verification.status,url:verificationUrl,checkedAt:observedAt,reason:note}:undefined,historySource:'ChatGPT independent report; history claims attributed to recorded sources',historyDate:observedAt.slice(0,10),sellerClaim:row.notes||note,reason:'Independent discovery; ranked with the same evidence rules as every source.',concern:row.notes||note,unknowns:['Seller-confirmed unsold status','Complete title/history evidence','Maintenance invoices','Battery condition'],sources:[{label:'Original listing · via ChatGPT independent',url},...(history.evidenceUrl&&history.evidenceUrl!==url?[{label:'Reported history evidence',url:history.evidenceUrl}]:[])],observations:[observation],priceHistory:[{date:observedAt,price:row.price,url,agent:'ChatGPT independent',basis:priceBasis}],events:[{date:observedAt,text:'ChatGPT independent observation: '+note}]};
  });
 }
 function stableHash(s){let x=2166136261;for(const c of s)x=Math.imul(x^c.charCodeAt(0),16777619);return (x>>>0).toString(36);}

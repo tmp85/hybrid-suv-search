@@ -267,6 +267,27 @@
                 "pattern": "^https://"
               }
             }
+          },
+          "imageUrl": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri",
+            "pattern": "^https://",
+            "maxLength": 2000,
+            "description": "Optional. Direct HTTPS link to the main photo shown on this exact listing, recorded while the listing was open. Null when not seen."
+          },
+          "photos": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://",
+              "maxLength": 2000
+            },
+            "description": "Optional. Up to eight direct HTTPS photo links from this exact listing."
           }
         }
       }

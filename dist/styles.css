@@ -110,3 +110,13 @@
 @media(max-width:900px){.cb-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.sidebar nav .nav-more{display:none}.sidebar nav button b{display:none}.cb-pick-body{padding:22px 20px}.cb-pick h2{font-size:25px}.cb-nopick{padding:20px}.cb-nopick h2{font-size:21px}.cb-body{padding:18px}.cb-card .cb-art{height:210px}.cb-tabs button{padding:8px 13px}.app main{padding-bottom:150px}}
 #historySection .section-panel,#historySection .timeline,#historySection .timeline>div{min-width:0;max-width:100%}#historySection .timeline p,#historySection .timeline time{overflow-wrap:anywhere}
+/* Thumbnails: category illustration under every card, listing photo on top when one is recorded */
+.cb-illus{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cb-illus-tag{position:absolute;right:12px;bottom:12px;background:#1d312dd9;color:#fff;font-size:11px;font-weight:600;border-radius:6px;padding:4px 8px;letter-spacing:.2px}
+.cb-art .photo-cover,.comparison-table .cb-art .photo-cover{position:absolute;inset:0;height:100%;min-width:0;min-height:0;border-radius:0;background:transparent;z-index:1}
+.cb-art .photo-empty{display:none!important}.cb-art .photo-credit{z-index:2}
+.cb-art-open{position:absolute;inset:0;background:transparent;z-index:1;width:100%;height:100%;padding:0}
+.cb-art .cb-group,.cb-art .cb-heart{z-index:3}
+.cb-thumb{width:190px;max-width:100%}.cb-thumb .cb-art{height:118px;border-radius:10px}.cb-thumb .cb-illus-tag{font-size:9px;right:6px;bottom:6px;padding:2px 6px}
+.cb-detail-art .cb-art{height:230px;border-radius:12px}
+@media(max-width:650px){.cb-thumb{width:140px}.cb-thumb .cb-art{height:92px}.cb-detail-art .cb-art{height:190px}.cb-illus-tag{font-size:10px}}

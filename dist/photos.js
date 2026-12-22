@@ -35,10 +35,17 @@ function canonicalPhotos(vehicle){
  return {items:[...new Set(items)],sourceUrl,sourceLabel:typeof photos.sourceLabel==='string'&&photos.sourceLabel.trim()?photos.sourceLabel:'Original listing photos',checkedAt,verified:true};
 }
 
+function suppliedPhotos(vehicle){
+ const s=vehicle.suppliedPhotos;if(!s||!Array.isArray(s.items))return null;
+ const items=[...new Set(s.items.map(safePhotoUrl).filter(Boolean))].slice(0,8),sourceUrl=safeUrl(s.sourceUrl);
+ if(!items.length||!sourceUrl)return null;
+ return {items,sourceUrl,sourceLabel:'Photo recorded by '+(s.agent==='Muse'?'Muse':'ChatGPT')+' from the listing',checkedAt:typeof s.checkedAt==='string'?s.checkedAt:null,verified:false};
+}
 export function photosFor(vehicle){
  const canonical=canonicalPhotos(vehicle);if(canonical)return canonical;
  const known=listingPhotos[vehicle.vin];
  if(known)return {...known,checkedAt:'2026-10-22',verified:true,items:Array.from({length:known.count},(_,i)=>`photos/${known.prefix}-${i+1}.${known.extension}`)};
+ const fromFeed=suppliedPhotos(vehicle);if(fromFeed)return fromFeed;
  const supplied=[...(vehicle.observations||[])].reverse().find(o=>safePhotoUrl(o.imageUrl)&&safeUrl(o.url));
  if(!supplied)return null;
  return {items:[safePhotoUrl(supplied.imageUrl)],sourceUrl:safeUrl(supplied.url),sourceLabel:(supplied.source||'Agent')+' supplied photo',checkedAt:supplied.checkedAt||null,verified:false};

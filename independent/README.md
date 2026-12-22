@@ -9,6 +9,10 @@ node --input-type=module -e "import {readFileSync} from 'node:fs'; import {norma
 node --test tests/independent.test.mjs tests/pipeline.test.mjs
 ```
 
+## Photos (optional, added December 21, 2026)
+
+When a listing is open, record `imageUrl` (the main photo) or `photos` (up to eight) as direct HTTPS links to images shown on that exact listing. The board shows them as "photo recorded from the listing" and falls back to a labelled illustration when a link is missing or stops loading. Never use a stock, logo or placeholder image, and never a photo of a different car.
+
 ## Exporter instructions
 
 1. After completing the existing research report, create one JSON object with `schemaVersion: 1`, `source: "chatgpt-independent"`, `mode: "observations"`, a unique `runId`, the actual `generatedAt` export timestamp, the report's `reportDate` and a working `reportUrl`. Use the report date and original observation times even when exporting an older report. Export time never refreshes a listing's verification.

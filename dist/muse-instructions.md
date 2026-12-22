@@ -4,6 +4,7 @@
 > - Compact and subcompact SUVs: RAV4 Hybrid/Prime, CR-V Hybrid, Tucson, Sportage, Escape, Corolla Cross, Crosstrek, Forester, CX-50, Niro, Kona, Outlander PHEV, Lexus UX/NX, Lincoln Corsair, Dodge Hornet, Alfa Romeo Tonale, Mini Countryman. Plus Honda Civic Hybrid (2025 and 2026 only; no hybrid Civic exists for 2022 to 2024) and Toyota Corolla Hybrid. No midsize SUVs: no Venza, Sorento, Santa Fe, Highlander, RX, CX-90 or Grand Cherokee.
 > - Model years 2022 to 2026. Under 40,000 miles. Under $40,000 including mandatory dealer fees. No minimum price.
 > - AZ, CA, NV, OR, WA. Clean title only.
+> - Photos: for each listing you open, put up to eight direct HTTPS links to that exact car's listing photos in `photos` (main photo first). No stock, logo or placeholder images.
 > - For each listing also record, when the ad shows it: `dealer_fees` (number, with `price` as the total including them) or `fees_included: true`, `title_history`, `accident_history`, the VIN and the link to the specific car. Use null when unknown. A car can only become the daily pick when its listing was opened individually and its title and fees are recorded.
 
 # Muse → Next Mile: Facebook Marketplace search handoff
