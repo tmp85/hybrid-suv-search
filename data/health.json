@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-23T13:59:48.508Z",
+  "generatedAt": "2026-12-22T03:47:06.797Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-11-23T13:59:48.508Z",
+      "lastAttemptAt": "2026-12-22T03:47:06.797Z",
       "status": "error",
       "lastSuccessAt": "2026-11-11T13:59:36.965Z",
       "reportDate": "2026-11-10",
-      "error": "Invalid Muse v2 make",
+      "error": "Invalid Muse vehicle fields",
       "imported": 137,
       "feedUrl": "https://tmp85.github.io/hybrid-suv-search/listings.json",
       "provenance": {
@@ -20,11 +20,11 @@
       }
     },
     "independent": {
-      "status": "connected",
-      "lastSuccessAt": "2026-11-23T13:59:48.508Z",
+      "status": "warning",
+      "lastSuccessAt": "2026-12-22T03:47:06.797Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-11-23T13:59:48.508Z",
+      "lastAttemptAt": "2026-12-22T03:47:06.797Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -32,7 +32,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "2c1b83bb9e02ad84cae1f8a3a04bc58781efb735"
+        "triggerRevision": "4047319fc1b285d5fdd4a3567c9866821dadfbb1"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -50,38 +50,40 @@
   },
   "counts": {
     "imported": 222,
-    "active": 22,
-    "stale": 173,
-    "archived": 27,
-    "verified": 5,
-    "awaitingVerification": 17,
+    "active": 0,
+    "stale": 193,
+    "archived": 29,
+    "verified": 0,
+    "awaitingVerification": 0,
     "outsideCriteria": 34,
-    "qualifyingActive": 22
+    "qualifyingActive": 0
   },
   "photos": {
-    "checkedAt": "2026-11-23T13:59:48.508Z",
+    "checkedAt": "2026-12-22T03:47:06.797Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 195,
-    "archivedSkipped": 27,
-    "skippedExistingPhotos": 18,
-    "skippedRecentAttempt": 89,
-    "eligible": 88,
-    "deferred": 43,
-    "withPhotos": 24,
+    "retained": 193,
+    "archivedSkipped": 29,
+    "skippedExistingPhotos": 3,
+    "skippedRecentAttempt": 0,
+    "eligible": 190,
+    "deferred": 145,
+    "withPhotos": 22,
     "withoutPhotos": 171,
     "outcomes": {
       "collected": 0,
-      "no_source": 28,
+      "no_source": 5,
       "no_photos": 5,
-      "inaccessible": 12
+      "inaccessible": 35
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 1771
+    "elapsedMs": 3794
   },
   "alerts": [
-    "Invalid Muse v2 make"
+    "Invalid Muse vehicle fields",
+    "Independent research feed is more than 48 hours old.",
+    "Active inventory dropped by more than 35%; review verification changes and retained history."
   ]
 }
