@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:06:02.334Z",
+  "generatedAt": "2026-12-22T17:20:29.565Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T17:06:02.334Z",
+      "lastAttemptAt": "2026-12-22T17:20:29.565Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:06:02.334Z",
+      "lastSuccessAt": "2026-12-22T17:20:29.565Z",
       "reportDate": "2026-12-22",
       "error": null,
       "imported": 1072,
@@ -12,9 +12,9 @@
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
-        "originSha256": "ab52c11bc3cffdc1a72506b9065f27c686a49843bd555be38d43a0f775534952",
+        "originSha256": "273aaf27346686ceb298560bd5c93db4db159774524c1f0e2ea27d818dd09de6",
         "pagesSha256": "ab52c11bc3cffdc1a72506b9065f27c686a49843bd555be38d43a0f775534952",
-        "pagesMatchesOrigin": true,
+        "pagesMatchesOrigin": false,
         "sourceRecordCount": 2013,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-22T17:06:02.334Z",
+      "lastSuccessAt": "2026-12-22T17:20:29.565Z",
       "reportDate": "2026-12-22",
       "error": null,
-      "lastAttemptAt": "2026-12-22T17:06:02.334Z",
+      "lastAttemptAt": "2026-12-22T17:20:29.565Z",
       "exporterMode": "one_time",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "9fe0377ee4234ca9bb98a64d15798803ee029610"
+        "triggerRevision": "c73035fe95c3a2826b597da41d5aec6461a83658"
       },
       "lastExportAt": "2026-12-22T17:02:39.169Z",
       "imported": 3,
@@ -192,33 +192,33 @@
     "active": 1038,
     "stale": 672,
     "archived": 31,
-    "verified": 50,
-    "awaitingVerification": 988,
+    "verified": 60,
+    "awaitingVerification": 978,
     "outsideCriteria": 359,
     "qualifyingActive": 969
   },
   "photos": {
-    "checkedAt": "2026-12-22T17:06:02.334Z",
-    "attempted": 1,
+    "checkedAt": "2026-12-22T17:20:29.565Z",
+    "attempted": 0,
     "collected": 0,
     "retained": 1710,
     "archivedSkipped": 31,
     "skippedExistingPhotos": 909,
-    "skippedRecentAttempt": 800,
-    "eligible": 1,
+    "skippedRecentAttempt": 801,
+    "eligible": 0,
     "deferred": 0,
     "withPhotos": 925,
     "withoutPhotos": 785,
     "outcomes": {
       "collected": 0,
       "no_source": 0,
-      "no_photos": 1,
+      "no_photos": 0,
       "inaccessible": 0
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 421
+    "elapsedMs": 27
   },
   "alerts": []
 }
