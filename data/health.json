@@ -1,30 +1,32 @@
 {
-  "generatedAt": "2026-12-22T03:49:02.613Z",
+  "generatedAt": "2026-12-22T03:54:09.740Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-22T03:49:02.613Z",
-      "status": "error",
-      "lastSuccessAt": "2026-11-11T13:59:36.965Z",
-      "reportDate": "2026-11-10",
-      "error": "Invalid Muse vehicle fields",
-      "imported": 137,
+      "lastAttemptAt": "2026-12-22T03:54:09.740Z",
+      "status": "warning",
+      "lastSuccessAt": "2026-12-22T03:54:09.740Z",
+      "reportDate": "2026-12-21",
+      "error": null,
+      "imported": 62,
       "feedUrl": "https://tmp85.github.io/hybrid-suv-search/listings.json",
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
-        "originSha256": "ffdbdb60b87b0a58e3cab33f3c579567d691d62ba0878fe6f48b211d1c6473b5",
-        "pagesSha256": "ffdbdb60b87b0a58e3cab33f3c579567d691d62ba0878fe6f48b211d1c6473b5",
+        "originSha256": "7b815b862d1d8f1fdcc1a9a0610abb45ef47d6b34a66925d279edca56594f91e",
+        "pagesSha256": "7b815b862d1d8f1fdcc1a9a0610abb45ef47d6b34a66925d279edca56594f91e",
         "pagesMatchesOrigin": true,
-        "sourceRecordCount": 137,
+        "sourceRecordCount": 969,
+        "otherModelsNotImported": 907,
         "supplementRecordCount": 0
-      }
+      },
+      "skippedRows": []
     },
     "independent": {
       "status": "warning",
-      "lastSuccessAt": "2026-12-22T03:49:02.613Z",
+      "lastSuccessAt": "2026-12-22T03:54:09.740Z",
       "reportDate": "2026-11-23",
       "error": null,
-      "lastAttemptAt": "2026-12-22T03:49:02.613Z",
+      "lastAttemptAt": "2026-12-22T03:54:09.740Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -32,7 +34,7 @@
         "originSha256": "e36744db6658b464570400aebc9283d67e2ffab42f9122d2c1d0aa05dfc63ad0",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "2743c6def68001b5ac64e52eafeebddbe12327ba"
+        "triggerRevision": "90cd4e90f291541ff9724541ff9227df2c23d247"
       },
       "lastExportAt": "2026-11-23T13:58:54Z",
       "imported": 9,
@@ -49,40 +51,40 @@
     }
   },
   "counts": {
-    "imported": 222,
-    "active": 0,
-    "stale": 193,
+    "imported": 269,
+    "active": 12,
+    "stale": 228,
     "archived": 29,
-    "verified": 0,
-    "awaitingVerification": 0,
-    "outsideCriteria": 34,
-    "qualifyingActive": 0
+    "verified": 1,
+    "awaitingVerification": 11,
+    "outsideCriteria": 257,
+    "qualifyingActive": 1
   },
   "photos": {
-    "checkedAt": "2026-12-22T03:49:02.613Z",
+    "checkedAt": "2026-12-22T03:54:09.740Z",
     "attempted": 45,
     "collected": 1,
-    "retained": 193,
+    "retained": 240,
     "archivedSkipped": 29,
-    "skippedExistingPhotos": 3,
-    "skippedRecentAttempt": 45,
-    "eligible": 145,
-    "deferred": 100,
+    "skippedExistingPhotos": 4,
+    "skippedRecentAttempt": 89,
+    "eligible": 147,
+    "deferred": 102,
     "withPhotos": 22,
-    "withoutPhotos": 171,
+    "withoutPhotos": 218,
     "outcomes": {
       "collected": 1,
-      "no_source": 13,
-      "no_photos": 8,
-      "inaccessible": 23
+      "no_source": 28,
+      "no_photos": 5,
+      "inaccessible": 11
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 3883
+    "elapsedMs": 1988
   },
   "alerts": [
-    "Invalid Muse vehicle fields",
+    "Muse inventory dropped by more than 35%; missing records retained as stale.",
     "Independent research feed is more than 48 hours old."
   ]
 }
