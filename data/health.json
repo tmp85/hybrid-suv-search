@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T14:08:49.010Z",
+  "generatedAt": "2026-12-23T14:18:07.986Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-23T14:08:49.010Z",
+      "lastAttemptAt": "2026-12-23T14:18:07.986Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T14:08:49.010Z",
+      "lastSuccessAt": "2026-12-23T14:18:07.986Z",
       "reportDate": "2026-12-23",
       "error": null,
       "imported": 1142,
@@ -13,8 +13,8 @@
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
         "originSha256": "d4da9f10e489d59f721ed91ad7915eeb2458d94594f1fbb209150183a3650e53",
-        "pagesSha256": "e230bb1317377e788305b9a5cc3bb50c248545b26f9b1c8440a8f901b990a7a9",
-        "pagesMatchesOrigin": false,
+        "pagesSha256": "d4da9f10e489d59f721ed91ad7915eeb2458d94594f1fbb209150183a3650e53",
+        "pagesMatchesOrigin": true,
         "sourceRecordCount": 2083,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
@@ -160,65 +160,65 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T14:08:49.010Z",
-      "reportDate": "2026-12-22",
+      "lastSuccessAt": "2026-12-23T14:18:07.986Z",
+      "reportDate": "2026-12-23",
       "error": null,
-      "lastAttemptAt": "2026-12-23T14:08:49.010Z",
-      "exporterMode": "one_time",
+      "lastAttemptAt": "2026-12-23T14:18:07.986Z",
+      "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-        "originSha256": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
+        "originSha256": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "589a5a812dd6ead4feec1edd7de012db45856bf8"
+        "triggerRevision": "ba62c553a591fe4c4297e1508eef86d11fb1e182"
       },
-      "lastExportAt": "2026-12-22T17:02:39.169Z",
-      "imported": 3,
+      "lastExportAt": "2026-12-23T14:16:31.353Z",
+      "imported": 46,
       "feedUrl": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-      "runId": "chatgpt-location-20261222170239169",
+      "runId": "chatgpt-scheduled-5422cf3d-0f88-8324-8cd4-48d827f12e58",
       "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
-      "contentHash": "4ba9d61d6874819243a00d14f8f455661e40874e27c8deeea2c11090977bf7bf",
+      "contentHash": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
       "automationId": "6acc0c049d908191bdd620f519aee69c",
       "writer": {
-        "mode": "one_time",
+        "mode": "scheduled",
         "automationId": "6acc0c049d908191bdd620f519aee69c",
         "runUrl": null
       }
     }
   },
   "counts": {
-    "imported": 1813,
-    "active": 1108,
-    "stale": 674,
-    "archived": 31,
-    "verified": 148,
-    "awaitingVerification": 960,
-    "outsideCriteria": 358,
-    "qualifyingActive": 1040
+    "imported": 1818,
+    "active": 1110,
+    "stale": 675,
+    "archived": 33,
+    "verified": 151,
+    "awaitingVerification": 959,
+    "outsideCriteria": 359,
+    "qualifyingActive": 1041
   },
   "photos": {
-    "checkedAt": "2026-12-23T14:08:49.010Z",
+    "checkedAt": "2026-12-23T14:18:07.986Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 1782,
-    "archivedSkipped": 31,
-    "skippedExistingPhotos": 929,
-    "skippedRecentAttempt": 0,
-    "eligible": 853,
-    "deferred": 808,
-    "withPhotos": 945,
+    "retained": 1785,
+    "archivedSkipped": 33,
+    "skippedExistingPhotos": 932,
+    "skippedRecentAttempt": 43,
+    "eligible": 810,
+    "deferred": 765,
+    "withPhotos": 948,
     "withoutPhotos": 837,
     "outcomes": {
       "collected": 0,
-      "no_source": 1,
-      "no_photos": 41,
-      "inaccessible": 3
+      "no_source": 26,
+      "no_photos": 17,
+      "inaccessible": 2
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 4582
+    "elapsedMs": 1857
   },
   "alerts": []
 }
