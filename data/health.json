@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T14:18:07.986Z",
+  "generatedAt": "2026-12-23T20:39:44.008Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-23T14:18:07.986Z",
+      "lastAttemptAt": "2026-12-23T20:39:44.008Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T14:18:07.986Z",
+      "lastSuccessAt": "2026-12-23T20:39:44.008Z",
       "reportDate": "2026-12-23",
       "error": null,
       "imported": 1142,
@@ -160,10 +160,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T14:18:07.986Z",
+      "lastSuccessAt": "2026-12-23T20:39:44.008Z",
       "reportDate": "2026-12-23",
       "error": null,
-      "lastAttemptAt": "2026-12-23T14:18:07.986Z",
+      "lastAttemptAt": "2026-12-23T20:39:44.008Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +171,7 @@
         "originSha256": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "ba62c553a591fe4c4297e1508eef86d11fb1e182"
+        "triggerRevision": "d2c348e3ade71e0162ee866a9eae41f20307e0ac"
       },
       "lastExportAt": "2026-12-23T14:16:31.353Z",
       "imported": 46,
@@ -198,27 +198,27 @@
     "qualifyingActive": 1041
   },
   "photos": {
-    "checkedAt": "2026-12-23T14:18:07.986Z",
+    "checkedAt": "2026-12-23T20:39:44.008Z",
     "attempted": 45,
     "collected": 0,
     "retained": 1785,
     "archivedSkipped": 33,
     "skippedExistingPhotos": 932,
-    "skippedRecentAttempt": 43,
-    "eligible": 810,
-    "deferred": 765,
+    "skippedRecentAttempt": 88,
+    "eligible": 765,
+    "deferred": 720,
     "withPhotos": 948,
     "withoutPhotos": 837,
     "outcomes": {
       "collected": 0,
-      "no_source": 26,
-      "no_photos": 17,
-      "inaccessible": 2
+      "no_source": 43,
+      "no_photos": 2,
+      "inaccessible": 0
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 1857
+    "elapsedMs": 553
   },
   "alerts": []
 }
