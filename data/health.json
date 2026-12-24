@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-23T23:32:24.171Z",
+  "generatedAt": "2026-12-24T14:08:43.249Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-23T23:32:24.171Z",
+      "lastAttemptAt": "2026-12-24T14:08:43.249Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T23:32:24.171Z",
-      "reportDate": "2026-12-23",
+      "lastSuccessAt": "2026-12-24T14:08:43.249Z",
+      "reportDate": "2026-12-24",
       "error": null,
-      "imported": 1142,
+      "imported": 1193,
       "feedUrl": "https://tmp85.github.io/hybrid-suv-search/listings.json",
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
-        "originSha256": "d4da9f10e489d59f721ed91ad7915eeb2458d94594f1fbb209150183a3650e53",
+        "originSha256": "4a4cff20aaf855424cb134e486dbdb4fa46432cf181e6aa4576ae46e0313703c",
         "pagesSha256": "d4da9f10e489d59f721ed91ad7915eeb2458d94594f1fbb209150183a3650e53",
-        "pagesMatchesOrigin": true,
-        "sourceRecordCount": 2083,
+        "pagesMatchesOrigin": false,
+        "sourceRecordCount": 2135,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
       },
@@ -26,6 +26,10 @@
         },
         {
           "id": "car-4555914633fbab61",
+          "reason": "Invalid Muse vehicle fields"
+        },
+        {
+          "id": "vin-7FARS5H83SE004433",
           "reason": "Invalid Muse vehicle fields"
         },
         {
@@ -160,10 +164,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-23T23:32:24.171Z",
+      "lastSuccessAt": "2026-12-24T14:08:43.249Z",
       "reportDate": "2026-12-23",
       "error": null,
-      "lastAttemptAt": "2026-12-23T23:32:24.171Z",
+      "lastAttemptAt": "2026-12-24T14:08:43.249Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -171,7 +175,7 @@
         "originSha256": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "14ba91eb61f96cb4e2a9e65b8a68a1d42bfd82fe"
+        "triggerRevision": "95122890627ed6c107f5ca20515917670d59d84c"
       },
       "lastExportAt": "2026-12-23T14:16:31.353Z",
       "imported": 46,
@@ -188,37 +192,37 @@
     }
   },
   "counts": {
-    "imported": 1818,
-    "active": 1110,
-    "stale": 675,
+    "imported": 1868,
+    "active": 1158,
+    "stale": 677,
     "archived": 33,
-    "verified": 151,
-    "awaitingVerification": 959,
+    "verified": 171,
+    "awaitingVerification": 987,
     "outsideCriteria": 359,
-    "qualifyingActive": 1041
+    "qualifyingActive": 1089
   },
   "photos": {
-    "checkedAt": "2026-12-23T23:32:24.171Z",
+    "checkedAt": "2026-12-24T14:08:43.249Z",
     "attempted": 45,
     "collected": 0,
-    "retained": 1785,
+    "retained": 1835,
     "archivedSkipped": 33,
-    "skippedExistingPhotos": 932,
-    "skippedRecentAttempt": 133,
-    "eligible": 720,
-    "deferred": 675,
-    "withPhotos": 948,
-    "withoutPhotos": 837,
+    "skippedExistingPhotos": 933,
+    "skippedRecentAttempt": 90,
+    "eligible": 812,
+    "deferred": 767,
+    "withPhotos": 949,
+    "withoutPhotos": 886,
     "outcomes": {
       "collected": 0,
-      "no_source": 43,
-      "no_photos": 2,
-      "inaccessible": 0
+      "no_source": 1,
+      "no_photos": 39,
+      "inaccessible": 5
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 508
+    "elapsedMs": 5978
   },
   "alerts": []
 }
