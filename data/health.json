@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T14:08:43.249Z",
+  "generatedAt": "2026-12-24T14:17:14.992Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-24T14:08:43.249Z",
+      "lastAttemptAt": "2026-12-24T14:17:14.992Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-24T14:08:43.249Z",
+      "lastSuccessAt": "2026-12-24T14:17:14.992Z",
       "reportDate": "2026-12-24",
       "error": null,
       "imported": 1193,
@@ -13,8 +13,8 @@
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/listings.json",
         "mode": "repository_checkout",
         "originSha256": "4a4cff20aaf855424cb134e486dbdb4fa46432cf181e6aa4576ae46e0313703c",
-        "pagesSha256": "d4da9f10e489d59f721ed91ad7915eeb2458d94594f1fbb209150183a3650e53",
-        "pagesMatchesOrigin": false,
+        "pagesSha256": "4a4cff20aaf855424cb134e486dbdb4fa46432cf181e6aa4576ae46e0313703c",
+        "pagesMatchesOrigin": true,
         "sourceRecordCount": 2135,
         "otherModelsNotImported": 907,
         "supplementRecordCount": 0
@@ -164,25 +164,25 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-24T14:08:43.249Z",
-      "reportDate": "2026-12-23",
+      "lastSuccessAt": "2026-12-24T14:17:14.992Z",
+      "reportDate": "2026-12-24",
       "error": null,
-      "lastAttemptAt": "2026-12-24T14:08:43.249Z",
+      "lastAttemptAt": "2026-12-24T14:17:14.992Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
         "origin": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-        "originSha256": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
+        "originSha256": "2ff47ecd8013b51a7afd3cd0aa8013780f663f05a7b0bbee57d93e382985a75d",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "95122890627ed6c107f5ca20515917670d59d84c"
+        "triggerRevision": "b14fb2493f6e978d2b3ea5ce16b6b0ee13af4591"
       },
-      "lastExportAt": "2026-12-23T14:16:31.353Z",
-      "imported": 46,
+      "lastExportAt": "2026-12-24T14:15:44Z",
+      "imported": 44,
       "feedUrl": "https://raw.githubusercontent.com/tmp85/hybrid-suv-search/main/independent/listings.json",
-      "runId": "chatgpt-scheduled-5422cf3d-0f88-8324-8cd4-48d827f12e58",
+      "runId": "chatgpt-scheduled-20261224T141544Z",
       "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
-      "contentHash": "e8e66f4347798851676d04d909b9d6c69e1696f18962a578e4e540cb25ab84aa",
+      "contentHash": "2ff47ecd8013b51a7afd3cd0aa8013780f663f05a7b0bbee57d93e382985a75d",
       "automationId": "6acc0c049d908191bdd620f519aee69c",
       "writer": {
         "mode": "scheduled",
@@ -193,36 +193,36 @@
   },
   "counts": {
     "imported": 1868,
-    "active": 1158,
-    "stale": 677,
+    "active": 1159,
+    "stale": 676,
     "archived": 33,
-    "verified": 171,
-    "awaitingVerification": 987,
+    "verified": 155,
+    "awaitingVerification": 1004,
     "outsideCriteria": 359,
-    "qualifyingActive": 1089
+    "qualifyingActive": 1090
   },
   "photos": {
-    "checkedAt": "2026-12-24T14:08:43.249Z",
+    "checkedAt": "2026-12-24T14:17:14.992Z",
     "attempted": 45,
     "collected": 0,
     "retained": 1835,
     "archivedSkipped": 33,
     "skippedExistingPhotos": 933,
-    "skippedRecentAttempt": 90,
-    "eligible": 812,
-    "deferred": 767,
+    "skippedRecentAttempt": 135,
+    "eligible": 767,
+    "deferred": 722,
     "withPhotos": 949,
     "withoutPhotos": 886,
     "outcomes": {
       "collected": 0,
-      "no_source": 1,
-      "no_photos": 39,
-      "inaccessible": 5
+      "no_source": 20,
+      "no_photos": 22,
+      "inaccessible": 3
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 5978
+    "elapsedMs": 3728
   },
   "alerts": []
 }
