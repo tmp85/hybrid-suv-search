@@ -1,0 +1,1548 @@
+{
+  "schemaVersion": 1,
+  "source": "chatgpt-independent",
+  "mode": "observations",
+  "runId": "chatgpt-scheduled-20261224T141544Z",
+  "generatedAt": "2026-12-24T14:15:44Z",
+  "reportDate": "2026-12-24",
+  "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
+  "writer": {
+    "mode": "scheduled",
+    "automationId": "6acc0c049d908191bdd620f519aee69c",
+    "runUrl": null
+  },
+  "listings": [
+    {
+      "vin": "JTDBCMFE2SJ040233",
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE Hybrid",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 22927,
+      "mileage": 5617,
+      "city": "Modesto",
+      "state": "CA",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE2SJ040233",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Advertised $22927 includes dealer fees but no numeric breakdown captured; mandatory fee amount unknown. Capital One vehicle ad opened; history not supplied. Fee evidence: https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE2SJ040233",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE2SJ040233"
+      },
+      "imageUrl": "https://autoimage.capitalone.com/dealer/2025-Toyota-Corolla-Hybrid_LE-JTDBCMFE2SJ040233-dealeronfeed_JTDBCMFE2SJ040233_25191-5d6040dc9995d5d8c3b9bbfa07e4597d98c4c795ea00a0941db1eb44c0e16af3.jpg",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Advertised $22927 includes dealer fees but no numeric breakdown captured; mandatory fee amount unknown. Capital One vehicle ad opened; history not supplied.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE2SJ040233"
+      }
+    },
+    {
+      "vin": "7MUFBABG8RV021022",
+      "year": 2024,
+      "name": "Toyota Corolla Cross Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 27808,
+      "mileage": 20243,
+      "city": "Show Low",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=12jw-MfDSSMBAg-KBAqoPZw%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=12jw-MfDSSMBAg-KBAqoPZw%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. Hatch Toyota original URL returned generic inventory, no vehicle details. Same-VIN alternatives searched; unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.hatchtoyota.com/auto/used-2024-toyota-corolla-cross-hybrid-se/127048427/"
+      }
+    },
+    {
+      "vin": "JF2GUSGD5T8207336",
+      "year": 2026,
+      "name": "Subaru Crosstrek Hybrid",
+      "trim": "Sport Hybrid",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 31280,
+      "mileage": 6799,
+      "city": "Peoria",
+      "state": "AZ",
+      "url": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: VIN-specific finance disclosure $31280 includes $699 processing. Must finance Wells Fargo; $3128 down; residential restrictions may apply; expires Jan1,2027. Unconditional cash price unknown. Not eligible for picks. Fee evidence: https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. VIN-specific finance disclosure $31280 includes $699 processing. Must finance Wells Fargo; $3128 down; residential restrictions may apply; expires Jan1,2027. Unconditional cash price unknown. Not eligible for picks.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility"
+      }
+    },
+    {
+      "vin": "JTDBCMFE9T3146426",
+      "year": 2026,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 21784,
+      "mileage": 23805,
+      "city": "Santa Ana",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE9T3146426/2026-toyota-corolla/",
+      "observedAt": "2026-12-24T14:08:28.360Z",
+      "fees": 85,
+      "priceBasis": "December24 live itemized unconditional total $21784 includes $85 mandatory dealer charges/add-ons once. Vehicle amount $21699. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE9T3146426/2026-toyota-corolla/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE9T3146426/2026-toyota-corolla/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/20142/26/64/JTDBCMFE9T3146426/001_2026121208.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Muse discovery independently rechecked. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE9T3146426/2026-toyota-corolla/"
+      }
+    },
+    {
+      "vin": "KNDCP3LE9S5306203",
+      "year": 2025,
+      "name": "Kia Niro Hybrid",
+      "trim": "LX",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 22280,
+      "mileage": 21429,
+      "city": "Tulare",
+      "state": "CA",
+      "url": "https://www.willtiesieraford.com/used------KNDCP3LE9S5306203",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Unconditional total $22280 = vehicle22158 + doc85 + electronicfiling37. No finance/trade condition shown. History unknown: bracketed generic seller template is not a history report. Fee evidence: https://www.willtiesieraford.com/used------KNDCP3LE9S5306203",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.willtiesieraford.com/used------KNDCP3LE9S5306203"
+      },
+      "imageUrl": "https://www.willtiesieraford.com/inventoryphotos/8135/kndcp3le9s5306203/ip/1.jpg?bg-color=FFFFFF&timestamp=2026-12-21T22%3A31%3A42Z&width=400+400w",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Unconditional total $22280 = vehicle22158 + doc85 + electronicfiling37. No finance/trade condition shown. History unknown: bracketed generic seller template is not a history report.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.willtiesieraford.com/used------KNDCP3LE9S5306203"
+      }
+    },
+    {
+      "vin": "2HGFE4F85SH308717",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 26050,
+      "mileage": 13228,
+      "city": "Burlingame",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F85SH308717/2025-honda-civic/",
+      "observedAt": "2026-12-24T14:07:49.875Z",
+      "fees": 172,
+      "priceBasis": "December24 live itemized unconditional total $26050 includes $172 mandatory dealer charges/add-ons once. Vehicle amount $25878. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F85SH308717/2025-honda-civic/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports fleet use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F85SH308717/2025-honda-civic/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/18934/17/87/2HGFE4F85SH308717/001_2026122005.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Muse discovery independently rechecked. Confirmed same-URL, same-inclusive-basis reduction $960 versus December23 $27010. AutoCheck Fleet Use conflicts with previously read CARFAX personal lease classification; prior CARFAX odometer13250 exceeds advertised13228. Usage/mileage discrepancy unresolved.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F85SH308717/2025-honda-civic/"
+      }
+    },
+    {
+      "vin": "JTDBCMFE4S3110500",
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE Hybrid",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 21984,
+      "mileage": 23679,
+      "city": "Norco",
+      "state": "CA",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE4S3110500",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Advertised $21984 includes dealer fees but numeric amount not captured. Current unconditional complete charge breakdown unresolved. History unknown. Fee evidence: https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE4S3110500",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE4S3110500"
+      },
+      "imageUrl": "https://autoimage.capitalone.com/dealer/2025-Toyota-Corolla-Hybrid_LE-JTDBCMFE4S3110500-dealersync_JTDBCMFE4S3110500_43987-601bd6a382c19afe2f21758da210cccc31f6f62fcea42d87da12e9ccb50895e0.jpg",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Advertised $21984 includes dealer fees but numeric amount not captured. Current unconditional complete charge breakdown unresolved. History unknown.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2025/Toyota/Corolla%2BHybrid/LE/JTDBCMFE4S3110500"
+      }
+    },
+    {
+      "vin": "KNDCB3LC5N5504715",
+      "year": 2022,
+      "name": "Kia Niro Hybrid",
+      "trim": "LXS",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 20427,
+      "mileage": 21218,
+      "city": "Reno",
+      "state": "NV",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2022/Kia/Niro/LXS/KNDCB3LC5N5504715",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Advertised $20427 includes dealer fees but numeric amount not captured. Current unconditional complete charge breakdown unresolved. History unknown. Fee evidence: https://www.capitalone.com/cars/vehicle-details/2022/Kia/Niro/LXS/KNDCB3LC5N5504715",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2022/Kia/Niro/LXS/KNDCB3LC5N5504715"
+      },
+      "imageUrl": "https://autoimage.capitalone.com/dealer/2022-KIA-Niro-LXS-KNDCB3LC5N5504715-dealercue_KNDCB3LC5N5504715_7453-2421cb3beb9b2156bbe1378c0d3d8d3a2b852ac6e592d5bbc04fa5b909c91d4b.jpg",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Advertised $20427 includes dealer fees but numeric amount not captured. Current unconditional complete charge breakdown unresolved. History unknown.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.capitalone.com/cars/vehicle-details/2022/Kia/Niro/LXS/KNDCB3LC5N5504715"
+      }
+    },
+    {
+      "vin": "KNDCP3LE1S5238723",
+      "year": 2025,
+      "name": "Kia Niro Hybrid",
+      "trim": "LX",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 21414,
+      "mileage": 30350,
+      "city": "Van Nuys",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale?#id=1LHVrgGhxjK47949PLsqF9g%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale?#id=1LHVrgGhxjK47949PLsqF9g%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. iSeeCars generic; Capital One alternative failed. Search snippets not substituted for an original ad.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale?#id=1LHVrgGhxjK47949PLsqF9g%3D%3D"
+      }
+    },
+    {
+      "vin": "KNDCP3LE1S5304316",
+      "year": 2025,
+      "name": "Kia Niro Hybrid",
+      "trim": "LX",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 21817,
+      "mileage": 29683,
+      "city": "Hemet",
+      "state": "CA",
+      "url": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Unconditional total $21817 = vehicle21695 + electronicfiling37 + doc85. No history report read; clean title/accidents/owners unknown. Fee evidence: https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316"
+      },
+      "imageUrl": "https://images.app.ridemotive.com/hcituxlvo8b89rd5pt6elvb0x8nt",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Unconditional total $21817 = vehicle21695 + electronicfiling37 + doc85. No history report read; clean title/accidents/owners unknown.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316"
+      }
+    },
+    {
+      "vin": "JTDBCMFE1T3133072",
+      "year": 2026,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE Hybrid",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 22172,
+      "mileage": 21975,
+      "city": "Tempe",
+      "state": "AZ",
+      "url": "https://www.iseecars.com/cars-for-sale#id=15PSO9FxgKyOrDw26ekXA-g%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=15PSO9FxgKyOrDw26ekXA-g%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. Bill Luke alternative first returned partial cached content then generic inventory; current price unavailable. Prior December22 quote not refreshed.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.billlukeautos.com/inventory/used-2026-toyota-corolla-hybrid-le-fwd-4d-sedan-jtdbcmfe1t3133072/"
+      }
+    },
+    {
+      "vin": "7MUFBABG0RV022956",
+      "year": 2024,
+      "name": "Toyota Corolla Cross Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 29010,
+      "mileage": 29834,
+      "city": "City of Industry",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1RnfPADsmyjiTecizrnlnhg%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=1RnfPADsmyjiTecizrnlnhg%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. Original dealer initially exposed matching VIN and29834miles, subsequent read redirected to inventory. Current quote/fees/history not confirmed; exact prior fields retain December22 observedAt.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.puentehillstoyota.com/auto/used-2024-toyota-corolla-cross-hybrid-se/127707595/"
+      }
+    },
+    {
+      "vin": "JTDBDMHE5R3011172",
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 23920,
+      "mileage": 22800,
+      "city": "Bellflower",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/",
+      "observedAt": "2026-12-24T14:08:42.285Z",
+      "fees": 80,
+      "priceBasis": "December24 live itemized unconditional total $23920 includes $80 mandatory dealer charges/add-ons once. Vehicle amount $23840. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 2,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/202715/72/11/JTDBDMHE5R3011172/001_2026121610.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Muse discovery independently rechecked. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/"
+      }
+    },
+    {
+      "vin": "JTDBCMFE6S3085177",
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 26998,
+      "mileage": 15380,
+      "city": "Scottsdale",
+      "state": "AZ",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/",
+      "observedAt": "2026-12-23T14:01:24.330Z",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/285152/77/51/JTDBCMFE6S3085177/001_2026122107.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/70229489. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/"
+      },
+      "seller": "CarMax Scottsdale"
+    },
+    {
+      "vin": "2HGFE4F80SH341933",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport Hybrid",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 25699,
+      "mileage": 28966,
+      "city": "Alhambra",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=146KN1YCDxEACX7oTe2n4zw%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=146KN1YCDxEACX7oTe2n4zw%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. iSeeCars generic and Wondries dealer URL redirected to search. No current VIN-specific ad content confirmed.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=146KN1YCDxEACX7oTe2n4zw%3D%3D"
+      }
+    },
+    {
+      "vin": "7FARS6H9XRE055095",
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 35076,
+      "mileage": 21394,
+      "city": "Van Nuys",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/",
+      "observedAt": "2026-12-24T14:06:36.986Z",
+      "fees": 122,
+      "priceBasis": "December24 live itemized unconditional total $35076 includes $122 mandatory dealer charges/add-ons once. Vehicle amount $34954. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/372460/95/50/7FARS6H9XRE055095/001_2026122409.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/"
+      }
+    },
+    {
+      "vin": "KNDCS3LF7R5124663",
+      "year": 2024,
+      "name": "Kia Niro Plug-In Hybrid",
+      "trim": "EX",
+      "type": "PHEV",
+      "drive": "FWD",
+      "price": 24427,
+      "mileage": 29274,
+      "city": "El Monte",
+      "state": "CA",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1THIn3JAdYQPbGk2NkV1b_w%3D%3D",
+      "observedAt": "2026-12-22",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Cached Muse December 22 price/mileage/location retained only to identify this failed or incomplete recheck. Current unconditional price and mandatory fees unresolved; not a fresh purchase quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=1THIn3JAdYQPbGk2NkV1b_w%3D%3D"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attribution: December 22 root listings.json. Original iSeeCars car URL reopened December 23 but returned a generic search page. Same-VIN alternatives searched; incomplete or failed evidence is described below. Not sold inferred. Original ElMonte VIN-specific ad retrieved from 3-day cached web content shows29274miles,EX,FWD,PHEV and heated seats. Current price absent. Prior24427price remains cached December22; no refreshed availability/title claim.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.cardinalewayhyundaiofelmonte.com/viewdetails/used/kndcs3lf7r5124663/2024-kia-niro-plug-in-hybrid-sport-utility?type=finance"
+      }
+    },
+    {
+      "vin": "KNDCP3LE1S5306289",
+      "year": 2025,
+      "name": "Kia Niro Hybrid",
+      "trim": "LX",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 21388,
+      "mileage": 38571,
+      "city": "Avondale",
+      "state": "AZ",
+      "url": "https://www.kengarffkiaavondale.com/inventory/certified-pre-owned-2025-kia-niro-lx-fwd-sport-utility-kndcp3le1s5306289/",
+      "observedAt": "2026-12-23",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Unconditional Ken Garff total $21388 = retail20790 + doc598, no finance/trade condition shown. Seller CPO claim; no title/accident report read. Fee evidence: https://www.kengarffkiaavondale.com/inventory/certified-pre-owned-2025-kia-niro-lx-fwd-sport-utility-kndcp3le1s5306289/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.kengarffkiaavondale.com/inventory/certified-pre-owned-2025-kia-niro-lx-fwd-sport-utility-kndcp3le1s5306289/"
+      },
+      "imageUrl": "https://content.homenetiol.com/2000292/2225252/0x0/09405c3d7f5d4077ac87ec5baaa2925f.jpg",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Unconditional Ken Garff total $21388 = retail20790 + doc598, no finance/trade condition shown. Seller CPO claim; no title/accident report read.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.kengarffkiaavondale.com/inventory/certified-pre-owned-2025-kia-niro-lx-fwd-sport-utility-kndcp3le1s5306289/"
+      }
+    },
+    {
+      "vin": "2HGFE4F83SH339836",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 28552,
+      "mileage": 26096,
+      "city": "Rancho Cordova",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/",
+      "observedAt": "2026-12-24T14:07:37.398Z",
+      "fees": 122,
+      "priceBasis": "December24 live itemized unconditional total $28552 includes $122 mandatory dealer charges/add-ons once. Vehicle amount $28430. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/18927/36/98/2HGFE4F83SH339836/001_2026121708.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/"
+      }
+    },
+    {
+      "vin": "JTHE9JBHXN2058079",
+      "year": 2022,
+      "name": "Lexus UX Hybrid",
+      "trim": "250h F SPORT",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 31199,
+      "mileage": 20391,
+      "city": "Lynnwood",
+      "state": "WA",
+      "url": "https://www.cargurus.com/details/462896236",
+      "observedAt": "2026-12-24",
+      "fees": 200,
+      "priceBasis": "Live CarGurus itemized total $31199 = listed vehicle30999 + documentary200. Seller reports all mandatory dealer fees included. Government taxes/registration extra; no finance/trade condition shown. Fee evidence https://www.cargurus.com/details/462896236",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "evidenceUrl": "https://www.cargurus.com/details/462896236"
+      },
+      "imageUrl": "https://static.cargurus.com/images/forsale/2026/10/29/15/15/2022_lexus_ux_hybrid-pic-6894829290504797488-1024x768.jpeg",
+      "notes": "Muse discovery independently rechecked live December24. VIN-matched CarGurus ad shows20391mi,AWDHEV,ownphoto,CarPlay, explicit AutoCheck clean title/0accidents/1owner; fee dialog30999+200=31199. Heat unlisted. No current maintenance documents inspected.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original CarGurus car page and itemized fee dialog opened live this run; subject to prior sale.",
+        "evidenceUrl": "https://www.cargurus.com/details/462896236"
+      },
+      "seller": "Silver Star Auto Sales"
+    },
+    {
+      "vin": "KNDCR3LF3P5052336",
+      "year": 2023,
+      "name": "Kia Niro Plug-In Hybrid",
+      "trim": "SX Touring",
+      "type": "PHEV",
+      "drive": "FWD",
+      "price": 23699,
+      "mileage": 36734,
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
+      "observedAt": "2026-12-24",
+      "fees": 699,
+      "priceBasis": "Unconditional selling price23699 includes doc699. PermaPlate999 and LoJack999 explicitly optional, not added. Government taxes/license extra. Fee evidence: https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "CARFAX personal lease",
+        "maintenance": "CARFAX regular oil-change history; September28,2026 oil/filter and July15 tires rotated. Brake-line repair recorded2026; service-contract claims require details.",
+        "evidenceUrl": "https://www.carfax.com/vehiclehistory/ar20/V4xFeADbwyRHZbzay5S0BKZ016VA3vKiGo7ww7OSN8XvEeElG261LmvnfNIB42yYiYT0GRQ9EVuxMQTdVu6ORSwW43JMzLgYKNo"
+      },
+      "imageUrl": "https://pictures.dealer.com/j/jeeponlycllc/0838/9be119ebb7b492845a68aee94aca8a9fx.jpg?imdensity=1&impolicy=downsize_bkpt&w=1024",
+      "notes": "Muse discovery independently reopened December24 on original Jeep Only ad and its full CARFAX. Same23699inclusive699doc/36734mi/FWD/PHEV; no title brands or accidents and1personalleaseowner. Ownfeaturelist heat/CarPlay. Regular oilchanges; brake-line repairs/serviceclaims need explanation. Optional999PermaPlate/999LoJack not added. Muse December22 candidate independently cross-checked against the original vehicle-specific URL today. Original iSeeCars returned generic search; alternative ad supplies this evidence. Unconditional selling price23699 includes doc699. PermaPlate999 and LoJack999 explicitly optional, not added. Government taxes/license extra. Full CARFAX opened today explicitly reports no title brands/accidents, 1personalleaseowner and regular oilchanges. Service contract claims and brake-line replacement/repair appear; repair scope unknown. No battery health test reviewed.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original VIN-specific dealer ad, itemized price and linked CARFAX title/accident report opened this run; unsold status unknown.",
+        "evidenceUrl": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions"
+      }
+    },
+    {
+      "vin": "4T3MWRFV2RU149204",
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 31998,
+      "mileage": 27542,
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/",
+      "observedAt": "2026-12-23T14:00:21.373Z",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/66561/04/92/4T3MWRFV2RU149204/001_2026122104.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/29211130. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV2RU149204/2024-toyota-rav4/"
+      },
+      "seller": "CarMax West Sahara"
+    },
+    {
+      "vin": "4T3MWRFV0RU147774",
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 29998,
+      "mileage": 38285,
+      "city": "Redlands",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/",
+      "observedAt": "2026-12-22T17:02:39.169Z",
+      "fees": null,
+      "priceBasis": "Cached prior observation: Prior December22 $29998 and exact mileage 38285 retained; today's CarMax page rounds mileage to 39K. Current complete mandatory charges unresolved; not a fresh unconditional quote.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFV0RU147774/2024-toyota-rav4/"
+      },
+      "imageUrl": null,
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. December23 TrueCar ad says unavailable; VIN-matched https://www.carmax.com/car/29099533 says on hold for another customer, reserved at CarMax Redlands. This is not evidence of sale. Physical location corrected from transfer destination. Cached exact price/mileage timestamp retained.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.carmax.com/car/29099533"
+      },
+      "seller": "CarMax Redlands"
+    },
+    {
+      "vin": "7FARS6H96RE004256",
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 35676,
+      "mileage": 16942,
+      "city": "Van Nuys",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/",
+      "observedAt": "2026-12-24T14:09:24.119Z",
+      "fees": 122,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/372460/56/42/7FARS6H96RE004256/001_2026120308.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "December24 live itemized unconditional total $35676 includes $122 mandatory dealer charges/add-ons once. Vehicle amount $35554. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/"
+      }
+    },
+    {
+      "vin": "2HKRS6H90RH804709",
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 34045,
+      "mileage": 23259,
+      "city": "Thousand Oaks",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/",
+      "observedAt": "2026-12-24T14:06:56.646Z",
+      "fees": 85,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/14383/09/47/2HKRS6H90RH804709/001_2026100120.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "December24 live itemized unconditional total $34045 includes $85 mandatory dealer charges/add-ons once. Vehicle amount $33960. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/"
+      }
+    },
+    {
+      "vin": "2HKRS6H98RH803324",
+      "year": 2024,
+      "name": "Honda CR-V Hybrid",
+      "trim": "Sport Touring",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 33512,
+      "mileage": 35436,
+      "city": "Lancaster",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/",
+      "observedAt": "2026-12-24T14:07:10.838Z",
+      "fees": 85,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/491448/24/33/2HKRS6H98RH803324/001_2026112007.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "December24 live itemized unconditional total $33512 includes $85 mandatory dealer charges/add-ons once. Vehicle amount $33427. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. Confirmed same-URL, same-inclusive-basis reduction $400 versus December23 $33912. CPO is seller claim. Generic warranty panel inconsistently mentions Audi; VIN-specific coverage unknown.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/"
+      }
+    },
+    {
+      "vin": "4T3LWRFV9RU140964",
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 32998,
+      "mileage": 18284,
+      "city": "Tucson",
+      "state": "AZ",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/",
+      "observedAt": "2026-12-23T14:00:12.521Z",
+      "fees": null,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/297673/64/09/4T3LWRFV9RU140964/001_2026112004.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/70277652. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3LWRFV9RU140964/2024-toyota-rav4/"
+      },
+      "seller": "CarMax Tucson East"
+    },
+    {
+      "vin": "4T3MWRFVXRU149810",
+      "year": 2024,
+      "name": "Toyota RAV4 Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "AWD",
+      "price": 30998,
+      "mileage": 26636,
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/",
+      "observedAt": "2026-12-23T14:00:17.000Z",
+      "fees": null,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/113224/10/98/4T3MWRFVXRU149810/001_2026121604.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/29210992. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/4T3MWRFVXRU149810/2024-toyota-rav4/"
+      },
+      "seller": "CarMax Centennial"
+    },
+    {
+      "vin": "2HGFE4F89SH343972",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 28998,
+      "mileage": 15784,
+      "city": "Las Vegas",
+      "state": "NV",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/",
+      "observedAt": "2026-12-23T14:00:35.881Z",
+      "fees": null,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/66561/72/39/2HGFE4F89SH343972/001_2026121906.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/29209941. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH343972/2025-honda-civic/"
+      },
+      "seller": "CarMax West Sahara"
+    },
+    {
+      "vin": "2HGFE4F89SH337878",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 27998,
+      "mileage": 28934,
+      "city": "Henderson",
+      "state": "NV",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/",
+      "observedAt": "2026-12-23T14:00:40.651Z",
+      "fees": null,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/5576/78/78/2HGFE4F89SH337878/001_2026121105.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "Cached prior observation: Live advertised vehicle price. TrueCar says no extra dealer fees, but CarMax quote assumes a purchase jurisdiction and excludes possible filing/emissions charges; all mandatory charges at physical pickup not established. Fees null; held outside verified picks. Optional transfer not included.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Independent research. Own feature list and AutoCheck history panel read live; history is attributed, not guaranteed complete. Ad visibility does not prove unsold status. Actual physical store independently checked on VIN-matched CarMax stock page https://www.carmax.com/car/29210901. Displayed California transfer destination is not the vehicle location. Optional shipping excluded; complete local fee applicability unresolved.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F89SH337878/2025-honda-civic/"
+      },
+      "seller": "CarMax Henderson"
+    },
+    {
+      "vin": "JTDBCMFE6RJ017631",
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "LE",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 26365,
+      "mileage": 18528,
+      "city": "Sherman Oaks",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/",
+      "observedAt": "2026-12-24T14:09:12.697Z",
+      "fees": 85,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/3385/31/76/JTDBCMFE6RJ017631/001_2026101704.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "December24 live itemized unconditional total $26365 includes $85 mandatory dealer charges/add-ons once. Vehicle amount $26280. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. ",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/"
+      }
+    },
+    {
+      "vin": "2HGFE4F87SH341234",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "type": "HEV",
+      "drive": "FWD",
+      "price": 29155,
+      "mileage": 31709,
+      "city": "San Francisco",
+      "state": "CA",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/",
+      "observedAt": "2026-12-24T14:08:03.474Z",
+      "fees": 2167,
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": true,
+        "carPlay": true
+      },
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": 1,
+        "use": "AutoCheck reports personal use.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/"
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/86769/34/12/2HGFE4F87SH341234/001_2026121004.jpg?auto=format&fit=crop&h=675&pad=0&w=1200",
+      "priceBasis": "December24 live itemized unconditional total $29155 includes $2167 mandatory dealer charges/add-ons once. Vehicle amount $26988. Government taxes/registration and travel extra. No unlocked discount, required financing or trade-in applied. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/",
+      "notes": "Original VIN-specific TrueCar ad personally reopened in browser December24; exact hybrid trim, location, mileage, own photo, own feature list, explicit AutoCheck history and itemized fees read. Unsold status unconfirmed. Independent research. Confirmed same-URL, same-inclusive-basis reduction $2512 versus December23 $31667. Mandatory CLEAR SHIELD1995 + EVR37 + emissions50 + doc85 =2167; included once. Other dealer website quotes previously conflicted; full TrueCar total used.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original ad, history panel and fee disclosure opened this run. Ad observation does not prove unsold status.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/"
+      }
+    },
+    {
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "history": {
+        "title": "branded",
+        "accidents": "reported",
+        "owners": null,
+        "evidenceUrl": "https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN"
+      },
+      "fees": null,
+      "imageUrl": "https://images.craigslist.org/00V0V_hiFvTh8agT_0CI0t2_600x450.jpg",
+      "drive": "Unknown",
+      "sellerType": "private",
+      "type": "HEV",
+      "observedAt": "2026-12-24",
+      "vin": null,
+      "listingId": "u8xBihBcYkW4om2ToNRShN",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport Touring",
+      "price": 23600,
+      "mileage": 24500,
+      "city": "Gresham",
+      "state": "OR",
+      "url": "https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN",
+      "priceBasis": "Private asking23600, fees null, no dealer fee check. Subject to seller confirmation.",
+      "notes": "Private by-owner original ad reopened today. Seller explicitly reports REBUILT title from right-side accident/scratches; repair severity/documents unverified. VIN absent. Never a verified pick.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original private ad opened through web retrieval this run;23600/24500mi and rebuilt title remain shown.",
+        "evidenceUrl": "https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN"
+      }
+    },
+    {
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.craigslist.org/view/d/tempe-2025-honda-civic-hybrid-sport/vgRv52MsKcng7XQaSPAom3"
+      },
+      "fees": null,
+      "imageUrl": null,
+      "drive": "Unknown",
+      "sellerType": "private",
+      "type": "HEV",
+      "observedAt": "2026-12-23",
+      "vin": null,
+      "listingId": "vgRv52MsKcng7XQaSPAom3",
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport Touring",
+      "price": 26900,
+      "mileage": 25000,
+      "city": "Tempe",
+      "state": "AZ",
+      "url": "https://www.craigslist.org/view/d/tempe-2025-honda-civic-hybrid-sport/vgRv52MsKcng7XQaSPAom3",
+      "priceBasis": "Cached prior observation: Cached original-ad web content read this run showed26900 and approximately25000miles; current live page deleted by author. These are stale seller figures, not a fresh purchase quote. Private fees null.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Cached seller claimed one owner/clean title; deer collision January2026 with moderatefrontdamage claimedrepaired; creditunionlien disclosed. December23 live page explicitly deleted by author. Not evidence of sale; removed from candidates.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.craigslist.org/view/d/tempe-2025-honda-civic-hybrid-sport/vgRv52MsKcng7XQaSPAom3"
+      }
+    },
+    {
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.sfhonda.com/inventory/used-2026-honda-civic-hybrid-sport-touring-fwd-5d-hatchback-19xfl4h99te003986/"
+      },
+      "fees": null,
+      "imageUrl": null,
+      "drive": "FWD",
+      "sellerType": "dealer",
+      "type": "HEV",
+      "observedAt": "2026-12-23",
+      "vin": "19XFL4H99TE003986",
+      "year": 2026,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport Touring Hatchback",
+      "price": 31622,
+      "mileage": 3041,
+      "city": "San Francisco",
+      "state": "CA",
+      "seller": "San Francisco Honda",
+      "url": "https://www.sfhonda.com/inventory/used-2026-honda-civic-hybrid-sport-touring-fwd-5d-hatchback-19xfl4h99te003986/",
+      "priceBasis": "Cached prior observation: Original dealer web total31622=31500+85doc+37EVR, but disclaimer leaves emission testing charge unspecified. fees:null because total mandatory charges not fully established. Beforegovernmenttax/registration.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. New independent vehicle compared with accessible December22 archive. Original VIN-specific dealer web ad read today; dealer browser humanverificationblocked on same site. Seller claims1localowner and oil/filter/cabinservice; no fullhistoryreport checked. Historyunknown; notdailyverified.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.sfhonda.com/inventory/used-2026-honda-civic-hybrid-sport-touring-fwd-5d-hatchback-19xfl4h99te003986/"
+      }
+    },
+    {
+      "observedAt": "2026-12-22",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.pacifichonda.com/inventory/certified-used-2025-honda-civic-hybrid-sport-fwd-4d-sedan-2hgfe4f81sh315258/"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.pacifichonda.com/inventory/certified-used-2025-honda-civic-hybrid-sport-fwd-4d-sedan-2hgfe4f81sh315258/"
+      },
+      "year": 2025,
+      "name": "Honda Civic Hybrid",
+      "trim": "Sport",
+      "vin": "2HGFE4F81SH315258",
+      "drive": "FWD",
+      "price": 28920,
+      "mileage": 17904,
+      "city": "San Diego",
+      "state": "CA",
+      "seller": "Pacific Honda",
+      "url": "https://www.pacifichonda.com/inventory/certified-used-2025-honda-civic-hybrid-sport-fwd-4d-sedan-2hgfe4f81sh315258/",
+      "imageUrl": "https://vehicle-images.carscommerce.inc/52fb-110007003/2HGFE4F81SH315258/cebc70c769f1be6ade03cd48292b5493.jpg",
+      "priceBasis": "Cached prior observation: Opened December22 two-day cached original ad: $28,798+$85doc+$37filing=$28,920; possible $50 emissions charge and contradictory SanDiegoCounty-resident restriction versus all-buyers boilerplate. Full mandatory fees and unconditional out-of-area price unresolved; fees null.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. CPO/one-owner/CleanCARFAX are seller claims, not explicit clean-title/zero-accident proof. Cache age two days; original source update time unknown. December23 original reopen returned last-week cached ad; not fresh verification. SanDiegoCounty restriction and unknown emissions charges remain unresolved.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "observedAt": "2026-12-23",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.wilsonvilletoyota.com/inventory/used-2024-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe7r3038105/"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.wilsonvilletoyota.com/inventory/used-2024-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe7r3038105/"
+      },
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "XLE",
+      "vin": "JTDBCMFE7R3038105",
+      "drive": "FWD",
+      "price": 25190,
+      "mileage": 16239,
+      "city": "Wilsonville",
+      "state": "OR",
+      "seller": "Wilsonville Toyota",
+      "url": "https://www.wilsonvilletoyota.com/inventory/used-2024-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe7r3038105/",
+      "priceBasis": "Cached prior observation: Original ad NoBull total25190 including205doc processing, governmenttax/registrationextra. No college/militaryrebate deducted. Financingexample notcashpurchasecondition. Fee evidence https://www.wilsonvilletoyota.com/inventory/used-2024-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe7r3038105/",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Archived December22 lead retried. Dealer page now explicitly itemizes205doc within25190 total; prior24985didnot establishallfees. Not a defensible dailypriceincrease comparison because basis changed. CPOsellerclaim; explicit title/accidents report unavailable.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "imageUrl": null
+    },
+    {
+      "year": 2025,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "XLE",
+      "type": "HEV",
+      "vin": "JTDBCMFE6SJ043314",
+      "drive": "FWD",
+      "price": 25942,
+      "fees": null,
+      "mileage": 20735,
+      "city": "Sandy",
+      "state": "OR",
+      "seller": "Dick Hannah Ford",
+      "url": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/",
+      "imageUrl": "https://vehicle-images.carscommerce.inc/d10d-110010035/JTDBCMFE6SJ043314/ff03b067cb99bbee84904d46ade85d2e.jpg",
+      "observedAt": "2026-12-23",
+      "priceBasis": "Cached prior observation: Advertised retail total. Dealer lists negotiable documentation of $200 for WA residents or $250 for OR residents including an optional $35 electronic charge. Mandatory fee for buyer not established.",
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.dickhannahford.com/inventory/used-2025-toyota-corolla-hybrid-xle-fwd-4d-sedan-jtdbcmfe6sj043314/"
+      },
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Dealer describes a one-owner CARFAX. No explicit clean-title or accident count confirmed from a history report. Confirm fees and title. December23 reopened original web ad25942/20735miles. Total includes documentation200WA/250OR; AZfeeunknown. Owner1is sellerclaim, history.owners null. Heatunlisted. OwnCarPlaylistread.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "observedAt": "2026-12-23",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.portorchardford.com/inventory/used-2023-ford-escape-hybrid-platinum-awd-4d-sport-utility-1fmcu9jz4pub43874/"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.portorchardford.com/inventory/used-2023-ford-escape-hybrid-platinum-awd-4d-sport-utility-1fmcu9jz4pub43874/"
+      },
+      "year": 2023,
+      "name": "Ford Escape Hybrid",
+      "trim": "Platinum",
+      "vin": "1FMCU9JZ4PUB43874",
+      "drive": "AWD",
+      "price": 27381,
+      "mileage": 19466,
+      "city": "Port Orchard",
+      "state": "WA",
+      "seller": "Port Orchard Ford",
+      "url": "https://www.portorchardford.com/inventory/used-2023-ford-escape-hybrid-platinum-awd-4d-sport-utility-1fmcu9jz4pub43874/",
+      "imageUrl": "https://vehicle-images.carscommerce.inc/bf87-110008703/1FMCU9JZ4PUB43874/8503b8aeb07e252b017b2da3fe537b3b.jpg",
+      "priceBasis": "Cached prior observation: Dealer $27,381 with $200 doc line; footer says up to$200 may be added and accessories may be unreflected. Inclusion/full mandatory total and residency restrictions unresolved, fees null; no forced financing/trade proven.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Fresh original ad; seller CPO/CleanCARFAX/one-owner claims. Explicit title/accident report not accessed; not inferred. December23 originalad27381,19466mi,AWDhybrid,heatseen.200docline withambiguous inclusion/footeraccessories leaves feesnull.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "observedAt": "2026-12-23",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.i-5dodge.com/used-Chehalis-2023-Ford-Escape%2BHybrid-ST%2BLine-1FMCU0MZXPUB41554"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.i-5dodge.com/used-Chehalis-2023-Ford-Escape%2BHybrid-ST%2BLine-1FMCU0MZXPUB41554"
+      },
+      "year": 2023,
+      "name": "Ford Escape Hybrid",
+      "trim": "ST-Line",
+      "vin": "1FMCU0MZXPUB41554",
+      "drive": "FWD",
+      "price": 22890,
+      "mileage": 0,
+      "city": "Chehalis",
+      "state": "WA",
+      "seller": "I-5 Chrysler Jeep Dodge Ram Fiat",
+      "url": "https://www.i-5dodge.com/used-Chehalis-2023-Ford-Escape%2BHybrid-ST%2BLine-1FMCU0MZXPUB41554",
+      "imageUrl": "https://www.i-5dodge.com/inventoryphotos/16841/1fmcu0mzxpub41554/ip/1.jpg?bg-color=FFFFFF&timestamp=2026-12-16T01%3A33%3A02Z&width=400+400w",
+      "priceBasis": "Cached prior observation: Original ad $22,690 + $200doc=$22,890. Government charges extra; no specific financing/trade condition established.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Ad explicitly displays odometer0 on a used2023: recorded as advertised placeholder, actual mileage UNKNOWN, not established zero. Seller oneowner/CleanCARFAX, no explicit title/accident report. Not eligible until real mileage established. December23reopenstilldisplays0-mileplaceholder; actualusedmileageUNKNOWN. Numeric0recordsonlyadplaceholder,nevereligible. Total22890includes200doc.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "observedAt": "2026-12-22",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.mercedhyundai.com/used-Merced-2024-Kia-Sportage%2BHybrid-EX-KNDPVCDG9R7152517"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.mercedhyundai.com/used-Merced-2024-Kia-Sportage%2BHybrid-EX-KNDPVCDG9R7152517"
+      },
+      "year": 2024,
+      "name": "Kia Sportage Hybrid",
+      "trim": "EX",
+      "vin": "KNDPVCDG9R7152517",
+      "drive": "AWD",
+      "price": 28972,
+      "mileage": 18534,
+      "city": "Merced",
+      "state": "CA",
+      "seller": "Merced Hyundai",
+      "url": "https://www.mercedhyundai.com/used-Merced-2024-Kia-Sportage%2BHybrid-EX-KNDPVCDG9R7152517",
+      "imageUrl": "https://www.mercedhyundai.com/inventoryphotos/18610/kndpvcdg9r7152517/ip/1.jpg?bg-color=FFFFFF&timestamp=2026-11-30T00%3A40%3A58Z&width=400+400w",
+      "priceBasis": "Cached prior observation: December22 dealer $28,800+$85doc+$37EVR+$50smog=$28,972. Do not doublecharge generic footer doc. No proven financing/trade/downpayment condition; government fees extra.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Seller badge reduced$3,000sinceDec21, not independent comparable history and not called confirmed daily price drop. No explicit title/accident report accessed. December23originalreadreturnedmonth-oldcache28972/18549mi; prior18534exactquote retainedwithoutfreshening. Featuresheat/CarPlayseeninownlist. No currenttitle/accidentreport.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "observedAt": "2026-12-22",
+      "type": "HEV",
+      "rows": 2,
+      "fees": null,
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.glendalealfaromeo.com/used-Glendale-2024-Hyundai-Tucson%2BHybrid-SEL%2BConvenience-KM8JCCD1XRU150487"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.glendalealfaromeo.com/used-Glendale-2024-Hyundai-Tucson%2BHybrid-SEL%2BConvenience-KM8JCCD1XRU150487"
+      },
+      "year": 2024,
+      "name": "Hyundai Tucson Hybrid",
+      "trim": "SEL Convenience",
+      "vin": "KM8JCCD1XRU150487",
+      "drive": "AWD",
+      "price": 25498,
+      "mileage": 33647,
+      "city": "Glendale",
+      "state": "CA",
+      "seller": "Alfa Romeo of Glendale / Glendale Dodge Chrysler Jeep",
+      "url": "https://www.glendalealfaromeo.com/used-Glendale-2024-Hyundai-Tucson%2BHybrid-SEL%2BConvenience-KM8JCCD1XRU150487",
+      "imageUrl": "https://www.glendalealfaromeo.com/inventoryphotos/15761/km8jccd1xru150487/ip/1.jpg?bg-color=FFFFFF&timestamp=2026-09-28T13%3A38%3A39Z&width=400+400w",
+      "priceBasis": "Cached prior observation: Ad $25,498 labelled bothInternetPrice andTotalPrice, with+$85doc/+$37filing. Inclusion arithmetic ambiguous, full fee total unresolved, fees null. Seller says no mandatory add-ons; no financing/trade condition proven.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Seller OneOwner/CleanCARFAX does not establish explicit reported clean title or no accident history. Not daily-pick ready. December23originalretrievalreturnedmonth-oldcache26614/33647mi; oldDec22quote25498 retained. Uncomparablecachedquotes notcalledpricechange; mandatoryfee inclusionstillunclear.",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      }
+    },
+    {
+      "year": 2026,
+      "name": "Kia Niro Hybrid",
+      "trim": "LX",
+      "type": "HEV",
+      "vin": "KNDCP3LE5T5363600",
+      "price": 20495,
+      "mileage": 8400,
+      "city": "Pasadena",
+      "state": "CA",
+      "drive": "FWD",
+      "url": "https://www.iseecars.com/cars-for-sale#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D",
+      "observedAt": "2026-12-21",
+      "fees": null,
+      "priceBasis": "Cached prior observation: MuseDecember21advertised$20,495/8,400mi, not a newly verified current dealer quote. Mandatory fees unknown.",
+      "notes": "December24 attempted original-ad recheck; current unconditional quote, complete fees/history and availability not newly established. Prior details below are historical, not fresh facts. Muse attributed lead cross-checkedDecember22 against opened archival BidCarsCopartVINpage: Sept28auction,8,353mi,rear/all-overdamage,$11,700winningbid. Auction sale is historical, NOT current retail sale/unavailability. Branded title not established by certificate-of-titleCA label; actual title/repair history needs independent report. Do not accept Muse0accidents claim as verified. December23originaliSeeCarsgeneric; sameVINsearchfoundonlyindirectretail/auctionreferences, nocurrentoriginalretailadconfirmed. No new availability/sale/clean-title claim.",
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null,
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D"
+      },
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "December24 original URL recheck attempted. Web retrieval was inaccessible, redirected, cached or incomplete; prior exact numeric fields and observedAt retained, not refreshed.",
+        "evidenceUrl": "https://www.iseecars.com/cars-for-sale#id=1UJLeDHf1hz--s2Rz7jrSgA%3D%3D"
+      },
+      "sellerType": null,
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "imageUrl": null
+    },
+    {
+      "vin": "1FMCU0MZ4PUA40669",
+      "year": 2023,
+      "name": "Ford Escape Hybrid",
+      "trim": "ST-Line",
+      "type": "HEV",
+      "price": 23591,
+      "mileage": 23454,
+      "drive": "FWD",
+      "city": "Montclair",
+      "state": "CA",
+      "seller": "Westcoast Auto Sales",
+      "sellerType": "dealer",
+      "url": "https://car.ms/en/vehicledetail/85c76f17-68de-4481-bbe3-7cee5092415f/",
+      "observedAt": "2026-12-24",
+      "fees": null,
+      "imageUrl": null,
+      "features": {
+        "heatedSeats": null,
+        "carPlay": null
+      },
+      "history": {
+        "title": "unknown",
+        "accidents": "unknown",
+        "owners": null
+      },
+      "priceBasis": "Original vehicle-specific secondary Car.ms ad23591; mandatorydealerchargesunknown. Muse19774quote not independently substantiated. FactoryengineGas/ElectricHybrid conflicts with genericGasolinefuel label.",
+      "notes": "Muse candidate personally cross-checked at VIN-matched secondaryvehiclead. Montclair from actual dealer address, not LosAngelessearchbreadcrumb. Hybridclassificationcontradiction,fees/historyunresolved; no pick.",
+      "verification": {
+        "status": "awaiting_verification",
+        "note": "Specific secondary ad opened today but originaliSeeCarsgeneric and primarysellerquote/historyunavailable.",
+        "evidenceUrl": "https://car.ms/en/vehicledetail/85c76f17-68de-4481-bbe3-7cee5092415f/"
+      }
+    }
+  ]
+}
