@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T14:17:14.992Z",
+  "generatedAt": "2026-12-24T20:38:55.993Z",
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-24T14:17:14.992Z",
+      "lastAttemptAt": "2026-12-24T20:38:55.993Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-24T14:17:14.992Z",
+      "lastSuccessAt": "2026-12-24T20:38:55.993Z",
       "reportDate": "2026-12-24",
       "error": null,
       "imported": 1193,
@@ -164,10 +164,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-24T14:17:14.992Z",
+      "lastSuccessAt": "2026-12-24T20:38:55.993Z",
       "reportDate": "2026-12-24",
       "error": null,
-      "lastAttemptAt": "2026-12-24T14:17:14.992Z",
+      "lastAttemptAt": "2026-12-24T20:38:55.993Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -175,7 +175,7 @@
         "originSha256": "2ff47ecd8013b51a7afd3cd0aa8013780f663f05a7b0bbee57d93e382985a75d",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "b14fb2493f6e978d2b3ea5ce16b6b0ee13af4591"
+        "triggerRevision": "7f9f950ecfd4a2556c598fb428e51c7df3ee105d"
       },
       "lastExportAt": "2026-12-24T14:15:44Z",
       "imported": 44,
@@ -196,33 +196,33 @@
     "active": 1159,
     "stale": 676,
     "archived": 33,
-    "verified": 155,
-    "awaitingVerification": 1004,
+    "verified": 158,
+    "awaitingVerification": 1001,
     "outsideCriteria": 359,
     "qualifyingActive": 1090
   },
   "photos": {
-    "checkedAt": "2026-12-24T14:17:14.992Z",
+    "checkedAt": "2026-12-24T20:38:55.993Z",
     "attempted": 45,
     "collected": 0,
     "retained": 1835,
     "archivedSkipped": 33,
     "skippedExistingPhotos": 933,
-    "skippedRecentAttempt": 135,
-    "eligible": 767,
-    "deferred": 722,
+    "skippedRecentAttempt": 90,
+    "eligible": 812,
+    "deferred": 767,
     "withPhotos": 949,
     "withoutPhotos": 886,
     "outcomes": {
       "collected": 0,
-      "no_source": 20,
-      "no_photos": 22,
-      "inaccessible": 3
+      "no_source": 39,
+      "no_photos": 2,
+      "inaccessible": 4
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 3728
+    "elapsedMs": 719
   },
   "alerts": []
 }
