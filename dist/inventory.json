@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:33:06.194Z",
-  "revision": "cbd4b2d74595e2144add12aaba53f764210d78e4",
+  "generatedAt": "2026-12-25T23:12:57.871Z",
+  "revision": "9878e1e70ce0c74b495eef460bf25a4076b975fe",
   "vehicles": [
     {
       "id": "KNDCP3LE5T5363600",
@@ -1229,7 +1229,7 @@
       "evidence": null,
       "verification": {
         "result": "observed",
-        "checkedAt": "2026-12-25T20:33:06.194Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "url": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
         "finalUrl": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
         "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
@@ -1602,6 +1602,13 @@
         {
           "result": "observed",
           "checkedAt": "2026-12-25T14:22:46.864Z",
+          "url": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
+          "finalUrl": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
+          "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
+        },
+        {
+          "result": "observed",
+          "checkedAt": "2026-12-25T20:33:06.194Z",
           "url": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
           "finalUrl": "https://www.peoriasubaru.com/viewdetails/used/jf2gusgd5t8207336/2026-subaru-crosstrek-sport-utility",
           "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
@@ -4362,11 +4369,11 @@
       },
       "evidence": null,
       "verification": {
-        "result": "inaccessible",
-        "checkedAt": "2026-12-25T20:33:06.194Z",
+        "result": "observed",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "url": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
-        "httpStatus": 502,
-        "reason": "Request failed; availability unknown."
+        "finalUrl": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
+        "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
       },
       "historySource": "Muse JSON feed; history claims attributed to its report",
       "historyDate": "2026-12-23",
@@ -4632,6 +4639,13 @@
           "url": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
           "finalUrl": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
           "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
+        },
+        {
+          "result": "inaccessible",
+          "checkedAt": "2026-12-25T20:33:06.194Z",
+          "url": "https://peddernissan.com/inventory/Used-2025-Kia-Niro-LX-KNDCP3LE1S5304316",
+          "httpStatus": 502,
+          "reason": "Request failed; availability unknown."
         }
       ],
       "priceConflicts": [
@@ -8943,11 +8957,11 @@
       },
       "evidence": null,
       "verification": {
-        "result": "observed",
-        "checkedAt": "2026-12-25T20:33:06.194Z",
+        "result": "inaccessible",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "url": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
-        "finalUrl": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
-        "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
+        "httpStatus": 403,
+        "reason": "Access restricted; availability unknown."
       },
       "historySource": "Muse JSON feed; history claims attributed to its report",
       "historyDate": "2026-12-24",
@@ -9293,6 +9307,13 @@
           "url": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
           "httpStatus": 403,
           "reason": "Access restricted; availability unknown."
+        },
+        {
+          "result": "observed",
+          "checkedAt": "2026-12-25T20:33:06.194Z",
+          "url": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
+          "finalUrl": "https://www.jeeponly.com/used/Kia/2023-Kia-Niro-Plug-In-Hybrid-for-sale-las-vegas-nv-879c37bcac1838ffae3a022a29a92010.htm?autoOpen=true&route=paymentOptions",
+          "reason": "Direct seller page contains the matching VIN. Availability and current price still require seller confirmation."
         }
       ],
       "priceConflicts": [
@@ -14905,7 +14926,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -18617,7 +18638,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -35315,7 +35336,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -35921,7 +35942,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -36086,7 +36107,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -36524,7 +36545,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -39007,7 +39028,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -39426,7 +39447,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -39795,7 +39816,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -46120,7 +46141,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -46892,7 +46913,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -48629,7 +48650,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -49180,7 +49201,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -49782,7 +49803,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -52777,7 +52798,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -53290,7 +53311,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -54629,7 +54650,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -54794,7 +54815,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -55367,7 +55388,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -57020,7 +57041,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -57423,7 +57444,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -57619,7 +57640,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -58029,7 +58050,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -59839,7 +59860,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -61290,7 +61311,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -61486,7 +61507,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -61682,7 +61703,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -62542,7 +62563,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -62738,7 +62759,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -62934,7 +62955,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -64175,7 +64196,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -67616,7 +67637,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -70218,7 +70239,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -70414,7 +70435,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -73874,7 +73895,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -74070,7 +74091,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -74266,7 +74287,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -74431,7 +74452,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -74627,7 +74648,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -76425,13 +76446,13 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_photos",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": "https://www.facebook.com/marketplace/item/1547917777373609",
         "reason": "The source redirected away from the original vehicle listing.",
         "stats": {
           "sources": 1,
           "requests": 2,
-          "htmlBytes": 373412,
+          "htmlBytes": 373749,
           "imageBytes": 0
         }
       },
@@ -76823,7 +76844,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "JF2SLSED6SH456128",
@@ -77434,7 +77467,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "KNDCP3LE1T5377557",
@@ -78377,7 +78422,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -78432,7 +78477,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -78542,7 +78587,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -78597,7 +78642,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -78707,7 +78752,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -78762,7 +78807,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -78903,7 +78948,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -78960,7 +79005,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -79099,7 +79144,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -79154,7 +79199,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -79327,7 +79372,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "JTDBCMFE0S3079052",
@@ -79703,7 +79760,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -80225,7 +80282,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -80280,7 +80337,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -80870,7 +80927,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -80925,7 +80982,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -81066,7 +81123,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -81121,7 +81178,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T20:38:55.993Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -81262,7 +81319,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -81319,7 +81376,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -81427,7 +81484,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -81484,7 +81541,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -81623,7 +81680,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -81680,7 +81737,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -83180,7 +83237,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -83530,7 +83587,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -83587,7 +83644,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -83726,7 +83783,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -83783,7 +83840,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -83964,7 +84021,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -84109,7 +84166,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -84166,7 +84223,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -84649,7 +84706,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -84706,7 +84763,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -85348,7 +85405,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -85493,7 +85550,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -85550,7 +85607,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -85689,7 +85746,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -85746,7 +85803,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -85885,7 +85942,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -85942,7 +85999,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -86388,7 +86445,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -86533,7 +86590,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -86590,7 +86647,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -87420,7 +87477,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -87477,7 +87534,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -87616,7 +87673,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -87673,7 +87730,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -87812,7 +87869,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -87869,7 +87926,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -88280,7 +88337,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "JF2SLSED4SH448058",
@@ -89016,7 +89085,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -89073,7 +89142,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -89212,7 +89281,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -89269,7 +89338,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -89408,7 +89477,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -89465,7 +89534,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -89573,7 +89642,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -89628,7 +89697,7 @@
       },
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -89769,7 +89838,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -89826,7 +89895,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -90231,7 +90300,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_source",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": null,
+        "reason": "No supported original direct listing URL is available.",
+        "stats": {
+          "sources": 0,
+          "requests": 0,
+          "htmlBytes": 0,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "muse-1eh5b2l",
@@ -90361,7 +90442,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -90418,7 +90499,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -90557,7 +90638,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -90614,7 +90695,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -90753,7 +90834,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -90810,7 +90891,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -91160,7 +91241,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -91217,7 +91298,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -91599,7 +91680,19 @@
         "reason": "Matches the buyer criteria for hybrid type, model, year, mileage, price and location criteria; history still needs review."
       },
       "verificationHistory": [],
-      "priceConflicts": []
+      "priceConflicts": [],
+      "photoImport": {
+        "status": "no_photos",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
+        "sourceUrl": "https://www.iseecars.com/cars-for-sale#id=1Jl9BzA0Or98tvEwff9uVeA%3D%3D",
+        "reason": "The source redirected away from the original vehicle listing.",
+        "stats": {
+          "sources": 1,
+          "requests": 1,
+          "htmlBytes": 349351,
+          "imageBytes": 0
+        }
+      }
     },
     {
       "id": "JF2SLSRD1SH429414",
@@ -92151,7 +92244,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -92208,7 +92301,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -92347,7 +92440,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -92404,7 +92497,7 @@
       "priceConflicts": [],
       "photoImport": {
         "status": "no_source",
-        "checkedAt": "2026-12-24T23:16:51.267Z",
+        "checkedAt": "2026-12-25T23:12:57.871Z",
         "sourceUrl": null,
         "reason": "No supported original direct listing URL is available.",
         "stats": {
@@ -92512,7 +92605,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -92708,7 +92801,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -92904,7 +92997,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -94675,7 +94768,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -94840,7 +94933,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -95005,7 +95098,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -95201,7 +95294,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -95397,7 +95490,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -96241,7 +96334,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -96651,7 +96744,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -98433,7 +98526,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -98629,7 +98722,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -98825,7 +98918,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -100778,7 +100871,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -100974,7 +101067,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -103698,7 +103791,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -104846,7 +104939,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105042,7 +105135,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105238,7 +105331,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105434,7 +105527,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105599,7 +105692,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105795,7 +105888,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -105960,7 +106053,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -106472,7 +106565,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -106637,7 +106730,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -107610,7 +107703,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -108284,7 +108377,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -108480,7 +108573,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -110760,7 +110853,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -113755,7 +113848,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -113951,7 +114044,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -114147,7 +114240,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -116094,7 +116187,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -116290,7 +116383,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -118471,7 +118564,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -118636,7 +118729,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -121334,7 +121427,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -121530,7 +121623,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -123524,7 +123617,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -123720,7 +123813,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -124140,7 +124233,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -125851,7 +125944,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -126047,7 +126140,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -127429,7 +127522,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -127625,7 +127718,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": -346,
@@ -127825,7 +127918,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -129961,7 +130054,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -130630,7 +130723,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -131013,7 +131106,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -132083,7 +132176,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -132279,7 +132372,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -133377,7 +133470,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -133573,7 +133666,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -134644,7 +134737,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -134840,7 +134933,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -135036,7 +135129,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -138295,7 +138388,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -138491,7 +138584,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -140302,7 +140395,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -140498,7 +140591,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -141670,7 +141763,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -143102,7 +143195,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -143298,7 +143391,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -143494,7 +143587,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -143949,7 +144042,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -145619,7 +145712,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -145815,7 +145908,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -146011,7 +146104,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -147101,7 +147194,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -148507,7 +148600,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -150254,7 +150347,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -150450,7 +150543,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -152953,7 +153046,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -153149,7 +153242,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -153345,7 +153438,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -153516,7 +153609,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -155214,7 +155307,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -155410,7 +155503,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -159151,7 +159244,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -159316,7 +159409,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -159512,7 +159605,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -159708,7 +159801,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -159904,7 +159997,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -162638,7 +162731,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -163021,7 +163114,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -165096,7 +165189,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -165292,7 +165385,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -165494,7 +165587,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -165690,7 +165783,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -167771,7 +167864,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -167967,7 +168060,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -169836,7 +169929,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -170032,7 +170125,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -171115,7 +171208,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -175010,7 +175103,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -175175,7 +175268,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -175371,7 +175464,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -175567,7 +175660,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -178431,7 +178524,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -180049,7 +180142,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -180245,7 +180338,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -180441,7 +180534,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -180637,7 +180730,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -180802,7 +180895,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -182599,7 +182692,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -183008,7 +183101,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -183204,7 +183297,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -183400,7 +183493,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -185123,7 +185216,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -186872,7 +186965,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -187037,7 +187130,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -189648,7 +189741,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -189844,7 +189937,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -190009,7 +190102,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -190205,7 +190298,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -191299,7 +191392,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -194054,7 +194147,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -194219,7 +194312,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -194415,7 +194508,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -194611,7 +194704,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -195658,7 +195751,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -198418,7 +198511,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -198614,7 +198707,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -198810,7 +198903,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -199006,7 +199099,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -199576,7 +199669,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -205878,7 +205971,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -206074,7 +206167,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -206270,7 +206363,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -206466,7 +206559,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -206662,7 +206755,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -206827,7 +206920,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -208505,7 +208598,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -208915,7 +209008,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -209111,7 +209204,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -209307,7 +209400,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -209503,7 +209596,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -209699,7 +209792,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -211684,7 +211777,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -211880,7 +211973,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -212076,7 +212169,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -214794,7 +214887,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -214990,7 +215083,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -215186,7 +215279,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -217702,7 +217795,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -217898,7 +217991,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -218094,7 +218187,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -221468,7 +221561,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -221664,7 +221757,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -221860,7 +221953,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -222056,7 +222149,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -222252,7 +222345,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -224160,7 +224253,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -224356,7 +224449,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -226505,7 +226598,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -226701,7 +226794,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -226897,7 +226990,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -227093,7 +227186,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -227289,7 +227382,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -227454,7 +227547,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -227619,7 +227712,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -228944,7 +229037,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -229109,7 +229202,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -229305,7 +229398,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -230644,7 +230737,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -230840,7 +230933,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -231036,7 +231129,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -233042,7 +233135,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -233238,7 +233331,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -236708,7 +236801,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -236904,7 +236997,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -238834,7 +238927,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -239030,7 +239123,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -240304,7 +240397,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -240500,7 +240593,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -240696,7 +240789,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -242216,7 +242309,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -242412,7 +242505,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -242608,7 +242701,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -242773,7 +242866,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -242969,7 +243062,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -244099,7 +244192,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -244295,7 +244388,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -244491,7 +244584,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -245500,7 +245593,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -245665,7 +245758,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -247035,7 +247128,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -247231,7 +247324,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -249067,7 +249160,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -249263,7 +249356,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -251925,7 +252018,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -252121,7 +252214,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -252317,7 +252410,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -252513,7 +252606,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -252709,7 +252802,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -252905,7 +252998,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -253101,7 +253194,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -254756,7 +254849,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -256624,7 +256717,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -256820,7 +256913,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -257016,7 +257109,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -257181,7 +257274,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -257377,7 +257470,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -258686,7 +258779,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -258851,7 +258944,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -260142,7 +260235,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -260338,7 +260431,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -260721,7 +260814,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -262425,7 +262518,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -263569,7 +263662,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -263765,7 +263858,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -263961,7 +264054,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -264157,7 +264250,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -264353,7 +264446,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -264549,7 +264642,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -266698,7 +266791,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -266894,7 +266987,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -267059,7 +267152,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -269309,7 +269402,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -269719,7 +269812,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -269915,7 +270008,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -272176,7 +272269,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -272372,7 +272465,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -273614,7 +273707,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -275443,7 +275536,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -275639,7 +275732,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -276984,7 +277077,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -277363,7 +277456,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -277559,7 +277652,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -277724,7 +277817,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -280234,7 +280327,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -280430,7 +280523,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -280626,7 +280719,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -282486,7 +282579,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -282682,7 +282775,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -284203,7 +284296,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -284399,7 +284492,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -286014,7 +286107,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -286210,7 +286303,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -288364,7 +288457,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -288560,7 +288653,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -289444,7 +289537,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -289640,7 +289733,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -291165,7 +291258,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -291361,7 +291454,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -291557,7 +291650,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -293044,7 +293137,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -293240,7 +293333,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -293436,7 +293529,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -294694,7 +294787,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -295104,7 +295197,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -296810,7 +296903,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -297193,7 +297286,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -301583,7 +301676,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -301779,7 +301872,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -304189,7 +304282,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -304599,7 +304692,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -304795,7 +304888,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -307574,7 +307667,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -307770,7 +307863,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -307966,7 +308059,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -309447,7 +309540,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -310870,7 +310963,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -312035,7 +312128,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -312231,7 +312324,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -313070,7 +313163,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -313266,7 +313359,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -315143,7 +315236,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -315308,7 +315401,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -315504,7 +315597,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -316079,7 +316172,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -316244,7 +316337,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -316409,7 +316502,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -318546,7 +318639,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -318711,7 +318804,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -321327,7 +321420,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -321523,7 +321616,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -322321,7 +322414,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -324313,7 +324406,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -325240,7 +325333,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -325436,7 +325529,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -326398,7 +326491,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -327221,7 +327314,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -329372,7 +329465,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -331034,7 +331127,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -332035,7 +332128,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -333650,7 +333743,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -334651,7 +334744,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -334847,7 +334940,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -335043,7 +335136,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -335872,7 +335965,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -336068,7 +336161,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -339670,7 +339763,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -339866,7 +339959,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -341629,7 +341722,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -341825,7 +341918,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -343246,7 +343339,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -344182,7 +344275,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -344378,7 +344471,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -344746,7 +344839,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -345157,7 +345250,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -347158,7 +347251,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -347565,7 +347658,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -348795,7 +348888,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -350140,7 +350233,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -350336,7 +350429,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -353554,7 +353647,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -363443,7 +363536,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -365201,7 +365294,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -365397,7 +365490,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -365593,7 +365686,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -366207,7 +366300,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -368560,7 +368653,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -370091,7 +370184,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -370709,7 +370802,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -372018,7 +372111,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -372428,7 +372521,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -372624,7 +372717,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -373551,7 +373644,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -373962,7 +374055,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -374544,7 +374637,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -374740,7 +374833,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -374936,7 +375029,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -375132,7 +375225,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -375808,7 +375901,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -376404,7 +376497,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -376838,7 +376931,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -377034,7 +377127,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -377402,7 +377495,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -377598,7 +377691,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -378085,7 +378178,7 @@
           "present": false,
           "observedAt": "2026-11-07",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -378356,7 +378449,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -379428,7 +379521,7 @@
           "present": false,
           "observedAt": "2026-10-29",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -379800,7 +379893,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -379911,7 +380004,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -380605,7 +380698,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -381773,7 +381866,7 @@
           "present": false,
           "observedAt": "2026-10-27",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -382502,7 +382595,7 @@
           "present": false,
           "observedAt": "2026-11-04",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -383974,7 +384067,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -384526,7 +384619,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -385603,7 +385696,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -385973,7 +386066,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -386893,7 +386986,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -387520,7 +387613,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -387716,7 +387809,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -388149,7 +388242,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -388931,7 +389024,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -389310,7 +389403,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -389486,7 +389579,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -389926,7 +390019,7 @@
           "present": false,
           "observedAt": "2026-10-27",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -390174,7 +390267,7 @@
           "present": false,
           "observedAt": "2026-11-08",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -390568,7 +390661,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -391102,7 +391195,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -391208,7 +391301,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -392385,7 +392478,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -393134,7 +393227,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -393409,7 +393502,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -394561,7 +394654,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -395153,7 +395246,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -395349,7 +395442,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -396308,7 +396401,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -396577,7 +396670,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -397845,7 +397938,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -398705,7 +398798,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": -1511,
@@ -399011,7 +399104,7 @@
           "present": false,
           "observedAt": "2026-11-07",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -399191,7 +399284,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -399936,7 +400029,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -400377,7 +400470,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -400581,7 +400674,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -401008,7 +401101,7 @@
           "present": false,
           "observedAt": "2026-10-20",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -401683,7 +401776,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -402092,7 +402185,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -402328,7 +402421,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -402861,7 +402954,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -403372,7 +403465,7 @@
           "present": false,
           "observedAt": "2026-11-08",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -403814,7 +403907,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -403979,7 +404072,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -404355,7 +404448,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -404560,7 +404653,7 @@
           "present": false,
           "observedAt": "2026-10-16",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -404931,7 +405024,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -405092,7 +405185,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -405253,7 +405346,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -405720,7 +405813,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": -400,
@@ -406257,7 +406350,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -406418,7 +406511,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -406661,7 +406754,7 @@
           "present": false,
           "observedAt": "2026-10-30",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -406833,7 +406926,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -407121,7 +407214,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -407700,7 +407793,7 @@
           "present": false,
           "observedAt": "2026-10-17",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -407899,7 +407992,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -408096,7 +408189,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -408447,7 +408540,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -408818,7 +408911,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -409550,7 +409643,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -410053,7 +410146,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 172,
@@ -410385,7 +410478,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -411340,7 +411433,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -412892,7 +412985,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -413447,7 +413540,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -414009,7 +414102,7 @@
           "present": false,
           "observedAt": "2026-10-13",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -414516,7 +414609,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -414753,7 +414846,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -415431,7 +415524,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -416188,7 +416281,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -416870,7 +416963,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -417062,7 +417155,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -417254,7 +417347,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -417726,7 +417819,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -418118,7 +418211,7 @@
           "present": false,
           "observedAt": "2026-10-24",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -419231,7 +419324,7 @@
           "present": false,
           "observedAt": "2026-12-21",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -419649,7 +419742,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -420156,7 +420249,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -420348,7 +420441,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -421060,7 +421153,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -421898,7 +421991,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -422084,7 +422177,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 1000,
@@ -422977,7 +423070,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -423148,7 +423241,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -423392,7 +423485,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -423604,7 +423697,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -424362,7 +424455,7 @@
           "present": false,
           "observedAt": "2026-10-13",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -426593,7 +426686,7 @@
           "present": false,
           "observedAt": "2026-10-31",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -426772,7 +426865,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -427122,7 +427215,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -427319,7 +427412,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -427581,7 +427674,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -427909,7 +428002,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -428234,7 +428327,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -428577,7 +428670,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -428769,7 +428862,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -428934,7 +429027,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -429310,7 +429403,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -429506,7 +429599,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -430230,7 +430323,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -430452,7 +430545,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -431004,7 +431097,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -431201,7 +431294,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -431440,7 +431533,7 @@
           "present": false,
           "observedAt": "2026-10-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -432049,7 +432142,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -432552,7 +432645,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -433277,7 +433370,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -433662,7 +433755,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -433839,7 +433932,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -434031,7 +434124,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -434381,7 +434474,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -434601,7 +434694,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -434964,7 +435057,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -435201,7 +435294,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -435372,7 +435465,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -435567,7 +435660,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -435731,7 +435824,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -436382,7 +436475,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -437049,7 +437142,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -437781,7 +437874,7 @@
           "present": false,
           "observedAt": "2026-11-06",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -438083,7 +438176,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -438682,7 +438775,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -439203,7 +439296,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -439379,7 +439472,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -439571,7 +439664,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -440197,7 +440290,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -440560,7 +440653,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -441144,7 +441237,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -441670,7 +441763,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -442055,7 +442148,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -442461,7 +442554,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -442737,7 +442830,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -442985,7 +443078,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -443156,7 +443249,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -443348,7 +443441,7 @@
           "present": false,
           "observedAt": "2026-12-22",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -443545,7 +443638,7 @@
           "present": false,
           "observedAt": "2026-10-12",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -443782,7 +443875,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -444317,7 +444410,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -444802,7 +444895,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -445016,7 +445109,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -445236,7 +445329,7 @@
           "present": false,
           "observedAt": "2026-10-14",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -445895,7 +445988,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -446113,7 +446206,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         },
         "independent": {
           "present": true,
@@ -446599,7 +446692,7 @@
           "present": false,
           "observedAt": "2026-10-17",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -446775,7 +446868,7 @@
           "present": false,
           "observedAt": "2026-10-28",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -447233,7 +447326,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -447534,7 +447627,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -447771,7 +447864,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "priceConflicts": [],
@@ -447994,7 +448087,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -448255,7 +448348,7 @@
           "present": false,
           "observedAt": "2026-11-09",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -448475,7 +448568,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -448782,7 +448875,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -448979,7 +449072,7 @@
           "present": false,
           "observedAt": "2026-10-23",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -449268,7 +449361,7 @@
           "present": false,
           "observedAt": "2026-11-10",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": 0,
@@ -449488,7 +449581,7 @@
           "present": false,
           "observedAt": "2026-10-18",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -449688,7 +449781,7 @@
           "present": false,
           "observedAt": "2026-10-19",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "museReport": {
@@ -450260,7 +450353,7 @@
           "present": false,
           "observedAt": "2026-10-15",
           "mode": "snapshot",
-          "lastCheckedAt": "2026-12-25T20:33:06.194Z"
+          "lastCheckedAt": "2026-12-25T23:12:57.871Z"
         }
       },
       "reportedPriceChange": null,
@@ -457213,9 +457306,9 @@
   ],
   "sources": {
     "muse": {
-      "lastAttemptAt": "2026-12-25T20:33:06.194Z",
+      "lastAttemptAt": "2026-12-25T23:12:57.871Z",
       "status": "connected",
-      "lastSuccessAt": "2026-12-25T20:33:06.194Z",
+      "lastSuccessAt": "2026-12-25T23:12:57.871Z",
       "reportDate": "2026-12-25",
       "error": null,
       "imported": 1504,
@@ -457375,10 +457468,10 @@
     },
     "independent": {
       "status": "connected",
-      "lastSuccessAt": "2026-12-25T20:33:06.194Z",
+      "lastSuccessAt": "2026-12-25T23:12:57.871Z",
       "reportDate": "2026-12-25",
       "error": null,
-      "lastAttemptAt": "2026-12-25T20:33:06.194Z",
+      "lastAttemptAt": "2026-12-25T23:12:57.871Z",
       "exporterMode": "scheduled_verified",
       "automationVerified": true,
       "provenance": {
@@ -457386,7 +457479,7 @@
         "originSha256": "0526c199fb5575ab87ec43f256a7c35f53b9e99445529d1662500ea0dc08ccd7",
         "mode": "repository_checkout",
         "path": "independent/listings.json",
-        "triggerRevision": "cbd4b2d74595e2144add12aaba53f764210d78e4"
+        "triggerRevision": "9878e1e70ce0c74b495eef460bf25a4076b975fe"
       },
       "lastExportAt": "2026-12-25T14:12:37Z",
       "imported": 45,
@@ -468259,26 +468352,26 @@
   ],
   "alerts": [],
   "photos": {
-    "checkedAt": "2026-12-25T20:33:06.194Z",
+    "checkedAt": "2026-12-25T23:12:57.871Z",
     "attempted": 45,
     "collected": 0,
     "retained": 2144,
     "archivedSkipped": 33,
     "skippedExistingPhotos": 1203,
-    "skippedRecentAttempt": 88,
-    "eligible": 853,
-    "deferred": 808,
+    "skippedRecentAttempt": 133,
+    "eligible": 808,
+    "deferred": 763,
     "withPhotos": 1219,
     "withoutPhotos": 925,
     "outcomes": {
       "collected": 0,
-      "no_source": 40,
-      "no_photos": 3,
-      "inaccessible": 2
+      "no_source": 43,
+      "no_photos": 2,
+      "inaccessible": 0
     },
     "deadlineReached": false,
     "maxAttempts": 45,
     "concurrency": 4,
-    "elapsedMs": 1793
+    "elapsedMs": 908
   }
 }
