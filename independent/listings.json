@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "source": "chatgpt-independent",
   "mode": "observations",
-  "runId": "chatgpt-scheduled-20261231T140627Z",
-  "generatedAt": "2026-12-31T14:06:27Z",
-  "reportDate": "2026-12-31",
+  "runId": "chatgpt-scheduled-20270101T141033Z",
+  "generatedAt": "2027-01-01T14:10:33Z",
+  "reportDate": "2027-01-01",
   "reportUrl": "https://chatgpt.com/c/6acc0bf1-5fc8-83e8-9f58-0b52b72d9852",
   "writer": {
     "mode": "scheduled",
@@ -216,7 +216,7 @@
       "notes": "December 30 original exact-VIN TrueCar ad, own photo, own feature list, AutoCheck history tab and VIN-specific fee disclosure personally read. Clean title and no accidents are explicit report results, not an inference from seller wording. Report condition date remains as previously documented; ad does not prove unsold. Muse discovery/cross-check attribution retained. Historical context from previous observation: Original TrueCar VIN-specific ad, main photo, own feature list, AutoCheck history panel and fee disclosure personally read December 29. AutoCheck condition data as of 11/11/2026. Ad visibility does not establish unsold status. Muse discovery independently rechecked. AutoCheck Fleet Use; previously seen CARFAX personal-lease classification and 13,250-mile reading conflict with ad 13,228 miles.",
       "verification": {
         "status": "confirmed_unavailable",
-        "note": "At 2026-12-31T13:57:54.019Z original TrueCar page explicitly said vehicle not available. Source unavailability, not proof sold. December30 original observedAt/numerical quote retained as historical.",
+        "note": "Original TrueCar page explicitly says vehicle not available at 2027-01-01T14:09:24.175Z. Not proof sold. Original December30 numerical quote/observedAt retained as historical.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F85SH308717/2025-honda-civic/"
       }
     },
@@ -334,7 +334,7 @@
       "city": "Murrieta",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/KNDCP3LE1S5304316/2025-kia-niro/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fkia%2Fniro%2Fyear-2025%2Flocation-covina-ca%2F%3Ftrim%3Dhybrid-lx&sourceType=marketplace",
-      "observedAt": "2026-12-31T13:57:13.904Z",
+      "observedAt": "2027-01-01T14:06:20.369Z",
       "fees": 172,
       "priceBasis": "Unconditional USD total 21867 = 21695 + 50 emissions + 37 Electronic Filling Fee + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/KNDCP3LE1S5304316/2025-kia-niro/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fkia%2Fniro%2Fyear-2025%2Flocation-covina-ca%2F%3Ftrim%3Dhybrid-lx&sourceType=marketplace",
       "sellerType": "dealer",
@@ -350,10 +350,10 @@
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/KNDCP3LE1S5304316/2025-kia-niro/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fkia%2Fniro%2Fyear-2025%2Flocation-covina-ca%2F%3Ftrim%3Dhybrid-lx&sourceType=marketplace"
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/46986/16/43/KNDCP3LE1S5304316/001_2026120608.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/4/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. Muse discovery/cross-check attribution retained. Current Temecula Nissan ad says Murrieta; earlier Hemet cross-post differs, not a confirmed price change. Mixed Use. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. Muse discovery/cross-check attribution retained. AutoCheck says Mixed Use, one owner. Original Temecula Nissan ad says Murrieta, not earlier Hemet cross-post. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/KNDCP3LE1S5304316/2025-kia-niro/?position=3&returnTo=%2Fused-cars-for-sale%2Flistings%2Fkia%2Fniro%2Fyear-2025%2Flocation-covina-ca%2F%3Ftrim%3Dhybrid-lx&sourceType=marketplace"
       },
       "seller": "Temecula Nissan"
@@ -438,7 +438,7 @@
       "city": "Bellflower",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/",
-      "observedAt": "2026-12-31T13:58:14.716Z",
+      "observedAt": "2027-01-01T14:06:28.560Z",
       "fees": 80,
       "priceBasis": "Unconditional USD total 23530 = 23450 + 80 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/",
       "sellerType": "dealer",
@@ -454,10 +454,10 @@
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/"
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/202715/72/11/JTDBDMHE5R3011172/001_2026121610.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/26/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. Muse discovery/cross-check attribution retained. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. Muse discovery/cross-check attribution retained. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBDMHE5R3011172/2024-toyota-corolla/"
       }
     },
@@ -473,9 +473,9 @@
       "city": "Scottsdale",
       "state": "AZ",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/",
-      "observedAt": "2026-12-31T13:58:30.257Z",
-      "fees": 0,
-      "priceBasis": "Unconditional USD total 26998 = 26998; exact-car ad explicitly says seller has no extra dealer fees. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/",
+      "observedAt": "2027-01-01T14:07:14.877Z",
+      "fees": null,
+      "priceBasis": "Advertised $26998. TrueCar says seller has no extra dealer fees, but VIN-matched CarMax https://www.carmax.com/car/70229489 footer excludes possible electronic filing/emissions charges; amount/applicability unresolved, fees:null. Not confirmed all-fee total. Government taxes/registration and optional transfer excluded.",
       "sellerType": "dealer",
       "features": {
         "heatedSeats": null,
@@ -489,10 +489,10 @@
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/"
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/285152/77/51/JTDBCMFE6S3085177/001_2026122906.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/2/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. Actual Scottsdale AZ origin confirmed on VIN-matched https://www.carmax.com/car/70229489 at 2026-12-31T13:59:12.435Z: Ships from CarMax Scottsdale AZ. TrueCar Bakersfield/$249 transfer are destination/optional, not origin. CarMax rounded 16k versus TrueCar precise 15380; exact odometer not independently confirmed. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. At 2027-01-01T14:07:25.910Z VIN-matched stock 70229489 says Ships from CarMax Scottsdale AZ. Bakersfield TrueCar/$249 transit is destination/optional, not origin. Own CarMax footer contradicts zero-fee certainty; no verified pick until resolved. CarMax rounded16k vs TrueCar15380 retained.",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold. Mandatory dealer fee conflict unresolved, not a verified pick.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6S3085177/2025-toyota-corolla/"
       },
       "seller": "CarMax Scottsdale"
@@ -543,7 +543,7 @@
       "city": "Van Nuys",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/",
-      "observedAt": "2026-12-31T13:57:39.661Z",
+      "observedAt": "2027-01-01T14:05:59.568Z",
       "fees": 122,
       "priceBasis": "Unconditional USD total 35076 = 34954 + 37 electronic filing + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/",
       "sellerType": "dealer",
@@ -559,10 +559,10 @@
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/"
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/372460/95/50/7FARS6H9XRE055095/001_2026122409.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/17/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H9XRE055095/2024-honda-cr-v/"
       }
     },
@@ -646,7 +646,7 @@
       "city": "Rancho Cordova",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/",
-      "observedAt": "2026-12-31T13:57:52.916Z",
+      "observedAt": "2027-01-01T14:06:51.190Z",
       "fees": 122,
       "priceBasis": "Unconditional USD total 28443 = 28321 + 37 electronic filing + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/",
       "sellerType": "dealer",
@@ -662,10 +662,10 @@
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/"
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/18927/36/98/2HGFE4F83SH339836/001_2026121708.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/4/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. Certified wording is seller claim; exact-VIN warranty coverage not independently established. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F83SH339836/2025-honda-civic/"
       }
     },
@@ -839,7 +839,7 @@
       "notes": "December 30 original exact-VIN TrueCar ad, own photo, own feature list, AutoCheck history tab and VIN-specific fee disclosure personally read. Clean title and no accidents are explicit report results, not an inference from seller wording. Report condition date remains as previously documented; ad does not prove unsold. Independent discovery. Historical context from previous observation: Original TrueCar VIN-specific ad, main photo, own feature list, AutoCheck history panel and fee disclosure personally read December 29. AutoCheck condition data as of 11/28/2026. Ad visibility does not establish unsold status. Independent discovery. ",
       "verification": {
         "status": "confirmed_unavailable",
-        "note": "At 2026-12-31T13:57:15.587Z original TrueCar page explicitly said vehicle not available. Source unavailability, not proof sold. December30 original observedAt/numerical quote retained as historical.",
+        "note": "Original TrueCar page explicitly says vehicle not available at 2027-01-01T14:09:22.316Z. Not proof sold. Original December30 numerical quote/observedAt retained as historical.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/7FARS6H96RE004256/2024-honda-cr-v/"
       }
     },
@@ -855,7 +855,7 @@
       "city": "Thousand Oaks",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/",
-      "observedAt": "2026-12-31T13:57:23.749Z",
+      "observedAt": "2027-01-01T14:05:46.159Z",
       "fees": 85,
       "sellerType": "dealer",
       "features": {
@@ -871,10 +871,10 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/14383/09/47/2HKRS6H90RH804709/001_2026100120.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 33920 = 33835 + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 10/22/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. December30 $493 price decrease is historical, not new today. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H90RH804709/2024-honda-cr-v/"
       }
     },
@@ -890,7 +890,7 @@
       "city": "Lancaster",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/",
-      "observedAt": "2026-12-31T13:57:33.939Z",
+      "observedAt": "2027-01-01T14:05:53.187Z",
       "fees": 85,
       "sellerType": "dealer",
       "features": {
@@ -906,10 +906,10 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/491448/24/33/2HKRS6H98RH803324/001_2026122805.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 33512 = 33427 + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 10/29/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. Certified wording is seller claim; exact-VIN warranty coverage not independently established. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HKRS6H98RH803324/2024-honda-cr-v/"
       }
     },
@@ -925,7 +925,7 @@
       "city": "Tucson",
       "state": "AZ",
       "url": "https://www.carmax.com/car/70277652",
-      "observedAt": "2026-12-31T13:59:15.523Z",
+      "observedAt": "2027-01-01T14:07:27.625Z",
       "fees": null,
       "sellerType": "dealer",
       "features": {
@@ -942,10 +942,10 @@
       },
       "imageUrl": "https://img2.carmax.com/assets/70277652/hero.jpg?width=1200&height=1050",
       "priceBasis": "Advertised vehicle price $32998; mandatory dealer fee amount not established, fees:null. CarMax footer excludes electronic filing and emissions charges; their applicability and total remain unknown. Optional transfer/shipping and government taxes/registration excluded. This is not a confirmed unconditional all-fee quote. Fee evidence: https://www.carmax.com/car/70277652",
-      "notes": "December31 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax Tucson East AZ. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.",
+      "notes": "January1 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax Tucson East AZ. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.. Price, rounded mileage, own photo/features and Ships from origin unchanged today. For held stock29210901 only reservation at Buena Park is shown, physical origin remains unknown. Prior history fields are December27 evidence, not freshly reread. Numeric dealer fees remain unknown.",
       "verification": {
         "status": "ad_observed",
-        "note": "Original stock ad personally seen this run. Ships from CarMax Tucson East AZ. Mandatory fees unknown; history is historical December27. Unsold status unconfirmed.",
+        "note": "Original exact-VIN CarMax stock ad personally seen January1. Own price/rounded mileage/photo/features seen; numeric fees unknown. AutoCheck title/accident information remains historical December27, not reread. Reservation is not physical origin; no sale inferred.",
         "evidenceUrl": "https://www.carmax.com/car/70277652"
       },
       "seller": "CarMax Tucson East"
@@ -962,7 +962,7 @@
       "city": "Las Vegas",
       "state": "NV",
       "url": "https://www.carmax.com/car/29210992",
-      "observedAt": "2026-12-31T13:59:18.432Z",
+      "observedAt": "2027-01-01T14:07:29.413Z",
       "fees": null,
       "sellerType": "dealer",
       "features": {
@@ -979,10 +979,10 @@
       },
       "imageUrl": "https://img2.carmax.com/assets/29210992/hero.jpg?width=1200&height=1050",
       "priceBasis": "Advertised vehicle price $30998; mandatory dealer fee amount not established, fees:null. CarMax footer excludes electronic filing and emissions charges; their applicability and total remain unknown. Optional transfer/shipping and government taxes/registration excluded. This is not a confirmed unconditional all-fee quote. Fee evidence: https://www.carmax.com/car/29210992",
-      "notes": "December31 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax Centennial NV, not Colorado. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.",
+      "notes": "January1 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax Centennial NV, not Colorado. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.. Price, rounded mileage, own photo/features and Ships from origin unchanged today. For held stock29210901 only reservation at Buena Park is shown, physical origin remains unknown. Prior history fields are December27 evidence, not freshly reread. Numeric dealer fees remain unknown.",
       "verification": {
         "status": "ad_observed",
-        "note": "Original stock ad personally seen this run. Ships from CarMax Centennial NV, not Colorado. Mandatory fees unknown; history is historical December27. Unsold status unconfirmed.",
+        "note": "Original exact-VIN CarMax stock ad personally seen January1. Own price/rounded mileage/photo/features seen; numeric fees unknown. AutoCheck title/accident information remains historical December27, not reread. Reservation is not physical origin; no sale inferred.",
         "evidenceUrl": "https://www.carmax.com/car/29210992"
       },
       "seller": "CarMax Centennial"
@@ -999,7 +999,7 @@
       "city": "Las Vegas",
       "state": "NV",
       "url": "https://www.carmax.com/car/29209941",
-      "observedAt": "2026-12-31T13:59:26.236Z",
+      "observedAt": "2027-01-01T14:07:30.853Z",
       "fees": null,
       "sellerType": "dealer",
       "features": {
@@ -1016,10 +1016,10 @@
       },
       "imageUrl": "https://img2.carmax.com/assets/29209941/hero.jpg?width=1200&height=900",
       "priceBasis": "Advertised vehicle price $28998; mandatory dealer fee amount not established, fees:null. CarMax footer excludes electronic filing and emissions charges; their applicability and total remain unknown. Optional transfer/shipping and government taxes/registration excluded. This is not a confirmed unconditional all-fee quote. Fee evidence: https://www.carmax.com/car/29209941",
-      "notes": "December31 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax West Sahara NV. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.",
+      "notes": "January1 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. Ships from CarMax West Sahara NV. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.. Price, rounded mileage, own photo/features and Ships from origin unchanged today. For held stock29210901 only reservation at Buena Park is shown, physical origin remains unknown. Prior history fields are December27 evidence, not freshly reread. Numeric dealer fees remain unknown.",
       "verification": {
         "status": "ad_observed",
-        "note": "Original stock ad personally seen this run. Ships from CarMax West Sahara NV. Mandatory fees unknown; history is historical December27. Unsold status unconfirmed.",
+        "note": "Original exact-VIN CarMax stock ad personally seen January1. Own price/rounded mileage/photo/features seen; numeric fees unknown. AutoCheck title/accident information remains historical December27, not reread. Reservation is not physical origin; no sale inferred.",
         "evidenceUrl": "https://www.carmax.com/car/29209941"
       },
       "seller": "CarMax West Sahara"
@@ -1036,7 +1036,7 @@
       "city": "Unknown",
       "state": "Unknown",
       "url": "https://www.carmax.com/car/29210901",
-      "observedAt": "2026-12-31T13:59:29.548Z",
+      "observedAt": "2027-01-01T14:07:33.079Z",
       "fees": null,
       "sellerType": "dealer",
       "features": {
@@ -1053,10 +1053,10 @@
       },
       "imageUrl": "https://img2.carmax.com/assets/29210901/hero.jpg?width=1200&height=1050",
       "priceBasis": "Advertised vehicle price $27998; mandatory dealer fee amount not established, fees:null. CarMax footer excludes electronic filing and emissions charges; their applicability and total remain unknown. Optional transfer/shipping and government taxes/registration excluded. This is not a confirmed unconditional all-fee quote. Fee evidence: https://www.carmax.com/car/29210901",
-      "notes": "December31 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. On hold; Reserved at CarMax Buena Park CA, changed from prior Henderson reservation. Reservation location does not establish physical origin; current city/state Unknown. Prior Henderson is historical only; not proof sold. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.",
+      "notes": "January1 original exact-VIN CarMax stock ad personally opened: current advertised price, rounded mileage, own photo/features observed. On hold; Reserved at CarMax Buena Park CA, changed from prior Henderson reservation. Reservation location does not establish physical origin; current city/state Unknown. Prior Henderson is historical only; not proof sold. AutoCheck history fields remain historical from December27, not reread today. Mandatory fees unknown, no verified pick. Optional transfer destination/search ZIP is not origin.. Price, rounded mileage, own photo/features and Ships from origin unchanged today. For held stock29210901 only reservation at Buena Park is shown, physical origin remains unknown. Prior history fields are December27 evidence, not freshly reread. Numeric dealer fees remain unknown.",
       "verification": {
         "status": "ad_observed",
-        "note": "Original stock ad personally seen this run. On hold; Reserved at CarMax Buena Park CA, changed from prior Henderson reservation. Reservation location does not establish physical origin; current city/state Unknown. Prior Henderson is historical only; not proof sold. Mandatory fees unknown; history is historical December27. Unsold status unconfirmed.",
+        "note": "Original exact-VIN CarMax stock ad personally seen January1. Own price/rounded mileage/photo/features seen; numeric fees unknown. AutoCheck title/accident information remains historical December27, not reread. Reservation is not physical origin; no sale inferred.",
         "evidenceUrl": "https://www.carmax.com/car/29210901"
       },
       "seller": "CarMax Henderson"
@@ -1073,7 +1073,7 @@
       "city": "Sherman Oaks",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/",
-      "observedAt": "2026-12-31T13:58:18.602Z",
+      "observedAt": "2027-01-01T14:06:33.905Z",
       "fees": 85,
       "sellerType": "dealer",
       "features": {
@@ -1089,10 +1089,10 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/3385/31/76/JTDBCMFE6RJ017631/001_2026101704.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 26365 = 26280 + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 12/16/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE6RJ017631/2024-toyota-corolla/"
       }
     },
@@ -1108,7 +1108,7 @@
       "city": "San Francisco",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/",
-      "observedAt": "2026-12-31T13:58:00.771Z",
+      "observedAt": "2027-01-01T14:06:55.804Z",
       "fees": 2167,
       "sellerType": "dealer",
       "features": {
@@ -1124,10 +1124,10 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/86769/34/12/2HGFE4F87SH341234/001_2026121004.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 29155 = 26988 + 1995 CLEARSHIELD + 37 electronic registration + 50 emissions + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/",
-      "notes": "December31 original exact-VIN ad, own photo/features, AutoCheck history tab and numeric fee disclosure personally read. AutoCheck condition data 11/13/2026 explicitly clean title, zero accidents and recorded owner count/use. No confirmed same-ad price change since December30. Ad does not prove unsold. ",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, own photo/features, explicit AutoCheck clean-title/zero-accident results and numeric mandatory fee itemization personally read this run. Availability not seller-confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH341234/2025-honda-civic/"
       }
     },
@@ -1147,7 +1147,7 @@
       "drive": "Unknown",
       "sellerType": "private",
       "type": "HEV",
-      "observedAt": "2026-12-31T14:00:06.033Z",
+      "observedAt": "2027-01-01T14:07:46.727Z",
       "vin": null,
       "listingId": "u8xBihBcYkW4om2ToNRShN",
       "year": 2025,
@@ -1159,10 +1159,10 @@
       "state": "OR",
       "url": "https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN",
       "priceBasis": "Private owner ad asking $23600; no dealer fee check required, fees:null. No financing/trade condition shown. Government taxes/registration/travel excluded. Exact original ad: https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN",
-      "notes": "December31 private original ad personally opened. Seller reports rebuilt title after very light right-side damage/scratches; severity/repair quality not independently established. Accident reported, VIN/owners unknown. CarPlay listed; heated seats and drive unlisted. Title problem reported; never verified/pick.",
+      "notes": "January1 private original ad personally opened. Seller reports rebuilt title after very light right-side damage/scratches; severity/repair quality not independently established. Accident reported, VIN/owners unknown. CarPlay listed; heated seats and drive unlisted. Title problem reported; never verified/pick.",
       "verification": {
         "status": "ad_observed",
-        "note": "Private exact-car original ad personally seen this run. Title/history are attributed seller claims, no explicit history report. No seller contact or unsold confirmation.",
+        "note": "Original private exact-car ad personally read January1; own photo/features and seller title claims seen. No explicit history report, VIN or owner count. Unsold status unconfirmed.",
         "evidenceUrl": "https://www.craigslist.org/view/d/gresham-2025-honda-civic-hybrid/u8xBihBcYkW4om2ToNRShN"
       }
     },
@@ -1918,7 +1918,7 @@
       "city": "Issaquah",
       "state": "WA",
       "url": "https://www.craigslist.org/view/d/issaquah-subaru-crosstrek-limited-hybrid/pXEExeoXcafBsKDtzfzaeW",
-      "observedAt": "2026-12-31T13:59:53.478Z",
+      "observedAt": "2027-01-01T14:07:47.470Z",
       "imageUrl": "https://images.craigslist.org/00R0R_4R3Dqu6CUFX_1u8176_600x450.jpg",
       "features": {
         "heatedSeats": null,
@@ -1930,13 +1930,13 @@
         "owners": null,
         "evidenceUrl": "https://www.craigslist.org/view/d/issaquah-subaru-crosstrek-limited-hybrid/pXEExeoXcafBsKDtzfzaeW"
       },
-      "notes": "December31 private original ad personally opened. Structured odometer 2400 conflicts with narrative about 3000 miles. Seller claims clean title and early oil-service receipts; not an explicit history report or viewed receipts. VIN/accidents/owners unknown. Heated seats/CarPlay unlisted.",
+      "notes": "January1 private original ad personally opened. Structured odometer 2400 conflicts with narrative about 3000 miles. Seller claims clean title and early oil-service receipts; not an explicit history report or viewed receipts. VIN/accidents/owners unknown. Heated seats/CarPlay unlisted.",
       "sellerType": "private",
       "fees": null,
       "priceBasis": "Private owner ad asking $33000; no dealer fee check required, fees:null. No financing/trade condition shown. Government taxes/registration/travel excluded. Exact original ad: https://www.craigslist.org/view/d/issaquah-subaru-crosstrek-limited-hybrid/pXEExeoXcafBsKDtzfzaeW",
       "verification": {
         "status": "ad_observed",
-        "note": "Private exact-car original ad personally seen this run. Title/history are attributed seller claims, no explicit history report. No seller contact or unsold confirmation.",
+        "note": "Original private exact-car ad personally read January1; own photo/features and seller title claims seen. No explicit history report, VIN or owner count. Unsold status unconfirmed.",
         "evidenceUrl": "https://www.craigslist.org/view/d/issaquah-subaru-crosstrek-limited-hybrid/pXEExeoXcafBsKDtzfzaeW"
       }
     },
@@ -2110,8 +2110,8 @@
       "priceBasis": "Unconditional USD total 27167 = 26995 + 50 Smog Certification + 37 filing + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH325857/2025-honda-civic/?position=5&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation",
       "notes": "December31 original exact-VIN ad personally opened. Header confirms exact Hybrid Sport Sedan CVT; own 2.0L Hybrid engine/FWD/features/photo seen. AutoCheck condition data 12/3/2026 explicitly clean title, one accident, one personal owner. Muse fallback feed also contains this VIN; attribution retained. Accident concern: not a verified pick. Heated seats/Apple CarPlay listed in own features. Maintenance receipts unviewed, ad does not prove unsold.",
       "verification": {
-        "status": "ad_observed",
-        "note": "Original VIN-specific ad, exact hybrid trim, own photo/features, AutoCheck title/accident results and numeric mandatory fee disclosure personally read this run. Unsold status not confirmed.",
+        "status": "awaiting_verification",
+        "note": "January1 original URL recheck attempted but a current complete ad was not established. Retained prior observedAt and historical facts; no fresh observation or sale inferred.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F87SH325857/2025-honda-civic/?position=5&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation"
       }
     },
@@ -2128,7 +2128,7 @@
       "city": "Santa Clara",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F8XSH347464/2025-honda-civic/?position=7&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation",
-      "observedAt": "2026-12-31T13:58:49.529Z",
+      "observedAt": "2027-01-01T14:06:46.127Z",
       "sellerType": "dealer",
       "features": {
         "heatedSeats": true,
@@ -2143,10 +2143,10 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/25009/64/74/2HGFE4F8XSH347464/001_2026123010.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 28169 = 27999 + 50 Emission Charge + 37 Filing Charge + 83 Document Fee. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F8XSH347464/2025-honda-civic/?position=7&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation",
-      "notes": "December31 original exact-VIN ad personally opened. Header confirms exact Hybrid Sport Sedan CVT; own 2.0L Hybrid engine/FWD/features/photo seen. AutoCheck condition data 12/30/2026 explicitly clean title, zero accidents, one personal owner. New to independent export, not a claim newly listed to market. Heated seats/Apple CarPlay listed in own features. Maintenance receipts unviewed, ad does not prove unsold.",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, exact hybrid trim, own photo/features, AutoCheck title/accident results and numeric mandatory fee disclosure personally read this run. Unsold status not confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F8XSH347464/2025-honda-civic/?position=7&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation"
       }
     },
@@ -2163,7 +2163,7 @@
       "city": "El Cerrito",
       "state": "CA",
       "url": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F82TH361375/2026-honda-civic/?position=1&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation",
-      "observedAt": "2026-12-31T13:58:53.386Z",
+      "observedAt": "2027-01-01T14:05:00.456Z",
       "sellerType": "dealer",
       "features": {
         "heatedSeats": true,
@@ -2178,11 +2178,116 @@
       },
       "imageUrl": "https://listings-prod.tcimg.net/listings/386240/75/13/2HGFE4F82TH361375/001_2026111804.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
       "priceBasis": "Unconditional USD total 29867 = 29695 + 50 Smog Inspection + 37 Electronic Filing + 85 doc. Mandatory dealer charges included once; government taxes/registration and optional transfer/travel excluded. VIN-specific fee evidence: https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F82TH361375/2026-honda-civic/?position=1&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation",
-      "notes": "December31 original exact-VIN ad personally opened. Header confirms exact Hybrid Sport Sedan CVT; own 2.0L Hybrid engine/FWD/features/photo seen. AutoCheck condition data 11/11/2026 explicitly clean title, zero accidents, one personal owner. New to independent export, not a claim newly listed to market. Heated seats/Apple CarPlay listed in own features. Maintenance receipts unviewed, ad does not prove unsold.",
+      "notes": "January1 original exact-VIN ad personally reopened. Current price, mileage, drivetrain, own photo and feature list unchanged from December31. Explicit AutoCheck clean-title/zero-accident results and owner count seen today, with original report condition date retained (not newly generated). No maintenance receipts viewed; no seller contact. Seller calls this a previous service loaner; AutoCheck panel says Personal Use. Use conflict retained. CPO is seller claim and generic warranty wording does not establish exact-VIN coverage. ",
       "verification": {
         "status": "ad_observed",
-        "note": "Original VIN-specific ad, exact hybrid trim, own photo/features, AutoCheck title/accident results and numeric mandatory fee disclosure personally read this run. Unsold status not confirmed.",
+        "note": "January1 original VIN-specific ad, own photo/features, AutoCheck history tab and VIN-specific fee disclosure personally seen this run. Report condition date remains historical. Ad does not prove unsold.",
         "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/2HGFE4F82TH361375/2026-honda-civic/?position=1&returnTo=%2Fused-cars-for-sale%2Flisting%2F2HGFE4F87SH341234%2F2025-honda-civic%2F&sourceType=recommendation"
+      }
+    },
+    {
+      "vin": "JTDBCMFE5RJ027390",
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "FWD",
+      "city": "Montclair",
+      "state": "CA",
+      "mileage": 25493,
+      "price": 22584,
+      "fees": 85,
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE5RJ027390/2024-toyota-corolla/?position=15&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace",
+      "observedAt": "2027-01-01T14:08:32.482Z",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/83523/90/73/JTDBCMFE5RJ027390/001_2026121008.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "reported",
+        "owners": 1,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE5RJ027390/2024-toyota-corolla/?position=15&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace"
+      },
+      "priceBasis": "Unconditional USD total 22584 = 22499 + 85 documentation. Mandatory charges included once; government taxes/registration and optional transfer/travel excluded. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE5RJ027390/2024-toyota-corolla/?position=15&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace",
+      "notes": "January1 original exact-VIN hybrid ad personally opened; own FWD hybrid engine/features/photo seen. AutoCheck condition data 12/18/2026 explicitly clean title, two accidents, one owner. Muse fallback feed also contains this VIN; independently cross-checked. Accident concern, not a pick. Heated seats unlisted; no maintenance documentation viewed. Ad does not prove unsold.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original exact-VIN ad, own photo/features, AutoCheck title/accident panel and numeric fee itemization personally read January1. No seller contact.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE5RJ027390/2024-toyota-corolla/?position=15&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace"
+      }
+    },
+    {
+      "vin": "JTDBCMFE0R3057367",
+      "year": 2024,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "FWD",
+      "city": "Lakeside",
+      "state": "CA",
+      "mileage": 27004,
+      "price": 24145,
+      "fees": 65,
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE0R3057367/2024-toyota-corolla/?position=16&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace",
+      "observedAt": "2027-01-01T14:08:40.638Z",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/380539/67/73/JTDBCMFE0R3057367/001_2026123109.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "reported",
+        "owners": 2,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE0R3057367/2024-toyota-corolla/?position=16&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace"
+      },
+      "priceBasis": "Unconditional USD total 24145 = 24080 + 65 document. Mandatory charges included once; government taxes/registration and optional transfer/travel excluded. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE0R3057367/2024-toyota-corolla/?position=16&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace",
+      "notes": "January1 original exact-VIN hybrid ad personally opened; own FWD hybrid engine/features/photo seen. AutoCheck condition data 12/13/2026 explicitly clean title, one accident, two owners. Muse fallback feed also contains this VIN; independently cross-checked. Accident concern, not a pick. Heated seats unlisted; no maintenance documentation viewed. Ad does not prove unsold.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original exact-VIN ad, own photo/features, AutoCheck title/accident panel and numeric fee itemization personally read January1. No seller contact.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE0R3057367/2024-toyota-corolla/?position=16&returnTo=%2Fused-cars-for-sale%2Flistings%2Ftoyota%2Fcorolla%2Fyear-2024%2Ffuel-hybrid%2Flocation-beaumont-ca%2F&sourceType=marketplace"
+      }
+    },
+    {
+      "vin": "JTDBCMFE8T3148152",
+      "year": 2026,
+      "name": "Toyota Corolla Hybrid",
+      "trim": "SE",
+      "type": "HEV",
+      "drive": "FWD",
+      "city": "Daly City",
+      "state": "CA",
+      "mileage": 6914,
+      "price": 29110,
+      "fees": 122,
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE8T3148152/2026-toyota-corolla/?position=2&returnTo=%2Fused-cars-for-sale%2Flisting%2FJTDBCMFE0R3057367%2F2024-toyota-corolla%2F%3Fposition%3D16%26returnTo%3D%252Fused-cars-for-sale%252Flistings%252Ftoyota%252Fcorolla%252Fyear-2024%252Ffuel-hybrid%252Flocation-beaumont-ca%252F%26sourceType%3Dmarketplace&sourceType=recommendation",
+      "observedAt": "2027-01-01T14:09:00.580Z",
+      "sellerType": "dealer",
+      "features": {
+        "heatedSeats": null,
+        "carPlay": true
+      },
+      "imageUrl": "https://listings-prod.tcimg.net/listings/18921/52/81/JTDBCMFE8T3148152/001_2026120607.jpg?auto=format&fit=crop&h=315&pad=0&w=560",
+      "history": {
+        "title": "reported_clean",
+        "accidents": "none_reported",
+        "owners": null,
+        "use": "Personal Use",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE8T3148152/2026-toyota-corolla/?position=2&returnTo=%2Fused-cars-for-sale%2Flisting%2FJTDBCMFE0R3057367%2F2024-toyota-corolla%2F%3Fposition%3D16%26returnTo%3D%252Fused-cars-for-sale%252Flistings%252Ftoyota%252Fcorolla%252Fyear-2024%252Ffuel-hybrid%252Flocation-beaumont-ca%252F%26sourceType%3Dmarketplace&sourceType=recommendation"
+      },
+      "priceBasis": "Unconditional USD total 29110 = 28988 + 37 electronic filing + 85 dealer documentation. Mandatory charges included once; government taxes/registration and optional transfer/travel excluded. Fee evidence: https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE8T3148152/2026-toyota-corolla/?position=2&returnTo=%2Fused-cars-for-sale%2Flisting%2FJTDBCMFE0R3057367%2F2024-toyota-corolla%2F%3Fposition%3D16%26returnTo%3D%252Fused-cars-for-sale%252Flistings%252Ftoyota%252Fcorolla%252Fyear-2024%252Ffuel-hybrid%252Flocation-beaumont-ca%252F%26sourceType%3Dmarketplace&sourceType=recommendation",
+      "notes": "January1 original exact-VIN hybrid ad personally opened; own FWD hybrid engine/features/photo seen. AutoCheck condition data 10/30/2026 explicitly clean title, zero accidents. Owners:0 displayed; schema only permits positive count or null, so owners:null, unresolved report anomaly. New independent discovery, not a claim new to market. Heated seats unlisted; no maintenance documentation viewed. Ad does not prove unsold.",
+      "verification": {
+        "status": "ad_observed",
+        "note": "Original exact-VIN ad, own photo/features, AutoCheck title/accident panel and numeric fee itemization personally read January1. No seller contact.",
+        "evidenceUrl": "https://www.truecar.com/used-cars-for-sale/listing/JTDBCMFE8T3148152/2026-toyota-corolla/?position=2&returnTo=%2Fused-cars-for-sale%2Flisting%2FJTDBCMFE0R3057367%2F2024-toyota-corolla%2F%3Fposition%3D16%26returnTo%3D%252Fused-cars-for-sale%252Flistings%252Ftoyota%252Fcorolla%252Fyear-2024%252Ffuel-hybrid%252Flocation-beaumont-ca%252F%26sourceType%3Dmarketplace&sourceType=recommendation"
       }
     }
   ]
